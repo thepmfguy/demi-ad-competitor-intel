@@ -1,0 +1,45 @@
+{
+  "competitor": "viktor",
+  "updated": "2026-06-24",
+  "concepts": [
+    {
+      "id": "C1",
+      "tag": "HERO",
+      "name": "Revenue & Pipeline Report",
+      "share": "~80% of library",
+      "first_seen": "2026-06-24",
+      "proposes": "An employee @-mentions Viktor in Slack ('what's our revenue this week & how's pipeline?'). Viktor silently pulls revenue from Stripe, pipeline from HubSpot, open tasks from Linear, and returns the full picture in one Slack message.",
+      "copy": "“@Viktor, what's our revenue so far this week & how's our pipeline looking?” It pulled revenue from Stripe, checked the pipeline in HubSpot, scanned open tasks in Linear, and had the full picture — in one Slack message. 30 seconds. Zero tabs. Nobody told it where to look.",
+      "mechanics": "Screen-recording of a real Slack thread; tool logos flash as it works; kicker lands the payoff. Cut into ~15 durations (12-52s), rotated across 3 headlines and 2 domains.",
+      "format": "Vertical screen-rec demo video",
+      "demi_action": "Build Demi's hero: real Slack/Teams @-mention → Demi executes across the user's actual tools → one-message answer. Keep the 3-beat copy spine. Ship 0:15 / 0:20 / 0:30 / 0:45 cuts. Manufacture 3 headlines × 2 domains × 4 durations = 24 ads from one shoot.",
+      "duration_buckets": ["short", "mid", "long"]
+    },
+    {
+      "id": "C2",
+      "tag": "ICP-EXPANSION",
+      "name": "Ad-Ops Automation",
+      "share": "small but strategic",
+      "first_seen": "2026-06-24",
+      "proposes": "Same demo aimed at marketers: '@Viktor, pause any Meta ad sets with CPA over $40 and shift budget to top performers.' Viktor pulls campaign data, pauses losers, reallocates budget, logs every change to Google Sheets.",
+      "copy": "“@Viktor, pause any Meta ad sets with CPA over $40 and shift that budget to the top performers.” It pulled live performance data across all your campaigns, paused the underperformers, reallocated the budget, and logged every change to Google Sheets — in one Slack message.",
+      "mechanics": "Identical template, swapped task + tools (Meta Ads, Google Sheets). Proves Viktor reuses ONE format across verticals to widen ICP cheaply.",
+      "format": "Vertical screen-rec demo video",
+      "demi_action": "Clone Demi's hero template with a marketing task (pause ad sets over target CPA / reallocate) to reach growth buyers without a new shoot. One template, many ICP tasks.",
+      "duration_buckets": ["short", "mid"]
+    },
+    {
+      "id": "C3",
+      "tag": "TOF-CURIOSITY",
+      "name": "Curiosity / Thought-leadership Hooks",
+      "share": "~12% (cold traffic)",
+      "first_seen": "2026-06-24",
+      "proposes": "Non-demo hook-led videos that look like commentary: 'OpenClaw Is Cool... But Is It Safe?', 'Are Companies Becoming AI-Native?', 'This Workload Makes No Sense', 'Still Doing Everything Manually?' Brand sign-off at the end.",
+      "copy": "Question / pain-point opener → short take → Viktor brand card. CTA 'Learn more' to getviktor.com.",
+      "mechanics": "Cheap to produce, built for cold reach + retargeting-pool building. Pattern-interrupt openers that don't read as advertising.",
+      "format": "Talking-head / b-roll hook video (no product demo)",
+      "demi_action": "Ship 3-4 Demi curiosity hooks per cycle ('Still doing [manual task] yourself?', 'Is your team actually AI-native?', '[Chatbot] is cool — but does it DO the work?'). End on a clean Demi brand card. Fill cold audiences cheaply, then retarget with the hero demo.",
+      "duration_buckets": ["short"]
+    }
+  ]
+}

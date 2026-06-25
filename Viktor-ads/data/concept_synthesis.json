@@ -1,0 +1,37 @@
+{
+  "_note": "Concept-level synthesis derived from the per-creative briefs (data/briefs.json). Each concept's proposition and Demi play is grounded in the member creatives.",
+  "concepts": {
+    "Curiosity Hook": {
+      "proposition": "Native, creator-style UGC that disguises the ad as organic feed content (confessionals, lifestyle b-roll, motivational open-loops) to beat ad-fatigue before revealing the AI-coworker pitch.",
+      "demi_play": "Run a high-volume stream of UGC-native Demi hooks ('I stopped doing my own busywork once Demi lived in my Slack', 'while I made coffee, Demi cleared my inbox') with sound-off captions. Cheap, top-of-funnel, built to blend in."
+    },
+    "Pain-Point": {
+      "proposition": "Open on a visceral frustration (notification overload, 'a process for everything', the manual grind) via expressive talking-heads and cliffhanger captions, then resolve into the product removing the pain.",
+      "demi_play": "Film high-energy Demi rants naming one specific recurring pain ('I had a process for everything, now Demi just runs them') with open-loop captions that resolve into Demi's autonomy."
+    },
+    "Product Demo": {
+      "proposition": "Show the product directly: premium branded title cards, desk-explainers, and 'now ships X' capability reveals for mid/bottom-funnel clarity.",
+      "demi_play": "Clean 'demi.com / your AI coworker / lives in Slack & Teams' title cards over premium b-roll, plus creator desk-explainers showing Demi replacing brittle internal tools."
+    },
+    "Comparison": {
+      "proposition": "Directly answer the 'it's just a bot' objection ('Not a chatbot. A coworker', 'most AI tools just chat') and position the product as the one that actually does the work.",
+      "demi_play": "Run Demi 'Not a chatbot. A coworker who does the work' creatives (cinematic desk scenes + creator monologues) that land on real execution as the differentiator."
+    },
+    "Outcome/ROI": {
+      "proposition": "Sell the transformation and the result: 'from human middleware to CEO', '$10M business', testimonial outcome claims, backed by visible tool-stack proof.",
+      "demi_play": "Build Demi outcome spots ('from copy-paste middleman to operator', 'half my team's busywork runs on autopilot') with screen-capture proof of Demi acting across real tools."
+    },
+    "Ad-Ops Automation": {
+      "proposition": "Target operators buried in recurring/store/task busywork with a 'connect it and it runs itself' promise (Shopify, to-do lists, recurring work on autopilot).",
+      "demi_play": "Demi 'I connected Demi to my Shopify/CRM and it just runs' UGC plus live to-do-checkoff demos in Slack."
+    },
+    "Revenue/Pipeline": {
+      "proposition": "The hero financial-command-center angle: revenue snapshots, churn-risk catching, and deal rescue, aimed at founders, CEOs, and sales.",
+      "demi_play": "Demi revenue/churn-alert creatives (founder reacts to '$4,500 churn risk flagged in Slack') — the high-intent, bottom-funnel play."
+    },
+    "Social Proof": {
+      "proposition": "Testimonial and traction proof (handwritten '8 clients', customer reaction clips) to build trust at the consideration stage.",
+      "demi_play": "Demi testimonial-card reels and customer reaction clips featuring concrete results ('Demi runs ops for 8 clients')."
+    }
+  }
+}

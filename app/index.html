@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ad Competitor Intel</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo">◑</div>
+      <div><div class="brand-name">Ad Intel</div><div class="brand-sub">by Demi</div></div>
+    </div>
+    <div class="nav-label">Workspace</div>
+    <nav id="nav"></nav>
+    <button id="addBtn" class="btn-add">+ Add competitor</button>
+    <div class="side-foot">Competitive Meta-ad intelligence for Demi's marketing team.</div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar" id="topbar"></header>
+    <div class="toolbar" id="toolbar"></div>
+    <section class="content" id="content"></section>
+  </main>
+</div>
+
+<!-- creative detail drawer -->
+<div class="drawer-backdrop hidden" id="drawerBackdrop"></div>
+<aside class="drawer hidden" id="drawer"></aside>
+
+<!-- add competitor modal -->
+<div class="modal-backdrop hidden" id="modal">
+  <div class="modal">
+    <div class="modal-head"><h3>Add a competitor</h3><button class="x" id="modalClose">✕</button></div>
+    <p class="modal-sub">Track any advertiser on Meta. Paste their Ad Library URL or page ID — we'll register them and queue the first scan.</p>
+    <form id="addForm">
+      <label>Competitor name</label>
+      <input name="name" placeholder="e.g. Acme AI" required autocomplete="off">
+      <label>Meta page ID or Ad Library URL</label>
+      <input name="page" placeholder="https://facebook.com/ads/library/?...view_all_page_id=123  ·  or  ·  123456789" required autocomplete="off">
+      <div class="row">
+        <div><label>Country</label><input name="country" value="US" maxlength="2"></div>
+        <div class="grow"><label>Category <span class="opt">(optional)</span></label><input name="category" placeholder="e.g. AI sales agent"></div>
+      </div>
+      <div class="modal-msg" id="modalMsg"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn-ghost" id="modalCancel">Cancel</button>
+        <button type="submit" class="btn-primary" id="modalSave">Add &amp; queue scan</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast hidden" id="toast"></div>
+<script src="/app.js"></script>
+</body>
+</html>

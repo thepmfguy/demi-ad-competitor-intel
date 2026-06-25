@@ -1,0 +1,29 @@
+{
+  "product": "Ad Competitor Intel",
+  "owner": {
+    "brand": "Demi",
+    "ad_account_id": "1878592629492109",
+    "positioning": "AI coworker / autonomous agent (direct competitor to Viktor)"
+  },
+  "defaults": {
+    "country": "US",
+    "ad_active_status": "ACTIVE"
+  },
+  "competitors": [
+    {
+      "slug": "viktor",
+      "name": "Viktor",
+      "page_id": "973849642483367",
+      "dir": "Viktor-ads",
+      "country": "US",
+      "category": "AI employee for Slack / Microsoft Teams",
+      "domains": [
+        "viktor.com",
+        "getviktor.com"
+      ],
+      "active": true,
+      "added": "2026-06-24"
+    }
+  ],
+  "_howto": "Add a competitor: append an object with a unique slug, the Meta page_id, and a dir (folder name). Run the scan (see scripts/SCAN.md) and it gets indexed into dashboard.html alongside the others."
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ad Competitor Intel · Demi</title>
+<link rel="stylesheet" href="app/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo">◑</div>
+      <div><div class="brand-name">Ad Intel</div><div class="brand-sub">by Demi</div></div>
+    </div>
+    <div class="nav-label">Workspace</div>
+    <nav id="nav"></nav>
+    <button id="addBtn" class="btn-add">+ Add competitor</button>
+    <div class="side-foot">Competitive Meta-ad intelligence for Demi's marketing team.</div>
+  </aside>
+  <main class="main">
+    <header class="topbar" id="topbar"></header>
+    <div class="toolbar" id="toolbar"></div>
+    <section class="content" id="content"></section>
+  </main>
+</div>
+
+<div class="drawer-backdrop hidden" id="drawerBackdrop"></div>
+<aside class="drawer hidden" id="drawer"></aside>
+
+<div class="modal-backdrop hidden" id="modal">
+  <div class="modal">
+    <div class="modal-head"><h3>Add a competitor</h3><button class="x" id="modalClose">✕</button></div>
+    <p class="modal-sub">Adding competitors runs in the local app (it needs the Meta API + a scan). This published view is a read-only snapshot.</p>
+    <form id="addForm">
+      <label>Competitor name</label><input name="name" autocomplete="off">
+      <label>Meta page ID or Ad Library URL</label><input name="page" autocomplete="off">
+      <div class="row"><div><label>Country</label><input name="country" value="US" maxlength="2"></div>
+        <div class="grow"><label>Category</label><input name="category"></div></div>
+      <div class="modal-msg" id="modalMsg"></div>
+      <div class="modal-actions"><button type="button" class="btn-ghost" id="modalCancel">Close</button></div>
+    </form>
+  </div>
+</div>
+<div class="toast hidden" id="toast"></div>
+
+<script>window.STATIC = true;</script>
+<script src="app/app.js"></script>
+</body>
+</html>
