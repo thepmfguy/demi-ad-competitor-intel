@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ad Competitor Intel</title>
+<script>(function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark')t='dark';document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();</script>
 <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
@@ -16,6 +17,10 @@
     <div class="nav-label">Workspace</div>
     <nav id="nav"></nav>
     <button id="addBtn" class="btn-add">+ Add competitor</button>
+    <div class="theme-toggle" id="themeToggle">
+      <button class="tt-opt" data-theme-set="dark">☾ Dark</button>
+      <button class="tt-opt" data-theme-set="light">☀ Light</button>
+    </div>
     <div class="side-foot">Competitive Meta-ad intelligence for Demi's marketing team.</div>
   </aside>
 
@@ -54,6 +59,13 @@
 </div>
 
 <div class="toast hidden" id="toast"></div>
+<script>
+(function(){var root=document.documentElement;
+function apply(t){root.setAttribute('data-theme',t);try{localStorage.setItem('theme',t);}catch(e){}
+document.querySelectorAll('#themeToggle .tt-opt').forEach(function(b){b.classList.toggle('on',b.dataset.themeSet===t);});}
+document.querySelectorAll('#themeToggle .tt-opt').forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.themeSet);});});
+apply(root.getAttribute('data-theme')||'dark');})();
+</script>
 <script src="/app.js"></script>
 </body>
 </html>
