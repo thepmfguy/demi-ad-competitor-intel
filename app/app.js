@@ -25,6 +25,9 @@ function renderNav(){
   h+=`<div class="nav-label" style="padding-top:10px">Competitors</div>`;
   h+=DATA.competitors.map(c=>`<div class="nav-item ${st.competitor===c.slug?"on":""}" data-c="${c.slug}">
       <span class="dot ${c.status}"></span><span class="nm">${esc(c.name)}</span><span class="nav-count">${c.n_video+c.n_static||""}</span></div>`).join("");
+  const ns=(DATA.studio||[]).length;
+  h+=`<div class="nav-label" style="padding-top:10px">Generate</div>
+      <div class="nav-item ${st.competitor==="__studio"?"on":""}" data-c="__studio"><span class="ico">✦</span><span class="nm">Demi Studio</span><span class="nav-count">${ns||""}</span></div>`;
   $("#nav").innerHTML=h;
   document.querySelectorAll("#nav .nav-item").forEach(el=>el.onclick=()=>go(el.dataset.c));
 }
@@ -181,11 +184,13 @@ function seg(label,text,cls){
 function rowHTML(c){
   const nb=c.is_new?`<span class="nb">NEW</span>`:"";
   const media=c.type==="video"
-    ? `<div class="row-media"><span class="ftag video">▶ Video</span>${nb}${c.dur?`<span class="dur">${c.dur}s</span>`:""}<video controls preload="none" ${c.thumb?`poster="${M(c.thumb)}"`:""}><source src="${M(c.src)}" type="video/mp4"></video></div>`
+    ? (c.src
+        ? `<div class="row-media"><span class="ftag video">▶ Video</span>${nb}${c.dur?`<span class="dur">${c.dur}s</span>`:""}<video controls preload="none" ${c.thumb?`poster="${M(c.thumb)}"`:""}><source src="${M(c.src)}" type="video/mp4"></video></div>`
+        : `<div class="row-media"><span class="ftag video">▶ Video ad</span>${nb}<img loading="lazy" src="${M(c.thumb)}"></div>`)
     : `<div class="row-media static"><span class="ftag static">▦ Static</span>${nb}<img loading="lazy" src="${M(c.src)}"></div>`;
   const analyzed=c.blurb||c.brief||c.demi_action;
   const info=`<div class="row-info">
-    <div class="row-top">${c.concept?`<span class="cchip">${esc(c.concept)}</span>`:""}<span class="row-meta">${c.type==="video"?c.dur+"s · ":""}seen ${esc(c.first_seen||"")} · ${esc(c.asset)}</span></div>
+    <div class="row-top">${c.concept?`<span class="cchip">${esc(c.concept)}</span>`:""}<span class="row-meta">${c.type==="video"&&c.dur?c.dur+"s · ":""}seen ${esc(c.first_seen||"")} · ${esc(c.asset)}</span></div>
     ${analyzed?`${seg("What it targets",c.blurb)}${seg("Creative brief",c.brief)}${seg("→ Demi version to spin up",c.demi_action,"demi")}`
       :`<div class="row-pending">Per-creative analysis pending for this one.</div>`}</div>`;
   return `<div class="row">${media}${info}</div>`;
@@ -225,8 +230,10 @@ function drSec(label,text,cls){if(!text)return"";return `<div class="dr-sec ${cl
 function openDrawer(c){
   if(!c)return;
   const media=c.type==="video"
-    ? `<div class="dr-media"><video controls autoplay muted ${c.thumb?`poster="/${c.thumb}"`:""}><source src="/${c.src}" type="video/mp4"></video></div>`
-    : `<div class="dr-media"><img src="/${c.src}"></div>`;
+    ? (c.src
+        ? `<div class="dr-media"><video controls autoplay muted ${c.thumb?`poster="${M(c.thumb)}"`:""}><source src="${M(c.src)}" type="video/mp4"></video></div>`
+        : `<div class="dr-media"><img src="${M(c.thumb)}"></div>`)
+    : `<div class="dr-media"><img src="${M(c.src)}"></div>`;
   const analyzed=c.blurb||c.brief||c.demi_action;
   const body=analyzed?`${c.concept?`<span class="dr-chip">${esc(c.concept)}</span>`:""}
        ${drSec("What it targets",c.blurb)}${drSec("Creative brief",c.brief)}${drSec("→ Demi version to spin up",c.demi_action,"demi")}`
@@ -260,9 +267,31 @@ $("#addForm").onsubmit=async e=>{
 };
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeDrawer();closeModal();}});
 
+function renderStudio(){
+  const jobs=DATA.studio||[];
+  $("#topbar").innerHTML=`<div class="tb-row"><h1 class="tb-title">Demi Studio</h1><span class="badge pending">Preview</span>
+      <span class="tb-cat">On-brand creatives generated from competitor intel</span></div>
+    <div class="tb-sub">Each is a Demi version of a winning competitor concept. These are composite mockups (placeholder branding + brand-gradient stand-in scenes); real generation uses Masonry once authed. See studio/STATUS.md.</div>`;
+  $("#toolbar").innerHTML="";
+  if(!jobs.length){$("#content").innerHTML=`<div class="empty"><div class="big">No creatives yet</div>Run <code>python3 studio/scripts/pipeline.py</code> to populate this.</div>`;return;}
+  $("#content").innerHTML=`<div class="section-h">${jobs.length} generated creatives</div><div class="feed">`+
+    jobs.map(j=>{
+      const media=j.type==="video"
+        ? `<div class="row-media"><span class="ftag video">▶ Video</span><video controls preload="none"><source src="${M(j.src)}" type="video/mp4"></video></div>`
+        : `<div class="row-media static"><span class="ftag static">▦ Static</span><img loading="lazy" src="${M(j.src)}"></div>`;
+      const c=j.copy||{};
+      return `<div class="row">${media}<div class="row-info">
+        <div class="row-top"><span class="cchip">${esc(j.concept)}</span><span class="row-meta">${j.demo?"demo · ":""}${esc(j.model)} · ${esc(j.job_id)}</span></div>
+        <div class="seg"><div class="l">Headline</div><p style="font-size:17px;font-weight:700;color:var(--ink)">${esc(c.headline||"")}</p></div>
+        ${c.cta?`<div class="seg"><div class="l">CTA</div><p>${esc(c.cta)}${c.domain?" · "+esc(c.domain):""}</p></div>`:""}
+        ${j.demi_action?`<div class="seg demi"><div class="l">→ Why this (from intel)</div><p>${esc(j.demi_action)}</p></div>`:""}
+      </div></div>`;
+    }).join("")+`</div>`;
+}
 function renderAll(){
   renderNav();
   if(st.competitor==="__home"){renderHome();return;}
+  if(st.competitor==="__studio"){renderStudio();return;}
   renderTopbar();renderToolbar();renderContent();
 }
 if(STATIC){const a=document.getElementById("addBtn"); if(a)a.style.display="none";}

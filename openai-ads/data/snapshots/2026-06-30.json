@@ -1,0 +1,362 @@
+{
+  "captured_date": "2026-06-30",
+  "page_id": "434609730060978",
+  "page_name": "Openai",
+  "country": "US",
+  "active_status": "ACTIVE",
+  "estimated_total_count": 57,
+  "retrieved_count": 50,
+  "coverage_note": "API caps at 50 ads/query; full media set captured via browser network dump.",
+  "ads": [
+    {
+      "id": "1035665692374194",
+      "title": "OpenAI Stories",
+      "creation_time": 1782828528,
+      "delivery_start": 1782833474,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1035665692374194"
+    },
+    {
+      "id": "1521323459796673",
+      "title": "Try Codex today",
+      "creation_time": 1782768059,
+      "delivery_start": 1782772416,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1521323459796673"
+    },
+    {
+      "id": "899392599869488",
+      "title": "",
+      "creation_time": 1782686073,
+      "delivery_start": 1782687883,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=899392599869488"
+    },
+    {
+      "id": "4338756669725272",
+      "title": "",
+      "creation_time": 1782511784,
+      "delivery_start": 1782793668,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=4338756669725272"
+    },
+    {
+      "id": "1959923094640455",
+      "title": "AI built for sales.",
+      "creation_time": 1782410175,
+      "delivery_start": 1782442349,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1959923094640455"
+    },
+    {
+      "id": "2428506124326865",
+      "title": "AI built for marketing.",
+      "creation_time": 1782410141,
+      "delivery_start": 1782415159,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=2428506124326865"
+    },
+    {
+      "id": "1712985556683710",
+      "title": "Try ChatGPT Business",
+      "creation_time": 1782403424,
+      "delivery_start": 1782434154,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1712985556683710"
+    },
+    {
+      "id": "1705596770707389",
+      "title": "Try ChatGPT Business",
+      "creation_time": 1782398800,
+      "delivery_start": 1782425429,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1705596770707389"
+    },
+    {
+      "id": "1022568950359202",
+      "title": "Try ChatGPT Business",
+      "creation_time": 1782395944,
+      "delivery_start": 1782425538,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1022568950359202"
+    },
+    {
+      "id": "1409379357665478",
+      "title": "Try ChatGPT Business",
+      "creation_time": 1782395098,
+      "delivery_start": 1782421681,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1409379357665478"
+    },
+    {
+      "id": "2641552516259436",
+      "title": "Try ChatGPT Business",
+      "creation_time": 1782391756,
+      "delivery_start": 1782415275,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=2641552516259436"
+    },
+    {
+      "id": "1046809244572552",
+      "title": "Try Codex with ChatGPT Pro.",
+      "creation_time": 1782333873,
+      "delivery_start": 1782339006,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1046809244572552"
+    },
+    {
+      "id": "2291395051395373",
+      "title": "Try Codex with ChatGPT Pro.",
+      "creation_time": 1782333870,
+      "delivery_start": 1782339513,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=2291395051395373"
+    },
+    {
+      "id": "3130912863768030",
+      "title": "Try ChatGPT Business",
+      "creation_time": 1782329405,
+      "delivery_start": 1782348720,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=3130912863768030"
+    },
+    {
+      "id": "984285747748485",
+      "title": "Try ChatGPT Business",
+      "creation_time": 1782327356,
+      "delivery_start": 1782348767,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=984285747748485"
+    },
+    {
+      "id": "1588744129262463",
+      "title": "Try ChatGPT Business",
+      "creation_time": 1782326024,
+      "delivery_start": 1782355499,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1588744129262463"
+    },
+    {
+      "id": "2080040912943485",
+      "title": "Try ChatGPT Business",
+      "creation_time": 1782322448,
+      "delivery_start": 1782349730,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=2080040912943485"
+    },
+    {
+      "id": "3239597939581982",
+      "title": "Try ChatGPT Business",
+      "creation_time": 1782319393,
+      "delivery_start": 1782348670,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=3239597939581982"
+    },
+    {
+      "id": "1013237374927514",
+      "title": "Try ChatGPT Business",
+      "creation_time": 1782318944,
+      "delivery_start": 1782349231,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1013237374927514"
+    },
+    {
+      "id": "1352871866776251",
+      "title": "Try ChatGPT Business",
+      "creation_time": 1782318582,
+      "delivery_start": 1782352727,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1352871866776251"
+    },
+    {
+      "id": "844417015128552",
+      "title": "Try ChatGPT Business",
+      "creation_time": 1782317350,
+      "delivery_start": 1782349300,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=844417015128552"
+    },
+    {
+      "id": "1043820244641342",
+      "title": "Try ChatGPT Business today",
+      "creation_time": 1782250776,
+      "delivery_start": 1782255364,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1043820244641342"
+    },
+    {
+      "id": "1723884528970295",
+      "title": "Try ChatGPT Business today",
+      "creation_time": 1782250775,
+      "delivery_start": 1782255947,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1723884528970295"
+    },
+    {
+      "id": "838560632440877",
+      "title": "Try ChatGPT Business today",
+      "creation_time": 1782250775,
+      "delivery_start": 1782261558,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=838560632440877"
+    },
+    {
+      "id": "2107690399795919",
+      "title": "Try ChatGPT Business today",
+      "creation_time": 1782250775,
+      "delivery_start": 1782255432,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=2107690399795919"
+    },
+    {
+      "id": "861060813294730",
+      "title": "Try ChatGPT Business today",
+      "creation_time": 1782250775,
+      "delivery_start": 1782255375,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=861060813294730"
+    },
+    {
+      "id": "1027970752955824",
+      "title": "Try ChatGPT Business today",
+      "creation_time": 1782250775,
+      "delivery_start": 1782255363,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1027970752955824"
+    },
+    {
+      "id": "1343500197732596",
+      "title": "Try ChatGPT Business today",
+      "creation_time": 1782250775,
+      "delivery_start": 1782255391,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1343500197732596"
+    },
+    {
+      "id": "1707548423782199",
+      "title": "Try ChatGPT Business today",
+      "creation_time": 1782250775,
+      "delivery_start": 1782255370,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1707548423782199"
+    },
+    {
+      "id": "1799749908050430",
+      "title": "Try ChatGPT Business today",
+      "creation_time": 1782250774,
+      "delivery_start": 1782255107,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1799749908050430"
+    },
+    {
+      "id": "1527185368817739",
+      "title": "Try ChatGPT Business today",
+      "creation_time": 1782250774,
+      "delivery_start": 1782255704,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1527185368817739"
+    },
+    {
+      "id": "2802079700191682",
+      "title": "Try ChatGPT Business today",
+      "creation_time": 1782250774,
+      "delivery_start": 1782255323,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=2802079700191682"
+    },
+    {
+      "id": "1547727673551956",
+      "title": "Try ChatGPT Business today",
+      "creation_time": 1782250774,
+      "delivery_start": 1782256739,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1547727673551956"
+    },
+    {
+      "id": "977202058481125",
+      "title": "It's time to fly with Codex",
+      "creation_time": 1782141380,
+      "delivery_start": 1782401792,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=977202058481125"
+    },
+    {
+      "id": "969899022535914",
+      "title": "It's time to fly with Codex",
+      "creation_time": 1782141338,
+      "delivery_start": 1782401834,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=969899022535914"
+    },
+    {
+      "id": "1302434362036427",
+      "title": "It's time to fly with Codex",
+      "creation_time": 1782141322,
+      "delivery_start": 1782419189,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1302434362036427"
+    },
+    {
+      "id": "27394053250226185",
+      "title": "Try Codex today",
+      "creation_time": 1782140275,
+      "delivery_start": 1782246002,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=27394053250226185"
+    },
+    {
+      "id": "862448586479237",
+      "title": "Try Codex today",
+      "creation_time": 1782140275,
+      "delivery_start": 1782255177,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=862448586479237"
+    },
+    {
+      "id": "1688126128903659",
+      "title": "Upgrade any space with ChatGPT.",
+      "creation_time": 1781815472,
+      "delivery_start": 1781877970,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1688126128903659"
+    },
+    {
+      "id": "1318763589831004",
+      "title": "{{product.name}}",
+      "creation_time": 1781193056,
+      "delivery_start": 1781203084,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1318763589831004"
+    },
+    {
+      "id": "1776472800392427",
+      "title": "{{product.name}}",
+      "creation_time": 1781192656,
+      "delivery_start": 1781202378,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1776472800392427"
+    },
+    {
+      "id": "1306698221122923",
+      "title": "You can just build things",
+      "creation_time": 1781116411,
+      "delivery_start": 1781134984,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1306698221122923"
+    },
+    {
+      "id": "1744706969856086",
+      "title": "You can just build things",
+      "creation_time": 1781111622,
+      "delivery_start": 1781135609,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1744706969856086"
+    },
+    {
+      "id": "1339869428304310",
+      "title": "You can just build things",
+      "creation_time": 1781111618,
+      "delivery_start": 1781137286,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1339869428304310"
+    },
+    {
+      "id": "3876811359280748",
+      "title": "You can just build things",
+      "creation_time": 1781100311,
+      "delivery_start": 1781102453,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=3876811359280748"
+    },
+    {
+      "id": "1503014944932958",
+      "title": "You can just build things",
+      "creation_time": 1781100291,
+      "delivery_start": 1781108607,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1503014944932958"
+    },
+    {
+      "id": "1734621997711480",
+      "title": "You can just build things",
+      "creation_time": 1781100205,
+      "delivery_start": 1781110136,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1734621997711480"
+    },
+    {
+      "id": "3372590376235939",
+      "title": "You can just build things",
+      "creation_time": 1781100185,
+      "delivery_start": 1781110593,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=3372590376235939"
+    },
+    {
+      "id": "971689278808683",
+      "title": "Try Codex for free",
+      "creation_time": 1780428319,
+      "delivery_start": 1780513259,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=971689278808683"
+    },
+    {
+      "id": "1000792936252857",
+      "title": "Try Codex for free",
+      "creation_time": 1780421517,
+      "delivery_start": 1780507798,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1000792936252857"
+    }
+  ]
+}

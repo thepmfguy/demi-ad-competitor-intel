@@ -1,0 +1,362 @@
+{
+  "captured_date": "2026-06-30",
+  "page_id": "714727505056676",
+  "page_name": "Cursor",
+  "country": "US",
+  "active_status": "ACTIVE",
+  "estimated_total_count": 144,
+  "retrieved_count": 50,
+  "coverage_note": "API caps at 50 ads/query; full media set captured via browser network dump.",
+  "ads": [
+    {
+      "id": "998231979489796",
+      "title": "Build from anywhere with Cursor iOS",
+      "creation_time": 1782846721,
+      "delivery_start": 1782848917,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=998231979489796"
+    },
+    {
+      "id": "1026046630126886",
+      "title": "Build from anywhere with Cursor iOS",
+      "creation_time": 1782846583,
+      "delivery_start": 1782848537,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1026046630126886"
+    },
+    {
+      "id": "1299381685554675",
+      "title": "Build from anywhere with Cursor iOS",
+      "creation_time": 1782846562,
+      "delivery_start": 1782848564,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1299381685554675"
+    },
+    {
+      "id": "1046088451201851",
+      "title": "",
+      "creation_time": 1782842816,
+      "delivery_start": 1782844660,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1046088451201851"
+    },
+    {
+      "id": "1719248349092486",
+      "title": "",
+      "creation_time": 1782842533,
+      "delivery_start": 1782844472,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1719248349092486"
+    },
+    {
+      "id": "1349915350030691",
+      "title": "Tag Cursor in Slack",
+      "creation_time": 1782781943,
+      "delivery_start": 1782787026,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1349915350030691"
+    },
+    {
+      "id": "27990873280531015",
+      "title": "Review your agent's work, faster. | Review demos, not diffs.",
+      "creation_time": 1782533040,
+      "delivery_start": 1782535287,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=27990873280531015"
+    },
+    {
+      "id": "1568570071562802",
+      "title": "Review demos, not diffs.",
+      "creation_time": 1782529560,
+      "delivery_start": 1782542547,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1568570071562802"
+    },
+    {
+      "id": "998544106409766",
+      "title": "Tag Cursor in Slack.",
+      "creation_time": 1782529549,
+      "delivery_start": 1782531545,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=998544106409766"
+    },
+    {
+      "id": "4483151461954285",
+      "title": "Tag Cursor in Slack.",
+      "creation_time": 1782529524,
+      "delivery_start": 1782534647,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=4483151461954285"
+    },
+    {
+      "id": "1024697970007347",
+      "title": "Tag Cursor in Slack.",
+      "creation_time": 1782529503,
+      "delivery_start": 1782531682,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1024697970007347"
+    },
+    {
+      "id": "847022391533486",
+      "title": "Tag Cursor in Slack.",
+      "creation_time": 1782529459,
+      "delivery_start": 1782534624,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=847022391533486"
+    },
+    {
+      "id": "4419989018319229",
+      "title": "",
+      "creation_time": 1782499640,
+      "delivery_start": 1782520669,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=4419989018319229"
+    },
+    {
+      "id": "1706369740609596",
+      "title": "",
+      "creation_time": 1782483749,
+      "delivery_start": 1782525023,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1706369740609596"
+    },
+    {
+      "id": "768283983008787",
+      "title": "",
+      "creation_time": 1782483726,
+      "delivery_start": 1782524040,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=768283983008787"
+    },
+    {
+      "id": "1998449451546025",
+      "title": "Build with Cursor.",
+      "creation_time": 1782483721,
+      "delivery_start": 1782521300,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1998449451546025"
+    },
+    {
+      "id": "1564131321762817",
+      "title": "Build with Cursor.",
+      "creation_time": 1782483717,
+      "delivery_start": 1782524484,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1564131321762817"
+    },
+    {
+      "id": "1974020873229623",
+      "title": "",
+      "creation_time": 1782483713,
+      "delivery_start": 1782524411,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1974020873229623"
+    },
+    {
+      "id": "1029564786684025",
+      "title": "",
+      "creation_time": 1782483680,
+      "delivery_start": 1782525791,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1029564786684025"
+    },
+    {
+      "id": "3773731439433326",
+      "title": "",
+      "creation_time": 1782483675,
+      "delivery_start": 1782524461,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=3773731439433326"
+    },
+    {
+      "id": "1019075933827456",
+      "title": "",
+      "creation_time": 1782483671,
+      "delivery_start": 1782524441,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1019075933827456"
+    },
+    {
+      "id": "2567589873695953",
+      "title": "",
+      "creation_time": 1782483667,
+      "delivery_start": 1782524449,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=2567589873695953"
+    },
+    {
+      "id": "1370000695006222",
+      "title": "",
+      "creation_time": 1782483662,
+      "delivery_start": 1782526300,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1370000695006222"
+    },
+    {
+      "id": "1308120804819915",
+      "title": "",
+      "creation_time": 1782483658,
+      "delivery_start": 1782524214,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1308120804819915"
+    },
+    {
+      "id": "3092283054307955",
+      "title": "",
+      "creation_time": 1782483653,
+      "delivery_start": 1782518024,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=3092283054307955"
+    },
+    {
+      "id": "2249336089141608",
+      "title": "Build with Cursor.",
+      "creation_time": 1782483648,
+      "delivery_start": 1782524004,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=2249336089141608"
+    },
+    {
+      "id": "1058766139811033",
+      "title": "",
+      "creation_time": 1782483645,
+      "delivery_start": 1782515377,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1058766139811033"
+    },
+    {
+      "id": "1993067198056935",
+      "title": "",
+      "creation_time": 1782483641,
+      "delivery_start": 1782524125,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1993067198056935"
+    },
+    {
+      "id": "26909197128780841",
+      "title": "",
+      "creation_time": 1782483637,
+      "delivery_start": 1782524216,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=26909197128780841"
+    },
+    {
+      "id": "27796661776585916",
+      "title": "",
+      "creation_time": 1782483633,
+      "delivery_start": 1782521580,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=27796661776585916"
+    },
+    {
+      "id": "1015281044223644",
+      "title": "",
+      "creation_time": 1782483629,
+      "delivery_start": 1782520972,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1015281044223644"
+    },
+    {
+      "id": "3809273492547871",
+      "title": "",
+      "creation_time": 1782483619,
+      "delivery_start": 1782520762,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=3809273492547871"
+    },
+    {
+      "id": "1373466407933022",
+      "title": "",
+      "creation_time": 1782483583,
+      "delivery_start": 1782520921,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1373466407933022"
+    },
+    {
+      "id": "1020056150430096",
+      "title": "",
+      "creation_time": 1782483577,
+      "delivery_start": 1782522864,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1020056150430096"
+    },
+    {
+      "id": "1662171951739325",
+      "title": "",
+      "creation_time": 1782483573,
+      "delivery_start": 1782520888,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1662171951739325"
+    },
+    {
+      "id": "3016187425254179",
+      "title": "",
+      "creation_time": 1782483569,
+      "delivery_start": 1782520704,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=3016187425254179"
+    },
+    {
+      "id": "998256206448911",
+      "title": "",
+      "creation_time": 1782483564,
+      "delivery_start": 1782521487,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=998256206448911"
+    },
+    {
+      "id": "994453230017453",
+      "title": "",
+      "creation_time": 1782483560,
+      "delivery_start": 1782515924,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=994453230017453"
+    },
+    {
+      "id": "1041928975460223",
+      "title": "",
+      "creation_time": 1782483556,
+      "delivery_start": 1782520724,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1041928975460223"
+    },
+    {
+      "id": "2565470213856139",
+      "title": "Build with Cursor.",
+      "creation_time": 1782483553,
+      "delivery_start": 1782525073,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=2565470213856139"
+    },
+    {
+      "id": "1711301093234150",
+      "title": "Try Cursor.",
+      "creation_time": 1782483549,
+      "delivery_start": 1782524999,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1711301093234150"
+    },
+    {
+      "id": "2068698417075073",
+      "title": "",
+      "creation_time": 1782483545,
+      "delivery_start": 1782521105,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=2068698417075073"
+    },
+    {
+      "id": "998339639749153",
+      "title": "",
+      "creation_time": 1782483541,
+      "delivery_start": 1782515845,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=998339639749153"
+    },
+    {
+      "id": "1337640121881685",
+      "title": "",
+      "creation_time": 1782483537,
+      "delivery_start": 1782520680,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1337640121881685"
+    },
+    {
+      "id": "1803421400643068",
+      "title": "",
+      "creation_time": 1782483529,
+      "delivery_start": 1782520997,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1803421400643068"
+    },
+    {
+      "id": "1494503315242665",
+      "title": "",
+      "creation_time": 1782483525,
+      "delivery_start": 1782522048,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1494503315242665"
+    },
+    {
+      "id": "1329057212133567",
+      "title": "",
+      "creation_time": 1782483520,
+      "delivery_start": 1782515951,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1329057212133567"
+    },
+    {
+      "id": "1506181420496630",
+      "title": "",
+      "creation_time": 1782483517,
+      "delivery_start": 1782520940,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1506181420496630"
+    },
+    {
+      "id": "1561107008692475",
+      "title": "",
+      "creation_time": 1782483513,
+      "delivery_start": 1782520725,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=1561107008692475"
+    },
+    {
+      "id": "2624818317933989",
+      "title": "Build with Cursor.",
+      "creation_time": 1782483509,
+      "delivery_start": 1782515903,
+      "snapshot_url": "https://www.facebook.com/ads/library/?id=2624818317933989"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "concepts": {
+    "Brand storytelling / real proof": {
+      "proposition": "Long-form narrative proof: James the structural engineer, a black-hole astrophysicist, an athlete cycling Antarctica, the Kallaway math-breakthrough explainer, and a Boston Children's rare-disease study. Documentary-style credibility and reach plays, not direct response.",
+      "demi_play": "Demi can't match OpenAI's scale here, but the format is the lesson: one real customer's real outcome, told as a story, outperforms feature ads for trust. Film 1-2 mini case-study videos of a real team that runs on Demi."
+    },
+    "Codex Pro upsell ($100/mo)": {
+      "proposition": "Price-anchored upgrade ads: 'Codex on ChatGPT Pro, available now from $100/month', 'Ship faster'. Targets power users with a clear tier and speed promise.",
+      "demi_play": "Demi can run an explicit plan-tier ad once pricing is public: anchor on hours saved per week vs seat price. Keep it for a retargeting audience, not cold."
+    },
+    "Codex \u00b7 'You can just build things'": {
+      "proposition": "Aspirational UGC-style hooks ('Got a creative vision?', 'turn your side quest into your main quest', 'ready to finally start that startup?') that sell Codex as the thing that turns an idea into a shipped product. Emotional, founder-flavored, not feature-led.",
+      "demi_play": "Demi's equivalent of 'you can just build things' is 'you can just get it done.' Run a hook series where a stuck task ('that deck you've been avoiding', 'the follow-ups piling up in Slack') becomes done the moment Demi picks it up. Same aspirational, identity-led framing, pointed at knowledge work instead of code."
+    },
+    "ChatGPT Business \u00b7 'your new collaborator'": {
+      "proposition": "Team/work positioning: 'Meet your new collaborator', 'smoother workflows so you can grow without the growing pains', 'AI built for sales / marketing', 'close your next deal faster'. Role- and outcome-targeted B2B.",
+      "demi_play": "Demi already IS the collaborator; don't cede 'collaborator/coworker' to ChatGPT. Run role-targeted cuts (sales, marketing, ops) like OpenAI's 'AI built for ___', but show Demi acting across the workflow in Slack rather than a chat box you visit."
+    },
+    "Codex as a coworker (busywork)": {
+      "proposition": "The most Demi-adjacent OpenAI angle: 'Codex handles messages, appointments, and more to keep your business moving', 'handles busywork so you have less to worry about'. Positions Codex as an autonomous assistant, not just a coding tool.",
+      "demi_play": "This is Demi's core territory and OpenAI is now renting it. Respond directly: Demi was built as the coworker that handles messages, scheduling and follow-through inside the tools you already use, no IDE required. Contrast 'a coding tool that also does chores' vs 'a coworker, natively'."
+    },
+    "Codex \u00b7 developer-workflow proof": {
+      "proposition": "Concrete dev-pain demos: 'Fixing merge conflicts', 'Fixing broken PRs', 'Prototyping with Codex', 'turn complex changes into finished work'. Product-screen statics + short demos that prove competence on a named, painful job.",
+      "demi_play": "Mirror the named-pain-then-proof structure for Demi's jobs: 'Clearing your inbox backlog', 'Turning a thread into a doc', 'Chasing the 6 people who owe you replies'. Show the actual Demi surface doing it, not a talking head."
+    },
+    "Creator-whitelisted ChatGPT Business": {
+      "proposition": "High-volume creator/influencer whitelisting: ~14 near-identical ads running the same 'ChatGPT Business is a secure AI workspace for ambitious teams' copy from named handles (Erin Confortini, The Lucy Space, Sundas, Data Science Gal, Vincent Chan...). Borrowed credibility at scale via partner handles.",
+      "demi_play": "This is the single most copyable tactic for Demi. Recruit 10-15 operator/creator voices (Slack-heavy teams, founders, ops influencers), whitelist one tight script, and let it run from their handles. Trust transfers far better than brand-account ads in this category."
+    }
+  }
+}

@@ -23,6 +23,26 @@
       ],
       "active": true,
       "added": "2026-06-24"
+    },
+    {
+      "slug": "openai",
+      "name": "OpenAI",
+      "page_id": "434609730060978",
+      "dir": "openai-ads",
+      "country": "US",
+      "category": "AI model + agent platform (ChatGPT, Codex, Sora)",
+      "active": true,
+      "added": "2026-06-30"
+    },
+    {
+      "slug": "cursor",
+      "name": "Cursor",
+      "page_id": "714727505056676",
+      "dir": "cursor-ads",
+      "country": "US",
+      "category": "AI code editor / agentic coding",
+      "active": true,
+      "added": "2026-06-30"
     }
   ],
   "_howto": "Add a competitor: append an object with a unique slug, the Meta page_id, and a dir (folder name). Run the scan (see scripts/SCAN.md) and it gets indexed into dashboard.html alongside the others."

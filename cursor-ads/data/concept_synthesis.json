@@ -1,0 +1,48 @@
+{
+  "concepts": {
+    "Parallel agents / 'team of agents'": {
+      "proposition": "'Build faster with a team of agents', 'Cursor agents run in parallel', 'delegate your backlog', 'run multiple agents to move through your backlog'. Sells throughput via parallelism.",
+      "demi_play": "Demi's version of 'a team of agents' is 'a coworker who clears the whole backlog while you focus.' Same throughput promise, framed as delegation + peace of mind rather than parallel compute."
+    },
+    "'Review demos, not diffs'": {
+      "proposition": "'Review your agent's work, faster', 'Review demos, not diffs.' Sells a faster review/verification loop on agent output.",
+      "demi_play": "Demi's parallel is 'review the outcome, not the busywork.' Show Demi delivering a finished, skimmable result (a summary, a draft, a posted update) you approve in seconds."
+    },
+    "Cursor in Linear": {
+      "proposition": "'Assign Cursor to your Linear issues. Tag Cursor to investigate, fix, and create a PR.' Integration-led: meet developers inside the PM tool they already use.",
+      "demi_play": "Integration-led ads work. Run Demi's equivalents for the tools Demi plugs into (Slack, Teams, Notion, Gmail): 'Assign it to Demi right from [tool].' Each integration is its own targeted creative."
+    },
+    "Other / mixed": {
+      "proposition": "Assorted Cursor product and feature ads that don't cluster into a single dominant message.",
+      "demi_play": "No specific play; watch for emerging patterns on the next scan."
+    },
+    "'Tag Cursor in Slack'": {
+      "proposition": "Direct Demi-territory: UGC videos of people tagging Cursor in Slack to investigate an issue and open a PR for review in-thread. Sells the in-Slack, tag-to-delegate motion.",
+      "demi_play": "This is exactly Demi's native motion and Cursor is advertising into it. Demi should out-own '@mention me in Slack and it's handled' with louder, broader proof (not just code: docs, scheduling, follow-ups). Defend the category you were built for."
+    },
+    "Creator UGC \u00b7 indie-builder whitelisting": {
+      "proposition": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheetos font, Mixikid, Lingbuilds' weather station, ux.edward's coffee app, The Hippie Hacker 'I built an app while shopping'). Playful, hashtag-native (#CursorCreator, @trycursor), it sells Cursor through fun personal projects rather than enterprise proof.",
+      "demi_play": "The single highest-leverage tactic on this board for Demi. Cursor proves creator-whitelisted UGC scales in this category. Demi's version targets operators/builders showing a real win Demi handled ('Demi cleared my whole inbox while I was in meetings'). Recruit a roster, whitelist from their handles, let authenticity carry it. Pair with OpenAI's same move: both top advertisers lean on it."
+    },
+    "Origin \u00b7 git forge waitlist": {
+      "proposition": "Teaser/waitlist campaign for a new product, 'Origin', Cursor's AI-native git forge: 'the AI-native git forge your team has been waiting for', 'finally, a forge that keeps up with your agents.' Statics driving waitlist signups for an unreleased product.",
+      "demi_play": "The tactic to steal is the waitlist teaser: build demand for a not-yet-shipped Demi capability with a clean 'be first' creative. Cheap signal on what resonates before you build."
+    },
+    "Cursor iOS / build from anywhere": {
+      "proposition": "New surface launch: 'Build from anywhere with Cursor iOS', 'build, iterate, and ship on the go'. Expands the product to mobile and advertises the freedom angle.",
+      "demi_play": "If Demi has mobile or async reach, sell 'your coworker keeps working while you're away from your desk.' The emotional promise is freedom/continuity, same as Cursor's."
+    },
+    "Build with Cursor (product)": {
+      "proposition": "Core product brand: 'Build with Cursor', 'the new way to build software', 'go from prompt to PR', 'update your UI right in Cursor'. Straightforward product/feature ads.",
+      "demi_play": "Demi's flagship brand line is the 'AI coworker' equivalent: 'Get it done with Demi.' Keep one always-on product creative that states the core promise plainly for cold traffic."
+    },
+    "Multi-model \u00b7 'no lock-in'": {
+      "proposition": "'Plan with one model, implement with another', 'every frontier model in one place', 'test three models, ship the best', 'no lock-in'. Sells optionality and neutrality as the wedge.",
+      "demi_play": "Demi can own 'no lock-in' at the workflow layer: works across Slack, Teams, email, your stack, not a walled garden. Translate Cursor's model-neutrality into tool-neutrality for Demi."
+    },
+    "Composer 2.5 model launch": {
+      "proposition": "Heavy launch push for Cursor's own model: 'Composer 2.5 brings frontier-level coding intelligence at a fraction of the cost', 'specialized for coding tasks', 'intelligent, fast, and cost-efficient'. Product/model statics run at high volume.",
+      "demi_play": "Demi doesn't sell a model, but the move is 'our own thing, frontier quality, lower cost.' If Demi has proprietary agent tech, name it and run a launch burst the same way. Otherwise borrow the 'frontier capability without the frontier price/effort' value frame."
+    }
+  }
+}

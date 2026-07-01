@@ -5,3 +5,9 @@
 node_modules/
 *.log
 scratchpad/
+studio/generated/
+studio/slates/
+__pycache__/
+*.pyc
+studio/.venv/
+studio/

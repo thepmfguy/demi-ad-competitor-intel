@@ -73,6 +73,36 @@ def request_scan(slug=None):
     return {"ok": True, "command": cmd,
             "message": f"Scan requested. Run `{cmd}` in Claude Code to execute it now."}
 
+def studio_jobs():
+    """List generated Demi creatives in studio/generated/ that have a final asset."""
+    gdir = os.path.join(ROOT, "studio", "generated")
+    out = []
+    if not os.path.isdir(gdir):
+        return out
+    for jid in sorted(os.listdir(gdir)):
+        d = os.path.join(gdir, jid)
+        job = _load(os.path.join(d, "job.json"))
+        if not job:
+            continue
+        ext = "mp4" if job.get("format", "").startswith("video") else "png"
+        final = os.path.join(d, f"final.{ext}")
+        raw = os.path.join(d, f"raw.{ext}")
+        has_final = os.path.exists(final)
+        src = f"studio/generated/{jid}/final.{ext}" if has_final else (
+            f"studio/generated/{jid}/raw.{ext}" if os.path.exists(raw) else "")
+        if not src:
+            continue
+        out.append({
+            "job_id": jid, "concept": job.get("concept", ""),
+            "format": job.get("format", "static"),
+            "type": "video" if ext == "mp4" else "image",
+            "src": src, "composited": has_final,
+            "demi_action": job.get("demi_action", ""),
+            "copy": job.get("copy", {}), "model": job.get("model", ""),
+            "demo": bool(job.get("demo")), "status": job.get("status", ""),
+        })
+    return out
+
 def gather():
     cfg = _load(CONFIG, {}) or {}
     competitors, creatives, concepts = [], [], []
@@ -102,7 +132,18 @@ def gather():
             return bool(fs and latest and fs == latest and len(dates) > 1)
         # build this competitor's creatives
         cre_c = []
-        for key, v in vman.items():
+        # Two video models:
+        #  - Viktor: video ads live in vman (real mp4 + thumb); iman posters are hidden.
+        #  - OpenAI/Cursor: video ads are iman "video_frame" entries (poster + concept),
+        #    with the mp4 attached via video_file. Here vman is just a download artifact,
+        #    so suppress it entirely to avoid concept-less duplicates.
+        iman_video_model = any(im.get("kind") == "video_frame" for im in iman.values())
+        attached = set()
+        for im in iman.values():
+            m = re.search(r"video_(\d+)_", im.get("video_file") or "")
+            if m:
+                attached.add(m.group(1))
+        for key, v in ({} if iman_video_model else vman).items():
             fn = os.path.basename(v["file"]); stem = fn.replace(".mp4", ".jpg")
             has_thumb = os.path.exists(os.path.join(ROOT, cdir, "creatives", "thumbs", stem))
             fs = v.get("first_seen") or first_date
@@ -114,10 +155,16 @@ def gather():
                 "first_seen": fs, "month": (fs or "")[:7], "is_new": is_new(fs), **brief_of(key)})
         for key, im in static_imgs.items():
             fn = os.path.basename(im["file"]); fs = im.get("first_seen") or first_date
+            # video_frame = a video ad. If we downloaded the mp4 it plays (src=video,
+            # thumb=poster); otherwise it's poster-only (src="", thumb=poster).
+            is_vid = im.get("kind") == "video_frame"
+            path = f"{cdir}/creatives/images/{fn}"
+            vfile = im.get("video_file")
             cre_c.append({
-                "competitor": c["slug"], "type": "static",
-                "src": f"{cdir}/creatives/images/{fn}", "thumb": "",
-                "dur": 0, "asset": key,
+                "competitor": c["slug"], "type": "video" if is_vid else "static",
+                "src": (f"{cdir}/{vfile}" if vfile else "") if is_vid else path,
+                "thumb": path if is_vid else "",
+                "dur": im.get("duration_s", 0) if is_vid else 0, "asset": key,
                 "first_seen": fs, "month": (fs or "")[:7], "is_new": is_new(fs), **brief_of(key)})
         creatives.extend(cre_c)
 
@@ -142,17 +189,21 @@ def gather():
                 "examples": examples})
         concepts.extend(comp_concepts)
 
+        img_video = sum(1 for im in static_imgs.values() if im.get("kind") == "video_frame")
+        img_static = sum(1 for im in static_imgs.values() if im.get("kind") != "video_frame")
+        vman_shown = 0 if iman_video_model else len(vman)
         competitors.append({
             "slug": c["slug"], "name": c["name"], "category": c.get("category", ""),
             "page_id": c.get("page_id", ""), "scan_dates": dates,
             "last_scan": dates[-1] if dates else None,
             "active_total": latest_total(cdir),
-            "n_video": len(vman), "n_static": len(static_imgs), "n_analyzed": total,
+            "n_video": vman_shown + img_video, "n_static": img_static, "n_analyzed": total,
             "top_concepts": [{"name": cc["name"], "count": cc["count"]} for cc in comp_concepts[:4]],
             "status": "pending" if pending else "active",
         })
     return {"competitors": competitors, "creatives": creatives,
-            "concepts": concepts, "owner": cfg.get("owner", {}), "schedule": schedule_info()}
+            "concepts": concepts, "owner": cfg.get("owner", {}), "schedule": schedule_info(),
+            "studio": studio_jobs()}
 
 def add_competitor(name, page_id_or_url, country="US", category=""):
     cfg = _load(CONFIG, {}) or {}

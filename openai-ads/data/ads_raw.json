@@ -1,0 +1,976 @@
+[
+  {
+    "ad_id": "1339869428304310",
+    "format": "video",
+    "started": "Jun 10, 2026",
+    "body": "Got a creative vision? Codex helps bring it to life. Try Codex for free today.",
+    "headline": "You can just build things",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_720486313_1511432483780209_1209320130727720655_n.jpg",
+    "files": [
+      "image_720486313_1511432483780209_1209320130727720655_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_1401741088451658_15s.mp4",
+    "concept_key": "codex-build"
+  },
+  {
+    "ad_id": "971689278808683",
+    "format": "static",
+    "started": "Jun 3, 2026",
+    "body": "Multiply your output. Codex, available with ChatGPT.",
+    "headline": "Try Codex for free",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_710827473_1299313735748235_199179961749341852_n.jpg",
+    "files": [
+      "image_710827473_1299313735748235_199179961749341852_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "codex-devloop"
+  },
+  {
+    "ad_id": "977202058481125",
+    "format": "video",
+    "started": "Jun 25, 2026",
+    "body": "Codex takes you from idea to implementation at light speed. Try Codex for free today.",
+    "headline": "It's time to fly with Codex",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_729939749_1022895950214653_1784341875968895147_n.jpg",
+    "files": [
+      "image_729939749_1022895950214653_1784341875968895147_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_1491000049435311_15s.mp4",
+    "concept_key": "codex-devloop"
+  },
+  {
+    "ad_id": "1744706969856086",
+    "format": "video",
+    "started": "Jun 10, 2026",
+    "body": "For anyone who's been putting off that project, Codex is here to make it happen. Try Codex for free today.",
+    "headline": "You can just build things",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_722245117_1018151567620674_3327245809341789323_n.jpg",
+    "files": [
+      "image_722245117_1018151567620674_3327245809341789323_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_1655910529012256_15s.mp4",
+    "concept_key": "codex-build"
+  },
+  {
+    "ad_id": "1734621997711480",
+    "format": "video",
+    "started": "Jun 10, 2026",
+    "body": "When you want more ROI on your workload, Codex has got you. Try it for free today.",
+    "headline": "You can just build things",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_721297912_829188953347303_5296881131077376829_n.jpg",
+    "files": [
+      "image_721297912_829188953347303_5296881131077376829_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_1625140115234332_15s.mp4",
+    "concept_key": "codex-build"
+  },
+  {
+    "ad_id": "1567783388251938",
+    "format": "static",
+    "started": "Jun 3, 2026",
+    "body": "Start building today. Codex, available with ChatGPT.",
+    "headline": "Try Codex for free",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_713784154_746253128546457_4845900766395309824_n.jpg",
+    "files": [
+      "image_713784154_746253128546457_4845900766395309824_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "codex-devloop"
+  },
+  {
+    "ad_id": "1503014944932958",
+    "format": "video",
+    "started": "Jun 10, 2026",
+    "body": "Want to turn your side quest into your main quest? Codex is ready when you are. Try it for free today.",
+    "headline": "You can just build things",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_720011132_1513045263558951_8773439685680009999_n.jpg",
+    "files": [
+      "image_720011132_1513045263558951_8773439685680009999_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_1681098943152168_15s.mp4",
+    "concept_key": "codex-build"
+  },
+  {
+    "ad_id": "1367201021887772",
+    "format": "video",
+    "started": "May 8, 2026",
+    "body": "Don't let merge-related issues slow you down. Keep PRs moving with Codex. Try Codex for Free.",
+    "headline": "Fixing merge conflicts with Codex",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_690630584_1754832982167332_7911808182745403224_n.jpg",
+    "files": [
+      "image_690630584_1754832982167332_7911808182745403224_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_893616923435211_37s.mp4",
+    "concept_key": "codex-devloop"
+  },
+  {
+    "ad_id": "2424816878031768",
+    "format": "video",
+    "started": "May 8, 2026",
+    "body": "Faster prototyping shortens feedback loops. Codex helps teams get there sooner. Try Codex for Free.",
+    "headline": "Prototyping with Codex",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_690638541_2259468281529856_3685323307007305144_n.jpg",
+    "files": [
+      "image_690638541_2259468281529856_3685323307007305144_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_2007096136892647_29s.mp4",
+    "concept_key": "codex-devloop"
+  },
+  {
+    "ad_id": "899392599869488",
+    "format": "static",
+    "started": "Jun 28, 2026",
+    "body": "For James Costello, demolition has always been about understanding how things come together before taking them apart. As a structural engineer overseeing some of New York City's most complex high-rise demolition projects, he brings years of experience, precision, and problem-solving into every project. Beyond the skyline, James is also growing DEMTEC, a demolition business built from his family's roots in the industry. Today, James uses ChatGPT to help navigate that complexity. From reviewing lengthy contracts and identifying important details to organizing documentation and creating construction plans, ChatGPT helps him move through critical workflows faster and with more confidence.",
+    "headline": "",
+    "cta": "Learn more",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_731357011_1731883204492162_3291346168740210805_n.jpg",
+    "files": [
+      "image_731357011_1731883204492162_3291346168740210805_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "brand-story"
+  },
+  {
+    "ad_id": "1000792936252857",
+    "format": "static",
+    "started": "Jun 3, 2026",
+    "body": "Turn ideas into prototypes faster. Codex, available with ChatGPT.",
+    "headline": "Try Codex for free",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_710613608_2817554435258160_6400174192506629114_n.jpg",
+    "files": [
+      "image_710613608_2817554435258160_6400174192506629114_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "codex-devloop"
+  },
+  {
+    "ad_id": "1776472800392427",
+    "format": "video",
+    "started": "Jun 11, 2026",
+    "body": "Meet CK, a computational astrophysicist creating new black hole simulations with Codex.",
+    "headline": "A computational astrophysicist is exploring the edges of the known universe as he works to construct the first moving image of a black hole.",
+    "cta": "Learn More",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_719483158_1003402162177350_6955123297959863898_n.jpg",
+    "files": [
+      "image_719483158_1003402162177350_6955123297959863898_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_1314930844101687_30s.mp4",
+    "concept_key": "brand-story"
+  },
+  {
+    "ad_id": "1554270183093992",
+    "format": "static",
+    "started": "May 8, 2026",
+    "body": "Turn complex changes into finished work. Codex, available with ChatGPT.",
+    "headline": "Try Codex for free",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_688805631_830606999643597_6507151746512955096_n.jpg",
+    "files": [
+      "image_688805631_830606999643597_6507151746512955096_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "codex-devloop"
+  },
+  {
+    "ad_id": "1306698221122923",
+    "format": "video",
+    "started": "Jun 10, 2026",
+    "body": "You know that idea you've always had? Codex makes it real. Try Codex for free today.",
+    "headline": "You can just build things",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_719191948_1006541462115808_7533774614188550459_n.jpg",
+    "files": [
+      "image_719191948_1006541462115808_7533774614188550459_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_1798387971544498_15s.mp4",
+    "concept_key": "codex-build"
+  },
+  {
+    "ad_id": "964016993098345",
+    "format": "video",
+    "started": "May 8, 2026",
+    "body": "Use Codex to keep your PRs green and your project shipping. Try Codex for Free.",
+    "headline": "Fixing broken PRs with Codex",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_691803861_1295058988793529_8144457111269655055_n.jpg",
+    "files": [
+      "image_691803861_1295058988793529_8144457111269655055_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_924935260430426_36s.mp4",
+    "concept_key": "codex-devloop"
+  },
+  {
+    "ad_id": "945993881573821",
+    "format": "static",
+    "started": "May 8, 2026",
+    "body": "Built to scale with you from the start. Codex, available with ChatGPT.",
+    "headline": "Try Codex for free",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_690654011_905950155783888_4738139830793352354_n.jpg",
+    "files": [
+      "image_690654011_905950155783888_4738139830793352354_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "codex-devloop"
+  },
+  {
+    "ad_id": "3876811359280748",
+    "format": "video",
+    "started": "Jun 10, 2026",
+    "body": "Ready to finally start that startup? Codex makes it a reality. Try it for free today.",
+    "headline": "You can just build things",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_720654823_869404622302841_1215301021345091222_n.jpg",
+    "files": [
+      "image_720654823_869404622302841_1215301021345091222_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_1535789451402584_15s.mp4",
+    "concept_key": "codex-build"
+  },
+  {
+    "ad_id": "969899022535914",
+    "format": "video",
+    "started": "Jun 25, 2026",
+    "body": "Codex takes you from idea to implementation at light speed. Try Codex for free today.",
+    "headline": "It's time to fly with Codex",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_728653424_4495106567401742_9072310811905553218_n.jpg",
+    "files": [
+      "image_728653424_4495106567401742_9072310811905553218_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_3867481270213566_15s.mp4",
+    "concept_key": "codex-devloop"
+  },
+  {
+    "ad_id": "1302434362036427",
+    "format": "video",
+    "started": "Jun 25, 2026",
+    "body": "Codex takes you from idea to implementation at light speed. Try Codex for free today.",
+    "headline": "It's time to fly with Codex",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_729180098_999108639701715_7501690494688290912_n.jpg",
+    "files": [
+      "image_729180098_999108639701715_7501690494688290912_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_1996434574331766_15s.mp4",
+    "concept_key": "codex-devloop"
+  },
+  {
+    "ad_id": "3372590376235939",
+    "format": "video",
+    "started": "Jun 10, 2026",
+    "body": "Working on something big? Codex is the building partner you need. Try it for free today.",
+    "headline": "You can just build things",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_721516781_28094526373470976_7681062818731825695_n.jpg",
+    "files": [
+      "image_721516781_28094526373470976_7681062818731825695_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_1698685964499861_15s.mp4",
+    "concept_key": "codex-devloop"
+  },
+  {
+    "ad_id": "1788750982127355",
+    "format": "static",
+    "started": "May 8, 2026",
+    "body": "Take your product from first-pass to release-ready. Codex, available with ChatGPT.",
+    "headline": "Try Codex for free",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_688839622_1537463161135467_8028365608354065549_n.jpg",
+    "files": [
+      "image_688839622_1537463161135467_8028365608354065549_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "codex-devloop"
+  },
+  {
+    "ad_id": "1799749908050430",
+    "format": "static",
+    "started": "Jun 23, 2026",
+    "body": "Meet your new collaborator. Whether you're analyzing, brainstorming, or drafting, you can do it all with ChatGPT Business.",
+    "headline": "Try ChatGPT Business today",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_722605352_1687464328963946_1659942120387330242_n.jpg",
+    "files": [
+      "image_722605352_1687464328963946_1659942120387330242_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "chatgpt-business"
+  },
+  {
+    "ad_id": "2428506124326865",
+    "format": "video",
+    "started": "Jun 25, 2026",
+    "body": "Unlock expert analysis and insights for your next campaign with ChatGPT Business.",
+    "headline": "AI built for marketing.",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_731199704_1680476056548337_640552202811135329_n.jpg",
+    "files": [
+      "image_731199704_1680476056548337_640552202811135329_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_901217106233208_9s.mp4",
+    "concept_key": "chatgpt-business"
+  },
+  {
+    "ad_id": "1688126128903659",
+    "format": "static",
+    "started": "Jun 19, 2026",
+    "body": "CAROUSEL: CHATGPT.COM Upgrade any space with ChatGPT. Learn More (x6 cards)",
+    "headline": "",
+    "cta": "Learn More",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_726232249_2244254256322670_2191409774277683053_n.jpg",
+    "files": [
+      "image_726232249_2244254256322670_2191409774277683053_n.jpg",
+      "image_724336198_2204406210361883_8205942163680767169_n.jpg",
+      "image_724894468_2106951153368895_2581577801615402836_n.jpg",
+      "image_723675616_1487173892612569_6198540309101668432_n.jpg",
+      "image_725037679_4313100722244110_5815452332199326359_n.jpg",
+      "image_727178079_2416223008873934_3107899005271678868_n.jpg"
+    ],
+    "n_versions": 6,
+    "video_file": null,
+    "concept_key": "brand-story"
+  },
+  {
+    "ad_id": "1723884528970295",
+    "format": "static",
+    "started": "Jun 23, 2026",
+    "body": "From planning to final draft, and all the tasks in between, keep the momentum of your work going with ChatGPT Business.",
+    "headline": "Try ChatGPT Business today",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_725006179_1585701833260975_7546461605064033249_n.jpg",
+    "files": [
+      "image_725006179_1585701833260975_7546461605064033249_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "chatgpt-business"
+  },
+  {
+    "ad_id": "838560632440877",
+    "format": "static",
+    "started": "Jun 23, 2026",
+    "body": "ChatGPT Business helps you create smoother workflows so your company can grow without the growing pains.",
+    "headline": "Try ChatGPT Business today",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_727236143_1026069746529029_1485423245579839226_n.jpg",
+    "files": [
+      "image_727236143_1026069746529029_1485423245579839226_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "chatgpt-business"
+  },
+  {
+    "ad_id": "2107690399795919",
+    "format": "static",
+    "started": "Jun 23, 2026",
+    "body": "Meet your new collaborator. Whether you're analyzing, brainstorming, or drafting, you can do it all with ChatGPT Business.",
+    "headline": "Try ChatGPT Business today",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_725279661_1493631385265654_879413290600104314_n.jpg",
+    "files": [
+      "image_725279661_1493631385265654_879413290600104314_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "chatgpt-business"
+  },
+  {
+    "ad_id": "1318763589831004",
+    "format": "video",
+    "started": "Jun 11, 2026",
+    "body": "Meet James, the athlete training to cycle across Antarctica with ChatGPT.",
+    "headline": "",
+    "cta": "Learn More",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_719127378_1348060777259530_755737946365603851_n.jpg",
+    "files": [
+      "image_719127378_1348060777259530_755737946365603851_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_1711702280021156_30s.mp4",
+    "concept_key": "brand-story"
+  },
+  {
+    "ad_id": "1959923094640455",
+    "format": "video",
+    "started": "Jun 25, 2026",
+    "body": "Close your next deal faster with ChatGPT Business.",
+    "headline": "AI built for sales.",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_731787694_1334699208797975_2649205417722762645_n.jpg",
+    "files": [
+      "image_731787694_1334699208797975_2649205417722762645_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_1440815080594888_9s.mp4",
+    "concept_key": "chatgpt-business"
+  },
+  {
+    "ad_id": "844417015128552",
+    "format": "video",
+    "started": "Jun 24, 2026",
+    "body": "ChatGPT Business is a secure AI workspace for ambitious teams, with ChatGPT, Codex, and our most advanced models for work.",
+    "headline": "Try ChatGPT Business",
+    "cta": "Sign up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_727542812_1368391525184117_2568566018220178989_n.jpg",
+    "files": [
+      "image_727542812_1368391525184117_2568566018220178989_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_1725125565164751_50s.mp4",
+    "concept_key": "creator-ugc"
+  },
+  {
+    "ad_id": "1046809244572552",
+    "format": "static",
+    "started": "Jun 24, 2026",
+    "body": "Turn complex changes into finished work, fast. Codex on ChatGPT Pro, available now from $100/month.",
+    "headline": "Try Codex with ChatGPT Pro.",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_729768953_1544645643928306_3781983997956507560_n.jpg",
+    "files": [
+      "image_729768953_1544645643928306_3781983997956507560_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "codex-pro"
+  },
+  {
+    "ad_id": "1013237374927514",
+    "format": "video",
+    "started": "Jun 24, 2026",
+    "body": "ChatGPT Business is a secure AI workspace for ambitious teams, with ChatGPT, Codex, and our most advanced models for work.",
+    "headline": "Try ChatGPT Business",
+    "cta": "Sign up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_729991806_983405107643659_5866379398505908546_n.jpg",
+    "files": [
+      "image_729991806_983405107643659_5866379398505908546_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_997858196215370_55s.mp4",
+    "concept_key": "creator-ugc"
+  },
+  {
+    "ad_id": "1409379357665478",
+    "format": "video",
+    "started": "Jun 25, 2026",
+    "body": "ChatGPT Business is a secure AI workspace for ambitious teams, with ChatGPT, Codex, and our most advanced models for work.",
+    "headline": "Try ChatGPT Business",
+    "cta": "Sign up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_731338993_862876673113799_4391424925762689407_n.jpg",
+    "files": [
+      "image_731338993_862876673113799_4391424925762689407_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_2109327482956110_97s.mp4",
+    "concept_key": "creator-ugc"
+  },
+  {
+    "ad_id": "861060813294730",
+    "format": "static",
+    "started": "Jun 23, 2026",
+    "body": "ChatGPT Business helps you create smoother workflows so your company can grow without the growing pains.",
+    "headline": "Try ChatGPT Business today",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_725362105_1446174200886115_34301022472046030_n.jpg",
+    "files": [
+      "image_725362105_1446174200886115_34301022472046030_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "chatgpt-business"
+  },
+  {
+    "ad_id": "1027970752955824",
+    "format": "static",
+    "started": "Jun 23, 2026",
+    "body": "Meet your new collaborator. Whether you're analyzing, brainstorming, or drafting, you can do it all with ChatGPT Business.",
+    "headline": "Try ChatGPT Business today",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_727323180_1045326504487693_1759149811362696014_n.jpg",
+    "files": [
+      "image_727323180_1045326504487693_1759149811362696014_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "chatgpt-business"
+  },
+  {
+    "ad_id": "3130912863768030",
+    "format": "video",
+    "started": "Jun 24, 2026",
+    "body": "ChatGPT Business is a secure AI workspace for ambitious teams, with ChatGPT, Codex, and our most advanced models for work.",
+    "headline": "Try ChatGPT Business",
+    "cta": "Sign up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_731195903_2010882762862247_8333816627563680414_n.jpg",
+    "files": [
+      "image_731195903_2010882762862247_8333816627563680414_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_1014891934725737_95s.mp4",
+    "concept_key": "creator-ugc"
+  },
+  {
+    "ad_id": "4338756669725272",
+    "format": "video",
+    "started": "Jun 29, 2026",
+    "body": "OpenAI just solved one of the most famous math problems in the world. The Unit Distance Problem. And it sounds super nerdy, but this moment will go down as one of the most important breakthroughs in the future of humanity. The interesting part about this story is not actually the problem itself. It's the way the AI model came up with the solution. For the first time ever, AI models have shown the ability for raw creativity. Follow @kallaway for more videos like this. #ai #artificialintelligence #tech #technology #openai",
+    "headline": "Kallaway AI",
+    "cta": "Learn more",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_729293598_1527958152395212_8495192264554883544_n.jpg",
+    "files": [
+      "image_729293598_1527958152395212_8495192264554883544_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_968684102605168_72s.mp4",
+    "concept_key": "brand-story"
+  },
+  {
+    "ad_id": "1343500197732596",
+    "format": "static",
+    "started": "Jun 23, 2026",
+    "body": "Meet your new collaborator. Whether you're analyzing, brainstorming, or drafting, you can do it all with ChatGPT Business.",
+    "headline": "Try ChatGPT Business today",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_726411937_1203142248569584_7132193096513956244_n.jpg",
+    "files": [
+      "image_726411937_1203142248569584_7132193096513956244_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "chatgpt-business"
+  },
+  {
+    "ad_id": "1705596770707389",
+    "format": "video",
+    "started": "Jun 25, 2026",
+    "body": "ChatGPT Business is a secure AI workspace for ambitious teams, with ChatGPT, Codex, and our most advanced models for work.",
+    "headline": "Try ChatGPT Business",
+    "cta": "Sign up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_730104330_1581574773388065_2937364504508400344_n.jpg",
+    "files": [
+      "image_730104330_1581574773388065_2937364504508400344_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_2741232202961414_75s.mp4",
+    "concept_key": "creator-ugc"
+  },
+  {
+    "ad_id": "1043820244641342",
+    "format": "static",
+    "started": "Jun 23, 2026",
+    "body": "From planning to final draft, and all the tasks in between, keep the momentum of your work going with ChatGPT Business.",
+    "headline": "Try ChatGPT Business today",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_726645177_1697277641539348_5426012581535189521_n.jpg",
+    "files": [
+      "image_726645177_1697277641539348_5426012581535189521_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "chatgpt-business"
+  },
+  {
+    "ad_id": "1527185368817739",
+    "format": "static",
+    "started": "Jun 23, 2026",
+    "body": "Meet your new collaborator. Whether you're analyzing, brainstorming, or drafting, you can do it all with ChatGPT Business.",
+    "headline": "Try ChatGPT Business today",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_720831905_1605921397564005_6417297821652627950_n.jpg",
+    "files": [
+      "image_720831905_1605921397564005_6417297821652627950_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "chatgpt-business"
+  },
+  {
+    "ad_id": "2802079700191682",
+    "format": "static",
+    "started": "Jun 23, 2026",
+    "body": "Meet your new collaborator. Whether you're analyzing, brainstorming, or drafting, you can do it all with ChatGPT Business.",
+    "headline": "Try ChatGPT Business today",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_726645156_3985820055045486_1081574743390595224_n.jpg",
+    "files": [
+      "image_726645156_3985820055045486_1081574743390595224_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "chatgpt-business"
+  },
+  {
+    "ad_id": "984285747748485",
+    "format": "video",
+    "started": "Jun 24, 2026",
+    "body": "ChatGPT Business is a secure AI workspace for ambitious teams, with ChatGPT, Codex, and our most advanced models for work.",
+    "headline": "Try ChatGPT Business",
+    "cta": "Sign up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_730069476_1046768937874792_3486640317018170894_n.jpg",
+    "files": [
+      "image_730069476_1046768937874792_3486640317018170894_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_999504043071997_72s.mp4",
+    "concept_key": "creator-ugc"
+  },
+  {
+    "ad_id": "2641552516259436",
+    "format": "video",
+    "started": "Jun 25, 2026",
+    "body": "ChatGPT Business is a secure AI workspace for ambitious teams, with ChatGPT, Codex, and our most advanced models for work.",
+    "headline": "Try ChatGPT Business",
+    "cta": "Sign up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_729375659_1653976352337213_4572622713554477723_n.jpg",
+    "files": [
+      "image_729375659_1653976352337213_4572622713554477723_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_1909640880013014_54s.mp4",
+    "concept_key": "creator-ugc"
+  },
+  {
+    "ad_id": "3239597939581982",
+    "format": "video",
+    "started": "Jun 24, 2026",
+    "body": "ChatGPT Business is a secure AI workspace for ambitious teams, with ChatGPT, Codex, and our most advanced models for work.",
+    "headline": "Try ChatGPT Business",
+    "cta": "Sign up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_730473933_1971640556884845_8815562373497607838_n.jpg",
+    "files": [
+      "image_730473933_1971640556884845_8815562373497607838_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_1029075082929390_60s.mp4",
+    "concept_key": "creator-ugc"
+  },
+  {
+    "ad_id": "1352871866776251",
+    "format": "video",
+    "started": "Jun 24, 2026",
+    "body": "ChatGPT Business is a secure AI workspace for ambitious teams, with ChatGPT, Codex, and our most advanced models for work.",
+    "headline": "Try ChatGPT Business",
+    "cta": "Sign up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_729016204_1656694288770533_4683817611677768483_n.jpg",
+    "files": [
+      "image_729016204_1656694288770533_4683817611677768483_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_1772334670435153_56s.mp4",
+    "concept_key": "creator-ugc"
+  },
+  {
+    "ad_id": "1712985556683710",
+    "format": "video",
+    "started": "Jun 25, 2026",
+    "body": "ChatGPT Business is a secure AI workspace for ambitious teams, with ChatGPT, Codex, and our most advanced models for work.",
+    "headline": "Try ChatGPT Business",
+    "cta": "Sign up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_729029048_1422867589611559_4136383690331754629_n.jpg",
+    "files": [
+      "image_729029048_1422867589611559_4136383690331754629_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_984552531241512_52s.mp4",
+    "concept_key": "creator-ugc"
+  },
+  {
+    "ad_id": "2080040912943485",
+    "format": "video",
+    "started": "Jun 24, 2026",
+    "body": "ChatGPT Business is a secure AI workspace for ambitious teams, with ChatGPT, Codex, and our most advanced models for work.",
+    "headline": "Try ChatGPT Business",
+    "cta": "Sign up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_728370022_1002886359259150_1931450207966159941_n.jpg",
+    "files": [
+      "image_728370022_1002886359259150_1931450207966159941_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_2044782559766007_36s.mp4",
+    "concept_key": "creator-ugc"
+  },
+  {
+    "ad_id": "1022568950359202",
+    "format": "video",
+    "started": "Jun 25, 2026",
+    "body": "ChatGPT Business is a secure AI workspace for ambitious teams, with ChatGPT, Codex, and our most advanced models for work.",
+    "headline": "Try ChatGPT Business",
+    "cta": "Sign up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_729438350_1566102294878042_9156866204472048952_n.jpg",
+    "files": [
+      "image_729438350_1566102294878042_9156866204472048952_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_955499214130676_46s.mp4",
+    "concept_key": "creator-ugc"
+  },
+  {
+    "ad_id": "1707548423782199",
+    "format": "static",
+    "started": "Jun 23, 2026",
+    "body": "ChatGPT Business helps you create smoother workflows so your company can grow without the growing pains.",
+    "headline": "Try ChatGPT Business today",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_725817038_1344338577803019_7249938066156542199_n.jpg",
+    "files": [
+      "image_725817038_1344338577803019_7249938066156542199_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "chatgpt-business"
+  },
+  {
+    "ad_id": "27394053250226185",
+    "format": "static",
+    "started": "Jun 23, 2026",
+    "body": "Codex handles messages, appointments, and more to keep your business moving.",
+    "headline": "Try Codex today",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_720317805_2492161544555045_1653283577484299013_n.jpg",
+    "files": [
+      "image_720317805_2492161544555045_1653283577484299013_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "codex-assistant"
+  },
+  {
+    "ad_id": "1521323459796673",
+    "format": "static",
+    "started": "Jun 29, 2026 \u00b7 Total active time 22 hrs",
+    "body": "Codex handles busywork like messages and appointments so you have less to worry about.",
+    "headline": "Try Codex today",
+    "cta": "Learn More",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_719301963_1541881020940534_9063780861170664572_n.jpg",
+    "files": [
+      "image_719301963_1541881020940534_9063780861170664572_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "codex-assistant"
+  },
+  {
+    "ad_id": "1035665692374194",
+    "format": "static",
+    "started": "Jun 30, 2026 \u00b7 Total active time 6 hrs",
+    "body": "Together with researchers at @bostonchildrens and @harvard, clinicians used o3 Deep Research to help revisit previously unsolved rare pediatric disease cases, and find answers for families who had waited years. The team reanalyzed 376 de-identified cases, helping identify 18 diagnoses across neurodevelopmental disorders, rare neuromuscular disease, and early-onset psychosis. This study suggests AI could make expert-led periodic reanalysis more scalable.",
+    "headline": "",
+    "cta": "See details",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_736172858_1046995221235521_8167968945277246670_n.jpg",
+    "files": [
+      "image_736172858_1046995221235521_8167968945277246670_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "brand-story"
+  },
+  {
+    "ad_id": "1588744129262463",
+    "format": "video",
+    "started": "Jun 24, 2026",
+    "body": "ChatGPT Business is a secure AI workspace for ambitious teams, with ChatGPT, Codex, and our most advanced models for work.",
+    "headline": "Try ChatGPT Business",
+    "cta": "Sign up",
+    "concept": "",
+    "is_video": true,
+    "rep_file": "image_731131529_1324267243207546_6261166609495954201_n.jpg",
+    "files": [
+      "image_731131529_1324267243207546_6261166609495954201_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": "creatives/videos/video_1565368974959422_46s.mp4",
+    "concept_key": "creator-ugc"
+  },
+  {
+    "ad_id": "2291395051395373",
+    "format": "static",
+    "started": "Jun 24, 2026",
+    "body": "Ship faster with Codex on ChatGPT Pro, available now from $100/month.",
+    "headline": "Try Codex with ChatGPT Pro.",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_727927758_1669220541002320_5978830648449710354_n.jpg",
+    "files": [
+      "image_727927758_1669220541002320_5978830648449710354_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "codex-pro"
+  },
+  {
+    "ad_id": "862448586479237",
+    "format": "static",
+    "started": "Jun 23, 2026",
+    "body": "Codex handles busywork like messages and appointments so you have less to worry about.",
+    "headline": "Try Codex today",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_719482714_4168428193459216_7138640562823434064_n.jpg",
+    "files": [
+      "image_719482714_4168428193459216_7138640562823434064_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "codex-assistant"
+  },
+  {
+    "ad_id": "1547727673551956",
+    "format": "static",
+    "started": "Jun 23, 2026",
+    "body": "Meet your new collaborator. Whether you're analyzing, brainstorming, or drafting, you can do it all with ChatGPT Business.",
+    "headline": "Try ChatGPT Business today",
+    "cta": "Sign Up",
+    "concept": "",
+    "is_video": false,
+    "rep_file": "image_726964019_1383274026975643_7568399804281401149_n.jpg",
+    "files": [
+      "image_726964019_1383274026975643_7568399804281401149_n.jpg"
+    ],
+    "n_versions": 1,
+    "video_file": null,
+    "concept_key": "chatgpt-business"
+  }
+]
