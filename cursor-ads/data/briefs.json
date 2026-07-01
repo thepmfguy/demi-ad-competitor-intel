@@ -1,417 +1,417 @@
 {
   "703448581_2098827023994683_4892451903606870800_n": {
     "concept": "Multi-model \u00b7 'no lock-in'",
-    "blurb": "'Plan with one model, implement with another', 'every frontier model in one place', 'test three models, ship the best', 'no lock-in'. Sells optionality and neut",
-    "brief": "Static showing Demi spanning multiple tools/surfaces. Headline on freedom/no-lock-in.",
-    "demi_action": "Run a 'no lock-in' static: Demi works across the tools you already pay for. Position against single-app assistants."
+    "blurb": "Creator UGC, vertical. Young Black man in glasses and blue sweater at a keyboard, IDE screen-recording overlaid mid-frame. Burned-in toggles top: red 'WITHOUT PLANNING' vs 'WITH PLANNING' checkboxes flip across 4 frames, showing a messy vs clean LinkedIn-clone build side by side.",
+    "brief": "Before/after A-B toggle: same prompt, planning off vs on, proving structured agent work beats one-shot chaos.",
+    "demi_action": "VIDEO. 1) Person at desk, Slack open, toggle bar 'WITHOUT DEMI / WITH DEMI'. Caption: 'Same Monday inbox. Two outcomes.' 2) WITHOUT checked: chaotic Slack, 40 unread DMs, red dots. Caption: 'You, triaging alone at 9am.' 3) WITH checked: Demi thread posts a clean summary + drafted replies awaiting approval. Caption: 'Demi triaged it. You just approve.' 4) Approve button clicked, inbox zero. Caption: 'Planning beats scrambling.' End-card navy, Season Mix: 'A proactive coworker, not an AI hire to manage.' Blue CTA: 'Start with $100 free credits.'"
   },
   "718076221_27369146429389964_3129467965848639352_n": {
     "concept": "Composer 2.5 model launch",
-    "blurb": "Heavy launch push for Cursor's own model: 'Composer 2.5 brings frontier-level coding intelligence at a fraction of the cost', 'specialized for coding tasks', 'i",
-    "brief": "Product static, dark UI, model name as hero, one stat (quality or cost). Repeatable template for a launch burst.",
-    "demi_action": "If Demi has a named capability worth a launch, build a Composer-style burst (one template, high frequency, 1-2 weeks). Otherwise skip; don't fake a model story."
+    "blurb": "Static, vertical, near-black canvas. Cursor cube logo top-left. Serif headline 'Meet Composer 2.5.' with grey subhead 'Frontier coding at lightning speed.' Center: a light card with fine horizontal grey lines converging to a single teal point on the right, a speed/convergence motion graphic.",
+    "brief": "Abstract 'convergence to a point' visual equates the product with focused speed; clean minimalism signals frontier credibility.",
+    "demi_action": "STATIC. Navy #040120 canvas. Demi wordmark top-left. Season Mix headline: 'Meet Demi.' Fragment Mono subhead: 'A PROACTIVE COWORKER, NOT AN AI HIRE TO MANAGE.' Center card (off-white): dozens of scattered thread/task lines converging to one clean blue #246ce0 point labeled Fragment Mono 'DONE, WITH YOUR APPROVAL'. Bottom blue CTA button: 'GET $100 FREE CREDITS'. Keep whitespace generous, single blue accent only, no purple."
   },
   "721387701_1535462784647543_9121637440417650625_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Static, vertical, black canvas. Cursor cube top-left. Large serif headline 'Work like a team of ten.' Below, a product UI: a prompt bar 'migrate auth from session-based to JWT with refresh tokens', then 'Started 10 subagents' expanding to stacked task rows (refactoring auth middleware, implement JWT, migrate session handling) each tagged with a model.",
+    "brief": "Force-multiplier fantasy: one instruction fans out into a parallel team, showing scale and delegation in a single screen.",
+    "demi_action": "STATIC. Navy canvas, Demi wordmark. Season Mix headline: 'Work like a team of ten.' Below, a Slack thread mock: you type '@Demi close out the launch' then Fragment Mono row 'STARTED 5 TASKS'. Stacked cards: 'Draft launch recap doc', 'Chase 3 people who owe replies', 'Book the retro', 'Summarize #launch thread', each with a blue 'AWAITING APPROVAL' tag. Blue #246ce0 CTA: 'GET $100 FREE CREDITS'. Off-white cards on navy, Fragment Mono uppercase labels."
   },
   "701874477_2504792036703878_5217495488659311097_n": {
     "concept": "Multi-model \u00b7 'no lock-in'",
-    "blurb": "'Plan with one model, implement with another', 'every frontier model in one place', 'test three models, ship the best', 'no lock-in'. Sells optionality and neut",
-    "brief": "Static showing Demi spanning multiple tools/surfaces. Headline on freedom/no-lock-in.",
-    "demi_action": "Run a 'no lock-in' static: Demi works across the tools you already pay for. Position against single-app assistants."
+    "blurb": "Motion-graphic, horizontal, off-white canvas. Cursor cube + serif headline 'Choose the best model every time.' Across 4 frames a prompt 'add role-based access control (RBAC) to the app' spawns three result cards (Composer 2.5, GPT-5.3 Codex, Opus 4.6) with diff stats; the winning Opus card highlights, then cards reshuffle.",
+    "brief": "Side-by-side model bake-off: no lock-in, you always pick the best output, framing choice as the value.",
+    "demi_action": "VIDEO (screen-demo), off-white. 1) Season Mix headline 'The best coworker adapts to you.' Slack prompt: '@Demi turn the #q3-planning thread into a one-pager.' Caption: 'One ask.' 2) Demi shows two draft options side by side, tight vs detailed. Caption: 'Demi drafts. You compare.' 3) Cursor hovers, you pick option B; a blue 'APPROVE' click. Caption: 'You choose. Demi ships it to the doc.' 4) Doc posted in thread. Caption: 'Nothing sent without your say.' End-card navy: 'A proactive coworker, not an AI hire to manage.' Blue CTA: 'Start free with $100 credits.'"
   },
   "720695829_1325262182474240_4921910117855247934_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Creator UGC / testimonial, horizontal. A bearded man in a black sweater sits at a desk with a white mechanical keyboard, talking directly to camera across 3 frames (gesturing, hands clasped), warm neutral room. Final frame cuts to the black Cursor cube logo on off-white. No burned-in captions visible.",
+    "brief": "Founder/creator talking-head builds trust through a relatable human vouching, ending on a clean logo sign-off.",
+    "demi_action": "VIDEO (talking-head). 1) Person at desk, plain talk to camera. Caption: 'I used to spend an hour every morning just catching up on Slack.' 2) Cut to Slack: Demi has posted an overnight digest + drafted replies. Caption: 'Now Demi has it summarized before I sit down.' 3) They click blue 'Approve all'. Caption: 'It only acts once I approve.' 4) Back to person, relaxed. Caption: 'Feels like a coworker, not a tool I babysit.' End-card navy, Demi wordmark, Season Mix: 'A proactive coworker, not an AI hire to manage.' Blue CTA: 'Try Demi. $100 free credits.'"
   },
   "694533278_1465914668646879_8505487761748728662_n": {
     "concept": "'Review demos, not diffs'",
-    "blurb": "'Review your agent's work, faster', 'Review demos, not diffs.' Sells a faster review/verification loop on agent output.",
-    "brief": "Static/short clip contrasting a wall of work vs a clean Demi result you approve with one tap.",
-    "demi_action": "Build an 'approve in seconds' creative: Demi hands back a done thing, you thumbs-up. Speed-of-review as the hook."
+    "blurb": "Screen-demo, horizontal, off-white. Cursor cube + serif 'Agents that show their work.' Across 4 frames a prompt 'Build a drag-and-drop image upload for a marketplace seller dashboard' produces a 'Walkthrough' panel with a 'Drag-and-Drop Demo' video thumbnail and Play button, plus a 'What I built / Files changed' report.",
+    "brief": "Transparency proof: the agent narrates and demos its output so you review results, not raw diffs, lowering trust barrier.",
+    "demi_action": "VIDEO (screen-demo), off-white. 1) Season Mix 'Coworkers that show their work.' Slack prompt: '@Demi clear my DM backlog.' 2) Demi posts a Walkthrough card: 'Here's what I did' with a short playable recap and a list. Caption: 'Demi doesn't just act. It shows you.' 3) Bulleted report: '12 DMs answered (drafts), 3 escalated to you, 2 scheduled.' Caption: 'Review the summary, not 40 threads.' 4) You hit blue 'Approve'. Caption: 'You stay in control.' End-card navy: 'A proactive coworker, not an AI hire to manage.' Blue CTA: 'Get $100 free credits.'"
   },
   "701281253_2265444137541384_4501497314170490522_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Creator UGC, horizontal 4-frame. Frame1: young woman in bed, glasses, caption 'It's hard waking up in the morning sometimes, so I'. Frame2: blue-cloth flat-lay of a hand-drawn dream journal, 'I marked every day that I dreamt'. Frame3: Cursor code screens, 'and Opus 4.6 using Cursor'. Frame4: finished 'sky log' phone app, 'From idea to reality'.",
+    "brief": "Personal-story UGC: a relatable pain becomes a real shipped app, showing idea-to-reality with minimal skill.",
+    "demi_action": "VIDEO (UGC arc). 1) Person on couch talking. Caption: 'I kept forgetting to follow up with people.' 2) Sticky-note wall of names. Caption: 'I owed like ten replies.' 3) Slack: they type '@Demi chase everyone who owes me a reply this week.' Demi lists them, drafts nudges. Caption: 'Demi wrote the follow-ups.' 4) Clean Slack, all threads closed. Caption: 'From backlog to done, with my approval.' End-card navy, Season Mix: 'A proactive coworker, not an AI hire to manage.' Blue #246ce0 CTA: 'Start free. $100 credits.'"
   },
   "710079024_2167157064135304_8069054561773510427_n": {
     "concept": "Multi-model \u00b7 'no lock-in'",
-    "blurb": "'Plan with one model, implement with another', 'every frontier model in one place', 'test three models, ship the best', 'no lock-in'. Sells optionality and neut",
-    "brief": "Static showing Demi spanning multiple tools/surfaces. Headline on freedom/no-lock-in.",
-    "demi_action": "Run a 'no lock-in' static: Demi works across the tools you already pay for. Position against single-app assistants."
+    "blurb": "Motion-graphic, horizontal, off-white. Cursor cube + serif 'Choose the best model every time.' Across 4 frames a composer bar opens a model dropdown listing Composer 2.5 (checked), Opus 4.6, Sonnet 4.6, GPT-5.3 Codex, 'Add Models'; the menu animates open then collapses back to the prompt bar.",
+    "brief": "No lock-in: a visible model menu signals freedom and future-proofing, the choice itself is the selling point.",
+    "demi_action": "VIDEO (screen-demo), off-white. 1) Season Mix 'The right help for every task.' Slack composer: '@Demi' opens a menu: 'Summarize thread / Draft replies / Chase follow-ups / Book time / Turn into doc.' Caption: 'One coworker. Every knowledge-work job.' 2) Select 'Turn into doc'. Caption: 'Pick the job.' 3) Demi drafts, shows preview with blue 'Approve' button. Caption: 'It waits for your yes.' 4) Doc shared in channel. Caption: 'Done, your way.' End-card navy: 'A proactive coworker, not an AI hire to manage.' Blue CTA: 'Get $100 free credits.'"
   },
   "721089638_887090913675217_5234681901650179549_n": {
     "concept": "Composer 2.5 model launch",
-    "blurb": "Heavy launch push for Cursor's own model: 'Composer 2.5 brings frontier-level coding intelligence at a fraction of the cost', 'specialized for coding tasks', 'i",
-    "brief": "Product static, dark UI, model name as hero, one stat (quality or cost). Repeatable template for a launch burst.",
-    "demi_action": "If Demi has a named capability worth a launch, build a Composer-style burst (one template, high frequency, 1-2 weeks). Otherwise skip; don't fake a model story."
+    "blurb": "Static, vertical, near-black canvas. Cursor cube top-left. Serif 'Meet Composer 2.5.' + grey subhead 'Frontier coding at lightning speed.' Center light card: fine horizontal grey lines converging to a single orange point on the right, identical layout to the teal variant but with warm accent.",
+    "brief": "Same convergence-to-a-point speed metaphor in a warm accent; minimalism as a frontier-tech signal.",
+    "demi_action": "STATIC. Navy #040120 canvas, Demi wordmark top-left. Season Mix headline: 'Your backlog, on one thread.' Fragment Mono subhead: 'DEMI HANDLES THE FOLLOW-THROUGH.' Center off-white card: many scattered task lines converging to a single blue #246ce0 endpoint tagged 'APPROVED & DONE'. Use orange #fd8502 for ONE tiny 'proactive' spark accent only. Bottom blue CTA button: 'GET $100 FREE CREDITS'. Generous whitespace, no purple."
   },
   "731823898_1989877188217235_2365434401719646858_n": {
     "concept": "'Tag Cursor in Slack'",
-    "blurb": "Direct Demi-territory: UGC videos of people tagging Cursor in Slack to investigate an issue and open a PR for review in-thread. Sells the in-Slack, tag-to-deleg",
-    "brief": "Screen-capture UGC: @Demi in a real Slack thread, work happens, result posts back in-thread. Sound-off captions.",
-    "demi_action": "Run a 'Tag Demi in Slack' UGC set across 3 job types (issue, doc, follow-up). Make it unmistakable that Demi lives in Slack natively."
+    "blurb": "Testimonial UGC, horizontal. A dark-haired man in a navy sweater sits at a desk with a MacBook, chalkboard-with-equations backdrop, talking to camera across 3 frames. Final frame cuts to the black Cursor cube on off-white. No burned-in captions; interview/founder aesthetic.",
+    "brief": "Credible expert talking-head: authority and calm delivery build trust, logo sign-off closes.",
+    "demi_action": "VIDEO (talking-head, 'Tag it in Slack' angle). 1) Person at laptop, to camera. Caption: 'Best part? I don't leave Slack.' 2) Cut to Slack: they type '@Demi book time with the three people in this thread.' Caption: 'I just @mention it, like a teammate.' 3) Demi replies with proposed times + a blue 'Approve' button. Caption: 'It proposes. I approve.' 4) Calendar invites sent. Caption: 'No new app to manage.' End-card navy, Demi wordmark, Season Mix: 'A proactive coworker, not an AI hire to manage.' Blue CTA: 'Try Demi. $100 free credits.'"
   },
   "720777690_1017781184123464_4662384267628436513_n": {
     "concept": "Composer 2.5 model launch",
-    "blurb": "Heavy launch push for Cursor's own model: 'Composer 2.5 brings frontier-level coding intelligence at a fraction of the cost', 'specialized for coding tasks', 'i",
-    "brief": "Product static, dark UI, model name as hero, one stat (quality or cost). Repeatable template for a launch burst.",
-    "demi_action": "If Demi has a named capability worth a launch, build a Composer-style burst (one template, high frequency, 1-2 weeks). Otherwise skip; don't fake a model story."
+    "blurb": "Static, vertical, black canvas. Cursor cube top-left. Serif 'Meet Composer 2.5.' + grey subhead 'Frontier coding at lightning speed.' Center: a dark teal rectangle with light lines converging to a point on the right, higher-contrast dark-card variant of the convergence graphic.",
+    "brief": "Same speed-convergence metaphor in a dark high-contrast card, positioning the product as fast and premium.",
+    "demi_action": "STATIC. Navy #040120 canvas, Demi wordmark. Season Mix headline: 'Proactive, not just responsive.' Fragment Mono subhead: 'DEMI ACTS BEFORE YOU ASK, THEN WAITS FOR YOUR YES.' Center: a dark navy card with light task lines converging to a single blue #246ce0 point labeled 'AWAITING APPROVAL'. High contrast, one blue accent, no purple. Bottom blue CTA button: 'GET $100 FREE CREDITS'. Fragment Mono uppercase labels throughout."
   },
   "732152181_27263669696608158_8726949393355542471_n": {
     "concept": "'Tag Cursor in Slack'",
-    "blurb": "Direct Demi-territory: UGC videos of people tagging Cursor in Slack to investigate an issue and open a PR for review in-thread. Sells the in-Slack, tag-to-deleg",
-    "brief": "Screen-capture UGC: @Demi in a real Slack thread, work happens, result posts back in-thread. Sound-off captions.",
-    "demi_action": "Run a 'Tag Demi in Slack' UGC set across 3 job types (issue, doc, follow-up). Make it unmistakable that Demi lives in Slack natively."
+    "blurb": "Testimonial/screen-demo, horizontal. Frame1: dim laptop screen with a website loading. Frames2-3: dark-haired man in an olive sweater at a wood table, chalkboard art behind, talking and gesturing. Frame4: tight profile close-up of him mid-sentence. Interview UGC feel, no burned-in captions.",
+    "brief": "Screen-then-face storytelling: product glimpse plus a believable human reaction sells the 'tag it in Slack' ease.",
+    "demi_action": "VIDEO ('Tag Demi in Slack'). 1) Screen: a Slack channel with a long unread thread. Caption: 'This thread had 60 messages.' 2) Cut to person, olive sweater, to camera: they type '@Demi summarize this and flag decisions.' Caption: 'I tagged Demi, kept working.' 3) Demi posts a tight recap + 3 flagged decisions with a blue 'Approve to share' button. Caption: 'It read it. I didn't have to.' 4) Close-up, satisfied. Caption: 'Feels like a coworker who was in the room.' End-card navy: 'A proactive coworker, not an AI hire to manage.' Blue CTA: 'Get $100 free credits.'"
   },
   "728597402_1746978899648230_8725236805136984640_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "UGC filmstrip on a green cutting-mat desk. F1: felt-crochet 'CHEETO DISPLAY FONT' letters, caption 'how you can do it'. F2: hand-drawn alphabet grid, 'and next was making it usable'. F3: Cursor code on a monitor, 'to get the foundation down'. F4: hand holds a Flamin' Hot Cheetos bag, 'You can comment Cheetos'.",
+    "brief": "Playful build-in-public: turns a silly hobby (a Cheeto font) into a finished usable thing, then baits engagement with a 'comment X' hook.",
+    "demi_action": "VIDEO, 4 beats. 1) Overhead of a messy Slack with 60 unread threads; caption 'started with a mess'. 2) Screen: @Demi in a channel, prompt reads 'turn this thread into a launch doc'; caption 'told Demi how I wanted it'. 3) Demi replies with a clean drafted doc + approve button; caption 'it built the thing, I just approved'. 4) Founder sips coffee, inbox at zero; caption 'comment DEMI and I'll send the workflow'. End card on deep-navy #040120, Season Mix white: 'A proactive coworker, not an AI hire to manage.' Blue #246ce0 CTA button: 'Get $100 free credits'. Fragment Mono label: 'LIVES IN SLACK'."
   },
   "726508467_1022346207196043_4166164814692860174_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Maker UGC. F1: a wired breadboard project on a cutting mat, 'and it's kind of...'. F2: closeup of the same circuit with capacitors and sensors. F3: dense code beside a guy in a yellow hard hat, black caption 'became 10 minutes'. F4: same creator, earbuds in, pulling a 'stank face :)', text 'design cool tech'.",
+    "brief": "Time-compression flex: a hard task 'became 10 minutes,' plus a relatable creator reaction face making the payoff feel attainable and fun.",
+    "demi_action": "VIDEO, 4 beats. 1) Creator at desk sighing at a calendar full of scheduling back-and-forth; caption 'this used to take all afternoon'. 2) Slack: @Demi 'find us 30 min next week and send invites'; caption 'told Demi once'. 3) Demi posts proposed time + attendee list, waits for a thumbs-up; caption 'became 30 seconds'. 4) Creator does a satisfied nod at inbox-zero; caption 'do the real work'. End card, deep-navy #040120, Season Mix white headline 'A proactive coworker, not an AI hire to manage.' Fragment Mono label 'SOC-2 . CASA TIER II'. Blue #246ce0 CTA: 'Try Demi free, $100 credits'."
   },
   "717442074_1710848796826839_2317279950244212999_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Aspirational build UGC. F1: script-font title 'making a mini Weather Station' over a finished red gadget showing 'New York 66F Partly cloudy'. F2: woman at a laptop, Cursor prompt 'Can you help me plan a dev'. F3: monitor rendering the device design. F4: hero shot of the finished red weather-station device on the mat.",
+    "brief": "Idea-to-artifact reveal: opens with the satisfying finished object, then rewinds to show AI planned it, so the payoff is proven before the pitch.",
+    "demi_action": "VIDEO, 4 beats. 1) Hero shot of a polished, shipped 'Q3 Launch Plan' doc on screen; caption 'this launch plan? done'. 2) Woman opens Slack, types '@Demi help me plan the Q3 launch'; caption 'started as one message'. 3) Demi drafts milestones, owners, dates and asks 'approve or edit?'; caption 'it planned, I approved'. 4) Back to the finished doc being shared to #launch; caption 'shipped by end of day'. End card, deep-navy #040120, Season Mix white 'From a Slack message to a finished plan.' Fragment Mono label 'WITH YOUR APPROVAL'. Blue #246ce0 CTA: 'Start with $100 free credits'."
   },
   "720570859_2858825947808363_2821106464916341914_n": {
     "concept": "Composer 2.5 model launch",
-    "blurb": "Heavy launch push for Cursor's own model: 'Composer 2.5 brings frontier-level coding intelligence at a fraction of the cost', 'specialized for coding tasks', 'i",
-    "brief": "Product static, dark UI, model name as hero, one stat (quality or cost). Repeatable template for a launch burst.",
-    "demi_action": "If Demi has a named capability worth a launch, build a Composer-style burst (one template, high frequency, 1-2 weeks). Otherwise skip; don't fake a model story."
+    "blurb": "Clean off-white static. Top-left black Cursor cube logo + 'CURSOR'. Left-aligned headline 'Meet Composer 2.5.' with grey subhead 'Frontier coding at lightning speed.' Below, a dark-green rectangle filled with thin white streak lines converging to a point on the right, evoking warp-speed motion.",
+    "brief": "Abstract speed metaphor: warp-streak lines make 'lightning speed' felt visually, product-launch minimalism signals a credible frontier upgrade.",
+    "demi_action": "STATIC. Deep-navy #040120 canvas. Top-left: white Demi wordmark. Left-aligned Season Mix white headline 'Meet Demi.' Grey subhead in Fragment Mono 'Knowledge work, done at coworker speed.' Center: a dark rectangle containing thin blue #246ce0 streak lines converging rightward into a single glowing Slack message bubble (warp-to-Slack). Small Fragment Mono uppercase label bottom-left 'PROACTIVE . IN SLACK . SOC-2'. Blue #246ce0 pill CTA bottom-right: 'Get $100 in credits'. No purple; blue is the only action color. Keep whitespace generous, launch-announcement calm."
   },
   "727029178_1209699842221624_200292456178079427_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Vertical creator UGC. A young man in a grey sweatshirt holds a pen to camera in a purple-lit bedroom. Big yellow-outlined burned-in titles: '#CursorPartner', 'AI MODELS DESIGN BATTLE', bottom white text 'GPT-5.4 vs Opus 4.6' and 'feat. CURSOR' with logo.",
+    "brief": "Versus/'battle' framing plus an influencer #Partner tag borrows creator trust and turns a product demo into must-watch head-to-head entertainment.",
+    "demi_action": "VIDEO, 4 beats. 1) Creator to camera, bedroom lighting; burned-in yellow-outline title 'THE BACKLOG BATTLE', subtitle 'Me vs my inbox feat. DEMI', '#DemiPartner'. 2) Split screen: left, creator manually triaging Slack DMs; caption 'me, alone'. 3) Right side: '@Demi clear my DM backlog and chase who owes replies'; Demi lists actions awaiting approval; caption 'Demi, working'. 4) Creator leans back, backlog counter hits 0; caption 'not close'. End card deep-navy #040120, Season Mix white 'A proactive coworker, not an AI hire to manage.' Blue #246ce0 CTA 'Try Demi, $100 free'. Fragment Mono 'LIVES IN SLACK'."
   },
   "702669161_4265945687001579_3955442907138890582_n": {
     "concept": "Multi-model \u00b7 'no lock-in'",
-    "blurb": "'Plan with one model, implement with another', 'every frontier model in one place', 'test three models, ship the best', 'no lock-in'. Sells optionality and neut",
-    "brief": "Static showing Demi spanning multiple tools/surfaces. Headline on freedom/no-lock-in.",
-    "demi_action": "Run a 'no lock-in' static: Demi works across the tools you already pay for. Position against single-app assistants."
+    "blurb": "Off-white product filmstrip. Repeated Cursor logo + headline 'Test three models, ship the best.' A prompt bar types 'add role-based access control (RBAC) to the app'; three result cards appear side-by-side, Composer 2.5 (+164 -32), GPT-5.3 Codex (+75 -1), Opus 4.6 (+91 -28). Final frame: cursor selects the Opus card.",
+    "brief": "Side-by-side bake-off: run one task through multiple models, compare diffs, pick the winner: proof of choice and 'no lock-in'.",
+    "demi_action": "STATIC (or 3-frame). Deep-navy #040120 canvas. Top-left Demi wordmark; Season Mix white headline 'One ask. Three drafts. You pick.' Center: a Slack-style prompt card '@Demi draft the customer apology email' above three side-by-side reply cards labelled 'Direct', 'Warm', 'Detailed', each a short email preview with a blue #246ce0 'Approve' button; the 'Warm' card highlighted with a blue border and cursor. Fragment Mono uppercase label 'NOTHING SENDS WITHOUT YOUR OK'. Bottom blue #246ce0 CTA pill: 'Get $100 free credits'. Voice dry, plain; blue only action color."
   },
   "722408920_1335190361905535_6974579146287873463_n": {
     "concept": "Composer 2.5 model launch",
-    "blurb": "Heavy launch push for Cursor's own model: 'Composer 2.5 brings frontier-level coding intelligence at a fraction of the cost', 'specialized for coding tasks', 'i",
-    "brief": "Product static, dark UI, model name as hero, one stat (quality or cost). Repeatable template for a launch burst.",
-    "demi_action": "If Demi has a named capability worth a launch, build a Composer-style burst (one template, high frequency, 1-2 weeks). Otherwise skip; don't fake a model story."
+    "blurb": "Off-white product filmstrip, repeated Cursor logo + 'Meet Composer 2.5. Frontier coding at lightning speed.' Frames escalate a UI demo: an empty prompt bar 'Plan, Build, or Fix for concern', then typing with 'Composer 2.5' selected, then 'Implement sidebar expanded state on hover', ending on an agent panel with a video walkthrough and a written Summary.",
+    "brief": "Product-UI proof: shows the actual tool going from a one-line prompt to a finished, documented result, so 'lightning speed' is demonstrated not claimed.",
+    "demi_action": "VIDEO, 4 beats, screen-recording style on deep-navy #040120. 1) Empty Slack composer in #ops; Fragment Mono caption 'ASK IN PLAIN ENGLISH'. 2) Type '@Demi summarize this 40-message thread into a decision doc'; caption 'ONE MESSAGE'. 3) Demi 'thinking', then posts a tidy doc with headings + owners and an 'Approve to share' button; caption 'IT DID THE WORK'. 4) Doc shared to channel, teammates react; caption 'YOU JUST APPROVED'. End card Season Mix white 'Meet Demi. Knowledge work at coworker speed.' Blue #246ce0 CTA 'Start free, $100 credits'. Blue only action color, no hype."
   },
   "724869736_2536074710181397_4875737726469972335_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Vertical UGC, a Black male creator at a mic. F1 title 'I tested the 3 best AI coding models: Claude vs GPT vs Composer'. F2-4 build a stat table over travel/booking website screens: 'Claude Sonnet 2.5M tokens 10min23s', 'Composer 2 873k tokens 3min27s' (green), 'GPT 5.5 1.3M tokens 14min40s'.",
+    "brief": "Head-to-head benchmark with hard numbers stacking on screen; green highlight crowns the sponsor as the efficient, fastest winner. Credibility via measurable test.",
+    "demi_action": "VIDEO, 4 beats. 1) Creator at mic: 'I raced three ways to clear a week of Slack backlog'; caption 'the test'. 2) Stat row appears over a Slack screen: 'Do it myself: 3h 40m'. 3) Second row, green: 'Demi: 12 min, with approvals'. 4) Third row: 'Ignore it: still there'. Creator smirks; caption 'not close'. End card deep-navy #040120, Season Mix white 'Demi clears the backlog. You approve the sends.' Fragment Mono 'INBOX . DMS . FOLLOW-UPS'. Blue #246ce0 CTA 'Try Demi free, $100 credits'. Dry confident voice, no em-dashes."
   },
   "731111740_1752398569527697_5476107421268569332_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Vertical UGC, a woman in glasses at a desk in purple light. F1: she grins holding a laptop of code, 'the physics right'. F2: a Cursor prompt panel. F3: 'on their own'. F4: end card with two stacked glowing panels, 'OPUS 4.7 on top of GPT-5.5' over blue/white firework light trails.",
+    "brief": "Agentic 'on their own' promise plus dramatic light-burst end card; excited creator sells autonomy while the visual dramatizes stacked model power.",
+    "demi_action": "VIDEO, 4 beats. 1) Woman leans in, excited: 'it chases people so I don't have to'; caption 'the follow-through'. 2) Slack: '@Demi find everyone who owes me a reply and nudge them'; caption 'told it once'. 3) Demi lists pending people, drafts polite nudges, waits for approval; caption 'on its own, with my ok'. 4) End card, deep-navy #040120: two stacked glowing blue #246ce0 panels reading 'PROACTIVE' over 'WITH APPROVAL', Season Mix white 'A proactive coworker, not an AI hire to manage.' Blue #246ce0 CTA 'Get $100 free credits'. Fragment Mono 'LIVES IN SLACK'."
   },
   "720950347_1642763673620423_4100815302942071979_n": {
     "concept": "Composer 2.5 model launch",
-    "blurb": "Heavy launch push for Cursor's own model: 'Composer 2.5 brings frontier-level coding intelligence at a fraction of the cost', 'specialized for coding tasks', 'i",
-    "brief": "Product static, dark UI, model name as hero, one stat (quality or cost). Repeatable template for a launch burst.",
-    "demi_action": "If Demi has a named capability worth a launch, build a Composer-style burst (one template, high frequency, 1-2 weeks). Otherwise skip; don't fake a model story."
+    "blurb": "Near-black static. Top-left white Cursor cube + 'CURSOR'. White headline 'Meet Composer 2.5.' grey subhead 'Frontier coding at lightning speed.' Below, a dark navy rectangle filled with faint horizontal gold/tan code-line streaks suggesting scrolling text at speed.",
+    "brief": "Dark-mode launch minimalism: sparse layout plus abstract streaming code-lines signals a premium, credible frontier product announcement.",
+    "demi_action": "STATIC, dark variant. Deep-navy #040120 canvas (near-black). Top-left white Demi wordmark. Season Mix white headline 'Meet Demi.' Fragment Mono grey subhead 'YOUR PROACTIVE COWORKER IN SLACK.' Center: a dark rectangle filled with faint horizontal blue #246ce0 message-line streaks resembling a fast-scrolling Slack channel, one line brightened into a legible '@Demi handled it. Approve?'. Bottom Fragment Mono label 'SOC-2 . CASA TIER II'. Blue #246ce0 pill CTA lower-right: 'Get $100 in credits'. Restrained, premium, blue as the only action color."
   },
   "720468321_1512659190400277_2079931908467364559_n": {
     "concept": "Composer 2.5 model launch",
-    "blurb": "Heavy launch push for Cursor's own model: 'Composer 2.5 brings frontier-level coding intelligence at a fraction of the cost', 'specialized for coding tasks', 'i",
-    "brief": "Product static, dark UI, model name as hero, one stat (quality or cost). Repeatable template for a launch burst.",
-    "demi_action": "If Demi has a named capability worth a launch, build a Composer-style burst (one template, high frequency, 1-2 weeks). Otherwise skip; don't fake a model story."
+    "blurb": "Black static. Top-left white Cursor cube + 'CURSOR'. White headline 'Meet Composer 2.5.' grey subhead 'Frontier coding at lightning speed.' Below, a cream/off-white rectangle filled with thin horizontal blue code-line streaks, a light-panel inversion of the dark sibling ad.",
+    "brief": "Same minimal launch template, high-contrast light-panel-on-black variant for feed testing; abstract code streaks imply effortless speed.",
+    "demi_action": "STATIC, light-panel variant. Deep-navy #040120 canvas. Top-left white Demi wordmark. Season Mix white headline 'Meet Demi.' Fragment Mono grey subhead 'GETS KNOWLEDGE WORK DONE, WITH YOUR APPROVAL.' Center: an off-white rounded rectangle (a mock Slack pane) filled with thin blue #246ce0 horizontal message lines, top line legible '@Demi turn this thread into a doc' and a small blue 'Approve' chip. Fragment Mono bottom label 'A PROACTIVE COWORKER, NOT AN AI HIRE TO MANAGE'. Blue #246ce0 CTA pill: 'Start free, $100 credits'. Blue only action color."
   },
   "700466907_2472731209865225_6399842761246532768_n": {
     "concept": "Parallel agents / 'team of agents'",
-    "blurb": "'Build faster with a team of agents', 'Cursor agents run in parallel', 'delegate your backlog', 'run multiple agents to move through your backlog'. Sells throug",
-    "brief": "Short demo/animation of a backlog draining as Demi works items in parallel. Headline on delegation.",
-    "demi_action": "Build a 'delegate your backlog' demo: a Slack to-do list emptying as Demi handles each. CTA 'Hand it to Demi'."
+    "blurb": "Off-white product filmstrip, Cursor logo + headline 'Build at the speed of your ideas.' Prompt types 'Build image upload system with tagging, sharing, search, and auth'. Then 'Started 7 subagents', a list of tasks completing (storage flow, tag models, sharing permissions), ending 'Completed 7 subagents: Open PR, Review changes, Merge branch'.",
+    "brief": "Parallel-agents proof: one prompt spawns a team of sub-agents that autonomously complete a multi-step job end-to-end, dramatizing scale and follow-through.",
+    "demi_action": "VIDEO, 5 beats, screen-recording on deep-navy #040120. 1) Slack composer: '@Demi run our new-hire onboarding for Priya'; caption 'ONE ASK'. 2) Demi replies 'Starting 6 tasks'; caption 'A COWORKER, NOT A CHATBOT'. 3) Checklist fills: create accounts, book intro calls, draft welcome doc, assign buddy; caption 'IT DOES THE STEPS'. 4) Demi pauses on 'send calendar invites?' with a blue #246ce0 Approve button; caption 'STOPS FOR YOUR OK'. 5) 'Completed 6 tasks' checklist green. End card Season Mix white 'Build your day at the speed of your ideas.' Blue #246ce0 CTA 'Get $100 free credits'. Fragment Mono 'WITH YOUR APPROVAL'."
   },
   "706123184_1926313601395433_7003414173670189737_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Vertical UGC. Young woman holds a physical book card, caption \"PHYSICAL\" in pink. Cuts to a wall plastered with book covers, then a Cursor screen: a typed request \"when hovering over a book, have it show a preview\" with the agent's thought and BookCard.tsx diff. Captions narrate her building a personal book-tracking app.",
+    "brief": "Relatable hobbyist obsession plus watching a plain-English request become working software builds \"I could make my own tool\" desire.",
+    "demi_action": "VIDEO. 1) Woman at desk, caption \"MY INBOX WAS PHYSICALLY PAINFUL.\" 2) Screen fills with 200 unread Slack DMs, caption \"I OWED EVERYONE A REPLY.\" 3) Cut to Slack: she types \"@Demi clear my DM backlog, draft replies for the 12 that need me.\" 4) Demi thread shows drafted replies lined up with an Approve button, caption \"IT DRAFTED. I APPROVED.\" 5) Empty inbox, caption \"BACKLOG: GONE.\" End-card on navy, Season Mix white: \"A proactive coworker, not an AI hire to manage.\" Blue CTA button \"Add Demi to Slack. $100 free credits.\" Fragment Mono label \"SOC-2 / CASA TIER II.\""
   },
   "725787113_2753076321732637_1103905352975124432_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Vertical UGC. Woman holds a retro Ericsson flip phone beside a C-3PO-style bot head, caption \"phone.\" Cut to an animated \"WIRELESS CONNECTION\" diagram: phone and cartoon cat exchanging \"data\" arrows. Then hands hold a red ESP32 board, caption \"you can try this with your own esp32!!\", ending on the wired desk build.",
+    "brief": "Playful maker \"you can do this too\" hook: a whimsical hardware hack lowers the barrier and invites imitation.",
+    "demi_action": "VIDEO. 1) Woman holds phone, caption \"I RUN MY WHOLE TEAM FROM SLACK.\" 2) Simple animated diagram: a Slack thread arrow-linked to Calendar, Docs, Gmail, caption \"DEMI CONNECTS IT ALL.\" 3) Slack: \"@Demi turn this thread into a doc and book the follow-up.\" 4) Demi replies with a drafted doc link and a proposed calendar slot, Approve button, caption \"YOU CAN TRY THIS TODAY!!\" 5) Thread marked done, caption \"NO NEW APP TO LEARN.\" End-card navy, Season Mix: \"Your coworker lives in Slack.\" Blue CTA \"Add Demi. $100 free credits.\" Fragment Mono \"SOC-2 / CASA TIER II.\""
   },
   "718816776_1808235566830604_6667496609887564888_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Static, near-black canvas. White Cursor cube logo top-left. Large white headline \"Assign Cursor to your Linear issues.\" Below, a bordered card shows a Linear issue \"CORE-4 Accessibility audit & updates,\" an Activity log with \"Andrea created this issue,\" \"Cursor agent connected,\" and a dim \"Examining issue CORE-4\" line.",
+    "brief": "Product-in-context proof: shows the agent silently picking up a real ticket, making delegation feel concrete and effortless.",
+    "demi_action": "STATIC. Navy #040120 canvas. Demi wordmark top-left. Season Mix white headline: \"Assign the backlog to Demi.\" Below, a mock Slack thread card: a message \"Draft the Q3 recap and chase the 3 people who owe input,\" then activity lines in Fragment Mono \"DEMI JOINED THE THREAD,\" \"DRAFTING RECAP,\" \"WAITING FOR YOUR APPROVAL\" with a blue Approve pill. Fragment Mono subhead: \"IT DOES THE WORK. YOU SAY GO.\" Blue #246ce0 CTA button: \"Add Demi to Slack.\" Small Fragment Mono footer: \"SOC-2 / CASA TIER II / $100 FREE CREDITS.\""
   },
   "694874209_978982921343476_5710421748161357074_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Vertical UGC. Woman on vivid blue background glances at her phone. Cut to a Cursor \"New Agent\" panel with a detailed prompt: \"Build a run planner web app using React + TypeScript + Tailwind,\" listing what it does, tech stack, and inputs. Then she reappears in a purple-lit room speaking into a shotgun mic.",
+    "brief": "Aspirational creator testimonial: a single detailed prompt spawning a full app frames the tool as an instant force-multiplier.",
+    "demi_action": "VIDEO. 1) Woman glances at phone, caption \"I PLANNED OUR OFFSITE FROM MY COUCH.\" 2) Slack on phone: she types \"@Demi plan the team offsite: find a date everyone's free, draft the agenda, book the room.\" 3) Demi replies with a proposed date, a drafted agenda doc, and a room hold, each with an Approve button, caption \"IT DID ALL THREE.\" 4) Woman at mic, caption \"I JUST APPROVED.\" 5) Calendar invite goes out, caption \"DONE BEFORE MY COFFEE.\" End-card navy, Season Mix: \"A proactive coworker, not an AI hire to manage.\" Blue CTA \"Add Demi to Slack. $100 free credits.\""
   },
   "725782051_1716734006190132_6362049295980353323_n": {
     "concept": "Origin \u00b7 git forge waitlist",
-    "blurb": "Teaser/waitlist campaign for a new product, 'Origin', Cursor's AI-native git forge: 'the AI-native git forge your team has been waiting for', 'finally, a forge ",
-    "brief": "Minimal teaser static: product name, one-line promise, 'Join the waitlist / be first.' Mystery + credibility.",
-    "demi_action": "For Demi's next big capability, run a waitlist teaser now to gauge demand and build a launch list. One static, 'be first' CTA."
+    "blurb": "Static, dark brown-black canvas. Fragment-style label \"CURSOR ORIGIN\" top-left. Centered inset image: a glowing Lissajous/orbit line drawing over a blurred blue-and-orange mountain landscape. Below, large light-gray headline \"Introducing Origin. Cursor's git forge for the agentic era.\"",
+    "brief": "Category-defining launch: abstract cosmic visual plus \"for the agentic era\" positions the product as a landmark, not a feature.",
+    "demi_action": "STATIC. Navy #040120 canvas. Fragment Mono label top-left: \"INTRODUCING DEMI.\" Centered inset: a soft orbital line-drawing where a single blue #246ce0 node loops through nodes labeled INBOX, CALENDAR, DOCS, DMs, over a blurred deep-navy field. Below, Season Mix headline in white: \"The proactive coworker for the agentic era.\" Fragment Mono subhead: \"LIVES IN SLACK. ACTS WITH YOUR APPROVAL.\" Blue CTA button: \"Add Demi to Slack.\" Small Fragment Mono footer: \"SOC-2 / CASA TIER II / $100 FREE CREDITS.\""
   },
   "720509860_1055730557410083_1738705308316165246_n": {
     "concept": "Composer 2.5 model launch",
-    "blurb": "Heavy launch push for Cursor's own model: 'Composer 2.5 brings frontier-level coding intelligence at a fraction of the cost', 'specialized for coding tasks', 'i",
-    "brief": "Product static, dark UI, model name as hero, one stat (quality or cost). Repeatable template for a launch burst.",
-    "demi_action": "If Demi has a named capability worth a launch, build a Composer-style burst (one template, high frequency, 1-2 weeks). Otherwise skip; don't fake a model story."
+    "blurb": "Static, warm beige canvas. Black Cursor cube logo top-left. Headline \"Smart, fast, affordable.\" in black with \"Composer is all three.\" in gray. Below, a white card styled as a verified tweet from Jonathan Wilke: \"If you are a developer constantly switching between tools and models: Just use @cursor_ai with Composer 2.5 and thank me later.\"",
+    "brief": "Third-party social proof: an embedded real tweet from a credible user makes the claim feel earned, not advertised.",
+    "demi_action": "STATIC. Navy #040120 canvas. Demi wordmark top-left. Season Mix headline white: \"Proactive, trusted, done.\" second line in muted gray: \"Demi is all three.\" Below, a white card styled as a verified Slack message from a real user avatar \"Priya, Head of Ops\": \"If your inbox and DMs run your day: just @Demi it. It drafts, chases, and schedules, then waits for your yes. Thank me later.\" Fragment Mono timestamp label. Blue #246ce0 CTA button: \"Add Demi to Slack.\" Footer Fragment Mono: \"SOC-2 / CASA TIER II / $100 FREE CREDITS.\""
   },
   "721348890_2082625468958480_3177029791200762187_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Vertical talking-head. A man in a black sweater sits at a desk with a white mechanical keyboard, speaking to camera. Mid-video a Cursor prompt overlays: \"add a new settings page for the docs similar to page.mdx... change Username, Avatar, Theme, Language... responsive on mobile,\" with Composer 2 and a thought/read log below.",
+    "brief": "Calm expert walkthrough: a credible presenter narrating a real request makes the product feel dependable and easy to steer.",
+    "demi_action": "VIDEO. 1) Man at desk, caption \"I STOPPED WRITING THE SAME UPDATE TWICE.\" 2) Slack overlay: he types \"@Demi build our weekly status doc from this channel: blockers, wins, who's owed a reply. Keep it skimmable.\" 3) Demi posts a drafted doc preview with sections filled, Approve button, caption \"IT PULLED IT FROM THE THREAD.\" 4) He nods, caption \"I TWEAK ONE LINE, HIT APPROVE.\" 5) Doc shared to channel, caption \"EVERY FRIDAY, NO EFFORT.\" End-card navy, Season Mix: \"A proactive coworker, not an AI hire to manage.\" Blue CTA \"Add Demi to Slack. $100 free credits.\""
   },
   "713664459_2008812029711471_4709587481062676904_n": {
     "concept": "Parallel agents / 'team of agents'",
-    "blurb": "'Build faster with a team of agents', 'Cursor agents run in parallel', 'delegate your backlog', 'run multiple agents to move through your backlog'. Sells throug",
-    "brief": "Short demo/animation of a backlog draining as Demi works items in parallel. Headline on delegation.",
-    "demi_action": "Build a 'delegate your backlog' demo: a Slack to-do list emptying as Demi handles each. CTA 'Hand it to Demi'."
+    "blurb": "Vertical talking-head. Lee Robinson (lower-third \"Lee Robinson / Cursor\") speaks in a warm-lit room. Captions build across frames: \"Instructions,\" then \"Instructions / Tools,\" framing how you configure parallel agents. Final frame is a white screen with the tumbling black Cursor cube logo.",
+    "brief": "Authority explainer: a named insider breaking a capability into simple building blocks makes an abstract \"team of agents\" feel graspable.",
+    "demi_action": "VIDEO. 1) Presenter to camera, lower-third \"Your coworker in Slack,\" caption \"DEMI RUNS ON TWO THINGS.\" 2) Word appears: \"INSTRUCTIONS,\" caption \"TELL IT HOW YOU WORK, ONCE.\" 3) Second word: \"APPROVAL,\" caption \"IT ACTS, YOU SAY GO.\" 4) Slack overlay: \"@Demi chase everyone who hasn't replied to the launch thread\" with drafted nudges and an Approve button. 5) Thread shows replies landing, caption \"IT FOLLOWED THROUGH, YOU DIDN'T LIFT A FINGER.\" End-card navy, tumbling Demi mark, Season Mix: \"A proactive coworker, not an AI hire to manage.\" Blue CTA \"Add Demi to Slack. $100 free credits.\""
   },
   "689406354_1522851866168405_569914746903729054_n": {
     "concept": "Cursor in Linear",
-    "blurb": "'Assign Cursor to your Linear issues. Tag Cursor to investigate, fix, and create a PR.' Integration-led: meet developers inside the PM tool they already use.",
-    "brief": "Static of the integration surface: assign-to-Demi inside the partner tool. One per integration.",
-    "demi_action": "Build an integration creative per top Demi connector ('Assign it to Demi from Notion/Gmail/Slack'). Target each tool's user base."
+    "blurb": "Static filmstrip, off-white canvas, four progressive frames each headed by Cursor logo and \"Assign Cursor to your Linear issues.\" Cards evolve left-to-right: creating issue CORE-4 with assignee, agent connected/examining, \"Worked for 5 mins\" summary of changes, then a green \"Done\" checkmark. Shows the full delegation lifecycle.",
+    "brief": "Before-to-done sequence: watching one ticket go from assigned to completed proves autonomous follow-through at a glance.",
+    "demi_action": "STATIC (4-panel carousel). Navy #040120, Demi wordmark, Season Mix headline repeated: \"Hand it to Demi.\" Panel 1: Slack message \"@Demi run the vendor follow-ups\" with an assign pill. Panel 2 Fragment Mono log: \"DEMI JOINED, DRAFTING.\" Panel 3: card \"Worked for 6 min. Summary: 4 emails drafted, 2 meetings proposed\" with blue Approve button. Panel 4: green check \"DONE.\" Subhead Fragment Mono: \"IT DID THE WORK. YOU APPROVED IT.\" Blue #246ce0 CTA \"Add Demi to Slack.\" Footer: \"SOC-2 / CASA TIER II / $100 FREE CREDITS.\""
   },
   "719941999_2108347383044245_8008408388966546950_n": {
     "concept": "'Review demos, not diffs'",
-    "blurb": "'Review your agent's work, faster', 'Review demos, not diffs.' Sells a faster review/verification loop on agent output.",
-    "brief": "Static/short clip contrasting a wall of work vs a clean Demi result you approve with one tap.",
-    "demi_action": "Build an 'approve in seconds' creative: Demi hands back a done thing, you thumbs-up. Speed-of-review as the hook."
+    "blurb": "Static, near-black canvas. Cursor logo top-left. Large white headline \"Review demos, not diffs.\" Below, a prompt bar \"add pagination to the table, verify that it works\" and a \"Walkthrough\" card showing a rendered data table demo with an orange header and a scrub bar labeled \"Testing Pages.\"",
+    "brief": "Reframes the burden: instead of auditing raw work, you review a finished, verified result. Sells trust in the output.",
+    "demi_action": "STATIC. Navy #040120 canvas. Demi wordmark top-left. Season Mix white headline: \"Review outcomes, not busywork.\" Below, a Slack-style prompt pill: \"@Demi clean up the launch thread and send the recap.\" Beneath it a \"Walkthrough\" card in Fragment Mono showing a finished recap preview with a blue Approve / Send bar. Fragment Mono subhead: \"DEMI DOES IT, THEN SHOWS YOU THE RESULT.\" Blue #246ce0 CTA button: \"Add Demi to Slack.\" Footer Fragment Mono: \"SOC-2 / CASA TIER II / $100 FREE CREDITS.\""
   },
   "726717280_1364838592184092_5260628955947212007_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Vertical UGC. Woman in black speaks into a handheld mic, bold caption \"how to build apps using only your phone.\" B-roll of her ordering coffee, then back to her seated in front of dual monitors showing autumn wallpaper, delivering the pitch. End frame overlays \"cursor.com/agents.\"",
+    "brief": "Aspirational how-to hook plus mobile-anywhere framing: \"do real work from your phone\" promises freedom and low effort.",
+    "demi_action": "VIDEO. 1) Woman at mic, caption \"HOW TO RUN YOUR WORKDAY FROM YOUR PHONE.\" 2) B-roll ordering coffee, phone in hand, caption \"I'M NOT AT MY DESK.\" 3) Slack on phone: \"@Demi triage my morning, draft replies, book the two meetings I owe.\" 4) Demi returns a stack of drafts and calendar holds with Approve buttons, caption \"IT TEED EVERYTHING UP.\" 5) She taps approve walking down the street, caption \"DONE BY THE TIME I SAT DOWN.\" End-card navy, Season Mix: \"A proactive coworker in Slack.\" Blue CTA overlay \"demi.com / $100 free credits.\""
   },
   "722314173_1928112857846024_6016560754520388124_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Static filmstrip, off-white canvas, four frames each with Cursor logo and headline \"Connect anything. Build everything.\" Cards progress: a Marketplace list with a Figma integration, a \"Build this Figma and open it in the browser\" prompt, a generated summary for an \"Everyhouse\" landing page, then the finished page rendered in a browser.",
+    "brief": "Integration breadth plus visible build sequence: \"connect anything\" plus a real result sells extensibility and end-to-end capability.",
+    "demi_action": "STATIC (4-panel carousel). Navy #040120, Demi wordmark, Season Mix headline repeated: \"Connect anything. Get it done.\" Panel 1: Slack integrations list, Gmail/Calendar/Drive/Notion connected. Panel 2: prompt \"@Demi pull this Granola meeting into a recap and assign the action items.\" Panel 3 Fragment Mono: \"DRAFTED RECAP + 5 TASKS, AWAITING APPROVAL,\" blue Approve pill. Panel 4: finished doc shared to the channel. Subhead Fragment Mono: \"IT PLUGS INTO YOUR STACK. YOU JUST APPROVE.\" Blue #246ce0 CTA \"Add Demi to Slack.\" Footer: \"SOC-2 / CASA TIER II / $100 FREE CREDITS.\""
   },
   "719150798_867669603055464_4943991965830548112_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Screen recording of a Cursor editor window titled 'Laundry', showing a numbered technical doc: 'Step 6 Quality-of-life rules', debounce/focus/volume notes, and a 'Summary architecture' mermaid flowchart for a stop-hook chime. A large I-beam cursor sits mid-screen; burned-in caption reads 'to write a script'. Muted navy-teal UI.",
+    "brief": "Screen-share authenticity: watching a real build-in-progress makes the tool feel powerful and casually competent, not staged.",
+    "demi_action": "STATIC: Full-bleed navy #040120 Slack thread screenshot as hero. A message from a teammate: 'can someone turn this 40-message thread into a one-pager before standup'. Below it a Demi reply bubble with blue #246ce0 avatar: 'Done. Draft doc in the channel, chased the two people still owed answers.' Season Mix headline top-left, white: 'Watch it just handle it.' Fragment Mono subhead, uppercase, grey: 'PROACTIVE COWORKER, NOT AN AI HIRE TO MANAGE.' Blue #246ce0 pill CTA bottom: 'Get $100 in free credits'. Small Fragment Mono trust label corner: 'SOC-2 \u00b7 CASA TIER II'."
   },
   "723208617_1017438220865115_7776075147294877819_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "UGC selfie: young woman in a black tank top in a bright home, talking to camera. Green title 'Golf Swing' over white 'computer vision tool'. Inset video shows a golfer mid-backswing with a yellow skeletal pose-tracking overlay. CURSOR logo and a hand-drawn arrow point down-right to the app.",
+    "brief": "Impressive-outcome reveal: a non-engineer casually shows a surprisingly sophisticated thing she built, making capability feel accessible.",
+    "demi_action": "VIDEO (4 beats). 1) Woman to camera, home desk. Caption: 'I gave Demi my messiest project channel.' 2) Cut to Slack: she @mentions Demi, 'who's blocking the launch?'. Caption: 'Just asked in Slack.' 3) Demi reply bubble lists 3 blockers + who owes what, blue avatar. Caption: 'It read every thread and mapped it.' 4) Woman smiling. Caption: 'A proactive coworker, not an AI hire to manage.' End-card: navy #040120, Season Mix white 'Demi. It just handles it.', blue #246ce0 CTA 'Get $100 in free credits'."
   },
   "722181959_1009184644917052_5738351486040372190_n": {
     "concept": "Composer 2.5 model launch",
-    "blurb": "Heavy launch push for Cursor's own model: 'Composer 2.5 brings frontier-level coding intelligence at a fraction of the cost', 'specialized for coding tasks', 'i",
-    "brief": "Product static, dark UI, model name as hero, one stat (quality or cost). Repeatable template for a launch burst.",
-    "demi_action": "If Demi has a named capability worth a launch, build a Composer-style burst (one template, high frequency, 1-2 weeks). Otherwise skip; don't fake a model story."
+    "blurb": "Clean off-white product static. Small black CURSOR cube logo top-left. Season-ish sans headline 'Meet Composer 2.5.' with grey subhead 'Frontier coding at lightning speed.' Centered abstract graphic: dozens of thin grey lines converging to a single point on the right, a few highlighted teal, evoking speed/convergence.",
+    "brief": "Model-launch minimalism: austere layout plus a convergence visual signals frontier speed and technical credibility.",
+    "demi_action": "STATIC: Navy #040120 canvas. Demi logo top-left. Season Mix white headline: 'Meet Demi.' Fragment Mono grey subhead, uppercase: 'PROACTIVE KNOWLEDGE WORK AT COWORKER SPEED.' Center graphic: dozens of thin grey lines (each labeled tiny: inbox, DMs, threads, follow-ups) all converging to one bright blue #246ce0 node labeled 'DONE'. A single orange #fd8502 line for accent. Blue #246ce0 CTA pill bottom-center: 'Start with $100 in credits'. Fragment Mono footer: 'SOC-2 \u00b7 CASA TIER II'."
   },
   "727491101_1270507411828674_1720823544164638774_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Cinematic UGC: a young woman in white long-sleeve lies on a bed, pen to lips, notebook in hand, gazing out a window over a city skyline. Cream serif burned-in text with a star sparkle: 'I BUILT AN APP THAT / REWIRES MY BRAIN'. Soft, aspirational, aesthetic vlog tone.",
+    "brief": "Aspirational transformation hook: dreamy self-improvement framing makes building/using the tool feel like a personal glow-up.",
+    "demi_action": "VIDEO (4 beats). 1) Same dreamy bedroom vibe, woman with phone. Caption: 'I HIRED A COWORKER THAT / REWIRES MY DAY.' 2) Slack on phone: Demi proactively posts 'Cleared 22 DMs, drafted the 3 that need you.' Caption: 'It cleared my backlog before I woke up.' 3) She taps 'Approve' on a Demi draft. Caption: 'I approve. It sends. That's the whole job.' 4) Woman calm, coffee. Caption: 'A proactive coworker, not an AI hire to manage.' End-card navy #040120, Season Mix 'Demi', blue #246ce0 CTA 'Get $100 free credits'."
   },
   "731323475_2462540574260631_6418414114816302667_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "POV UGC from inside a Target shopping cart looking up: a red-haired woman pushes the cart down a grocery aisle, tossing in chip bags and cereal. Huge yellow all-caps overlay: 'I BUILT AN APP / WHILE / SHOPPING'. White CURSOR logo mid-frame. Chaotic, fun, mobile-shot energy.",
+    "brief": "Absurd-multitasking flex: doing serious work during a mundane errand dramatizes how effortless and portable the tool is.",
+    "demi_action": "VIDEO (4 beats). 1) POV cart in grocery aisle, phone in hand. Yellow caption: 'I RAN MY TEAM / WHILE / SHOPPING'. 2) Phone Slack: she @mentions Demi one-handed, 'chase the vendor + book the review'. Caption: 'One Slack message.' 3) Demi replies: 'Chased them. Meeting booked Thursday 2pm.' blue avatar. Caption: 'Handled before checkout.' 4) She grins, bags loaded. Caption: 'A proactive coworker, not an AI hire to manage.' End-card navy #040120, Season Mix white 'Demi. It just handles it.', blue #246ce0 CTA 'Get $100 in free credits'."
   },
   "727788172_1555630422833655_1720153563442362460_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Warm bedside scene at night, glowing round lamp. Flip-clock graphic reads '05:27 AM'. White text 'SUNRISE ALARM APP' with subhead 'in collaboration with Cursor'. A phone mockup shows a dark sleep/alarm app UI: 'Good evening', 'Up Next 6:15 AM', a 'Tonight 9:15 PM' bedtime card and a 'Wind-Down' toggle.",
+    "brief": "Polished product-demo aspiration: a beautiful, real-looking app implies the tool ships professional results, borrowing lifestyle warmth.",
+    "demi_action": "STATIC: Navy #040120 canvas, warm orange #fd8502 glow bottom-left (sparing). Phone mockup center shows a Slack DM from Demi at 7:02 AM: 'Morning. Overnight I cleared 18 emails, flagged 2 for you, and drafted the client update. Approve to send.' with a blue #246ce0 'Approve' button. Season Mix white headline above: 'Wake up already caught up.' Fragment Mono uppercase subhead: 'YOUR PROACTIVE COWORKER IN SLACK.' Blue #246ce0 CTA pill: 'Get $100 in free credits'. Fragment Mono footer: 'SOC-2 \u00b7 CASA TIER II'."
   },
   "726373386_996325762984068_3496254021541130631_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "UGC: a bearded man in a navy quarter-zip sits at a wooden desk in a stylish loft, wearing earbuds, hands poised over a white-and-blue mechanical keyboard. Small white caption 'it feels like that' near his hands. Talking-head confessional/POV pacing, mid-sentence.",
+    "brief": "Relatable-feeling testimonial: a calm creator describing how using the tool 'feels' builds emotional identification over feature specs.",
+    "demi_action": "VIDEO (4 beats). 1) Man at desk, earbuds, to camera. Caption: 'You know that feeling when your whole team is waiting on you?' 2) He opens Slack, @mentions Demi. Caption: 'I told Demi once how I like things done.' 3) Demi proactively posts in-channel: 'Followed up with the 3 people who owed replies. Doc's updated.' blue avatar. Caption: 'Now it just does it. It feels like having a coworker.' 4) He leans back, relieved. Caption: 'A proactive coworker, not an AI hire to manage.' End-card navy #040120, Season Mix 'Demi', blue #246ce0 CTA 'Get $100 free credits'."
   },
   "731356778_1358700599044890_3634629630448166777_n": {
     "concept": "'Tag Cursor in Slack'",
-    "blurb": "Direct Demi-territory: UGC videos of people tagging Cursor in Slack to investigate an issue and open a PR for review in-thread. Sells the in-Slack, tag-to-deleg",
-    "brief": "Screen-capture UGC: @Demi in a real Slack thread, work happens, result posts back in-thread. Sound-off captions.",
-    "demi_action": "Run a 'Tag Demi in Slack' UGC set across 3 job types (issue, doc, follow-up). Make it unmistakable that Demi lives in Slack natively."
+    "blurb": "Documentary-style interview: a man in an olive crewneck sits at a wooden table, mid-answer, looking off-camera. Behind him a framed topographic map and a dark chalkboard covered in architecture diagrams. No burned-in text in this frame; polished, credible founder/testimonial lighting. Concept: 'Tag Cursor in Slack'.",
+    "brief": "Credible-witness framing: an earnest expert in a smart workspace lends authority, positioning the product as serious and team-grade.",
+    "demi_action": "VIDEO (4 beats). 1) Same interview setup, man mid-answer. Caption: 'We stopped assigning busywork to people.' 2) Cut to a Slack channel: teammate types '@Demi turn this thread into a decision doc'. Caption: 'You just tag Demi in Slack.' 3) Demi posts the doc link + 'chased the 2 open questions', blue avatar. Caption: 'It acts, then asks you to approve.' 4) Back to man, nodding. Caption: 'A proactive coworker, not an AI hire to manage.' End-card navy #040120, Season Mix white 'Tag Demi in Slack.', blue #246ce0 CTA 'Get $100 in free credits'. Footer: 'SOC-2 \u00b7 CASA TIER II'."
   },
   "729168008_1625966125130347_5513520028276322254_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Overhead POV: hands in a teal sleeve typing on a silver MacBook on a white desk. The screen shows the Cursor app open with a new Agent panel and a prompt being typed: 'how do I make a simple website to share my...'. Natural desk lighting, real over-the-shoulder authenticity.",
+    "brief": "Show-the-prompt realism: watching a plain-English request typed into the tool makes it feel approachable and instantly usable.",
+    "demi_action": "VIDEO (4 beats). 1) Overhead POV, hands typing on laptop, Slack open. Caption: 'Ever wish you could just ask a coworker?' 2) Close on the Slack box as they type: '@Demi clean up my inbox and DM backlog'. Caption: 'Type it like you'd ask a person.' 3) Demi replies: 'Cleared it. 4 drafts ready for your approval.' blue #246ce0 avatar. Caption: 'It does the work, you approve.' 4) Hands click 'Approve'. Caption: 'A proactive coworker, not an AI hire to manage.' End-card navy #040120, Season Mix 'Demi. In your Slack.', blue #246ce0 CTA 'Get $100 free credits'."
   },
   "717237075_754808171055109_1848434112642427426_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "4-frame UGC selfie video outdoors under leafy trees: a young man in a red patterned shirt and glasses talks to camera. Frame 1 label 'playhtml'. Captions build across frames: 'I've dreamed of making / building with playhtml' -> 'I could spend my time designing the thing that matters most' -> 'feels as fun as the spaces that you can make with it'. Warm, earnest maker energy.",
+    "brief": "Passion-project testimonial: a maker gushing about focusing on what matters transfers creative joy and meaning onto the tool.",
+    "demi_action": "VIDEO (4 beats). 1) Man to camera outdoors. Caption: 'I've dreamed of spending my day on work that matters.' 2) Slack: he @mentions Demi, 'take the ops stuff off my plate'. Caption: 'So I handed the busywork to Demi.' 3) Demi proactively posts: 'Scheduled the 3 meetings, chased 2 replies, drafted the recap.' blue avatar. Caption: 'It handles the follow-through. I design the thing.' 4) Man smiling. Caption: 'A proactive coworker, not an AI hire to manage.' End-card navy #040120, Season Mix white 'Demi', blue #246ce0 CTA 'Get $100 in free credits'."
   },
   "707679164_1022778013545116_4184140215141945215_n": {
     "concept": "Other / mixed",
-    "blurb": "Assorted Cursor product and feature ads that don't cluster into a single dominant message.",
-    "brief": "n/a",
-    "demi_action": "Monitor on next scan for a new concept forming."
+    "blurb": "4-frame lifestyle video for a journaling app. Frame 1: dark phone app at sunset by a bench, 'named Aagain (because these happen Again & Again)', 'in collaboration with Cursor'. Frame 2: manicured hands doodle flowers on a sunset photo, 'doodle every day'. Frame 3: a laptop showing code, 'using Composer 2'. Frame 4: hands hold the phone outdoors, 'please please SHARE YOUR SKIES WITH ME'.",
+    "brief": "Build-in-public intimacy: a personal, hand-made app plus 'in collaboration' credit makes the tool feel like a warm creative partner.",
+    "demi_action": "VIDEO (4 beats). 1) Cozy desk, phone showing Slack. Caption: 'I built a habit of ending each day clean.' 2) Slack DM from Demi at 6pm: 'End-of-day recap: 3 decisions logged, 2 follow-ups queued for tomorrow.' blue avatar. Caption: 'Demi wraps my day for me.' 3) She taps approve on the follow-ups. Caption: 'I approve. It chases them tomorrow.' 4) Phone down, calm evening. Caption: 'A proactive coworker, not an AI hire to manage.' End-card navy #040120, Season Mix white 'Demi. In collaboration with your Slack.', blue #246ce0 CTA 'Get $100 free credits'."
   },
   "719715877_1451875213277223_7495677558047529114_n": {
     "concept": "Composer 2.5 model launch",
-    "blurb": "Heavy launch push for Cursor's own model: 'Composer 2.5 brings frontier-level coding intelligence at a fraction of the cost', 'specialized for coding tasks', 'i",
-    "brief": "Product static, dark UI, model name as hero, one stat (quality or cost). Repeatable template for a launch burst.",
-    "demi_action": "If Demi has a named capability worth a launch, build a Composer-style burst (one template, high frequency, 1-2 weeks). Otherwise skip; don't fake a model story."
+    "blurb": "Off-white product static, twin of the launch card. Black CURSOR cube top-left. Headline 'Meet Composer 2.5.' with grey subhead 'Frontier coding at lightning speed.' Centered graphic: many thin grey lines converging rightward to a point, several accented in orange this time, signaling speed and focus.",
+    "brief": "Minimal model-launch flex: austere frontier-tech aesthetic with a convergence motif projects raw speed and credibility.",
+    "demi_action": "STATIC: Navy #040120 canvas. Demi logo top-left. Season Mix white headline: 'Meet Demi.' Fragment Mono grey uppercase subhead: 'A PROACTIVE COWORKER, NOT AN AI HIRE TO MANAGE.' Center graphic: many thin grey lines labeled with knowledge-work tasks (INBOX, THREADS, SCHEDULING, FOLLOW-UPS) converging to one bright orange #fd8502 point marked 'HANDLED', one accent blue #246ce0 line. Blue #246ce0 CTA pill bottom-center: 'Get $100 in free credits'. Fragment Mono footer: 'SOC-2 \u00b7 CASA TIER II \u00b7 IN SLACK'."
   },
   "725649520_1048406917759412_856784588821736684_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "UGC filmstrip. F1: creator holds a small e-paper display with album art, 'I built an e-paper music display using Cursor!'. F2: Cursor chat editing spotify_epaper.py, bulleted change list, 'the Spotify integration'. F3: code monitor on a messy desk, 'to tweak the layout'. F4: display reads 'Now Playing / Chicago - Sufjan Stevens'.",
+    "brief": "First-person maker pride: a real person builds a tangible thing with AI help, proof-of-capability via a working artifact.",
+    "demi_action": "VIDEO, 4 beats. 1) Creator at desk, phone in hand: caption 'I cleared my whole DM backlog before lunch.' 2) Slack thread, @Demi typed: 'with Demi in Slack'. 3) Screen-record: Demi drafts replies in the thread, blue #246ce0 'Approve' pill: 'it drafts, I approve.' 4) Clean, zero-unread Slack sidebar: 'inbox at zero by 11am.' End-card navy #040120, Season Mix white 'A proactive coworker, not an AI hire to manage.' Fragment Mono CTA blue 'GET $100 FREE CREDITS'. Reference @mention and Approve concretely."
   },
   "720408595_1014838687631906_2892054844134335259_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Static, light-gray faceted 3D background. Cursor cube logo top-left. Big black sans headline 'Assign Cursor to your Linear issues.' Below, a Linear-style card: 'CORE-4 Accessibility audit & updates', an Activity feed with 'Andrea created this issue', then a white highlighted row 'Cursor agent connected' and 'Examining issue CORE-4'.",
+    "brief": "Delegation-in-context: shows the product joining a tool you already use and silently picking up an assigned ticket, proving hands-off capability.",
+    "demi_action": "STATIC. Navy #040120 canvas. Fragment Mono uppercase label top-left 'DEMI'. Season Mix white headline 'Hand Demi the thread.' Centered mock Slack thread card: message '#launch is blocked, someone chase legal', then a reply row highlighted blue #246ce0 'Demi joined the thread', below in Fragment Mono 'DRAFTING FOLLOW-UP TO LEGAL'. Subhead white 'You @mention it. It handles the follow-through, waits for your yes.' Blue CTA button 'START FREE - $100 CREDITS'. Coworker, not hire."
   },
   "721880642_1365693792282268_4927442273984204916_n": {
     "concept": "Other / mixed",
-    "blurb": "Assorted Cursor product and feature ads that don't cluster into a single dominant message.",
-    "brief": "n/a",
-    "demi_action": "Monitor on next scan for a new concept forming."
+    "blurb": "Static, cream/off-white background. Cursor cube logo top-left. Large black serif-ish sans headline 'Find every file in milliseconds.' A rounded search input reads 'Find image library component in [assets]' with a folder chip, an 'Auto' model dropdown bottom-left and a black mic icon bottom-right.",
+    "brief": "Speed + natural-language retrieval: plain-English query instantly locates the right thing, selling instant recall over manual hunting.",
+    "demi_action": "STATIC. Navy #040120 canvas, white text. Season Mix headline 'Find any thread in seconds.' Centered Slack-style search bar: typed query 'where did we land on the Q3 pricing decision?' with a #channel chip, blue #246ce0 send arrow. Below in Fragment Mono uppercase 'DEMI SURFACES THE MESSAGE + THE DECISION'. Subhead white 'Ask like a coworker. Demi reads the history you forgot.' Blue CTA pill 'TRY DEMI - $100 FREE'. No purple, blue is the only action color."
   },
   "721200522_883932378061818_945723209730623881_n": {
     "concept": "Composer 2.5 model launch",
-    "blurb": "Heavy launch push for Cursor's own model: 'Composer 2.5 brings frontier-level coding intelligence at a fraction of the cost', 'specialized for coding tasks', 'i",
-    "brief": "Product static, dark UI, model name as hero, one stat (quality or cost). Repeatable template for a launch burst.",
-    "demi_action": "If Demi has a named capability worth a launch, build a Composer-style burst (one template, high frequency, 1-2 weeks). Otherwise skip; don't fake a model story."
+    "blurb": "Static, near-white background. Cursor cube logo top-left. Headline 'Meet Composer 2.5.' with gray subhead 'Frontier coding at lightning speed.' Center: an abstract rectangular block of thin horizontal gold/tan lines suggesting streaming code, minimal and clean.",
+    "brief": "Model-launch minimalism: an abstract 'streaming output' visual signals raw speed and power without literal screenshots.",
+    "demi_action": "STATIC. Navy #040120 canvas. Fragment Mono label 'MEET DEMI'. Season Mix white headline 'A coworker at lightning speed.' Center: abstract block of thin blue #246ce0 horizontal lines resolving into three stacked Slack message bubbles (drafting animation feel). Subhead white 'Turns a messy thread into a shipped doc while you're in a meeting.' Fragment Mono footer 'SOC-2 - CASA TIER II'. Blue CTA pill 'GET $100 IN CREDITS'. Keep it minimal, navy and one blue accent."
   },
   "727268505_1000298472593806_5694198202995062140_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "UGC filmstrip (same build as ad 1974020873229623). Frame1: hands hold e-paper display, 'I built an e-paper music display using Cursor!'. Frame2: Cursor chat on spotify_epaper.py with change bullets, 'the Spotify integration'. Frame3: code monitor on cluttered desk, 'to tweak the layout'. Frame4: display shows 'Now Playing / Chicago - Sufjan Stevens', 'if I could build'.",
+    "brief": "Maker-proof storytelling: an ordinary person ships a real working gadget with the AI, capability shown through a finished artifact.",
+    "demi_action": "VIDEO, 4 beats. 1) Creator to camera: 'I turned a 200-message thread into a shared doc.' 2) Slack: types '@Demi make this a decision doc.': 'just asked in Slack.' 3) Screen-record: Demi posts a draft link, blue #246ce0 'Approve & share' button, 'it drafts, I approve.' 4) Clean doc in channel, teammates reacting: 'shipped before standup.' End-card navy #040120, Season Mix white 'A proactive coworker, not an AI hire to manage.' Blue Fragment Mono CTA 'GET $100 FREE CREDITS'."
   },
   "724753965_1312531630994731_3558152316521589555_n": {
     "concept": "Build with Cursor (product)",
-    "blurb": "Core product brand: 'Build with Cursor', 'the new way to build software', 'go from prompt to PR', 'update your UI right in Cursor'. Straightforward product/feat",
-    "brief": "Clean product static, core promise headline, Demi surface. The evergreen baseline ad.",
-    "demi_action": "Maintain one evergreen 'Get it done with Demi' product creative as the always-on baseline for cold prospecting."
+    "blurb": "UGC filmstrip on a red-gingham picnic blanket. F1: overhead blanket with an app poster screen, 'an app that takes'. F2: woman in green tee looks up at sky, 'while sitting on a'. F3: she sits with a laptop, product screens floating in the sky, 'tests and even video'. F4: 'Poster preview' UI, 'at the same time'.",
+    "brief": "Work-from-anywhere ease: building/shipping real deliverables from a park, framing the tool as effortless and freeing.",
+    "demi_action": "VIDEO, 4 beats. 1) Woman on a park bench, phone only: 'ran my whole afternoon from a bench.' 2) Slack app on phone, @Demi typed: 'texted Demi in Slack.' 3) Split: Demi replies with a scheduled meeting, a drafted email, and a research summary, each with a blue #246ce0 'Approve' pill, 'it schedules, drafts, and researches.' 4) She closes the phone, walks off: 'follow-through handled.' End-card navy #040120 Season Mix 'A proactive coworker, not an AI hire to manage.' Blue CTA 'START WITH $100 FREE'."
   },
   "721135943_855900097135795_524859488229510561_n": {
     "concept": "Other / mixed",
-    "blurb": "Assorted Cursor product and feature ads that don't cluster into a single dominant message.",
-    "brief": "n/a",
-    "demi_action": "Monitor on next scan for a new concept forming."
+    "blurb": "Static, pure-black background (dark twin of the cream 'Find every file' ad). White Cursor cube logo top-left. White headline 'Find every file in milliseconds.' Rounded dark search input 'Find image library component in [assets]' with folder chip, a 'Composer 2.5' model dropdown bottom-left and a white mic icon bottom-right.",
+    "brief": "Same speed/natural-language retrieval promise in a premium dark theme; the dark canvas signals focus and power.",
+    "demi_action": "STATIC. Native navy #040120 canvas (already dark, on-brand). White Season Mix headline 'Find any decision in seconds.' Dark Slack-style search bar: 'what did we promise Acme on the renewal?' with #deals chip and blue #246ce0 send arrow; model chip reads 'DEMI'. Fragment Mono uppercase caption 'PULLS THE THREAD + THE ANSWER'. Subhead white 'Your team's memory, on demand in Slack.' Blue CTA pill 'TRY DEMI - $100 FREE'. Fragment Mono footer 'SOC-2 - CASA TIER II'."
   },
   "719519315_1002793205479388_8871120443764912164_n": {
     "concept": "Composer 2.5 model launch",
-    "blurb": "Heavy launch push for Cursor's own model: 'Composer 2.5 brings frontier-level coding intelligence at a fraction of the cost', 'specialized for coding tasks', 'i",
-    "brief": "Product static, dark UI, model name as hero, one stat (quality or cost). Repeatable template for a launch burst.",
-    "demi_action": "If Demi has a named capability worth a launch, build a Composer-style burst (one template, high frequency, 1-2 weeks). Otherwise skip; don't fake a model story."
+    "blurb": "Static, near-white background (color twin of the gold Composer 2.5 ad). Cursor cube logo top-left. Headline 'Meet Composer 2.5.' with gray subhead 'Frontier coding at lightning speed.' Center: a rectangular block of thin bright-blue horizontal lines suggesting fast streaming code output.",
+    "brief": "Model-launch minimalism with a bold blue 'streaming' block; abstract motion conveys raw speed and modernity.",
+    "demi_action": "STATIC. Navy #040120 canvas. Fragment Mono label 'MEET DEMI'. Season Mix white headline 'Frontier coworker. Zero managing.' Center: dense block of thin blue #246ce0 lines morphing into three Slack reply bubbles mid-draft. Subhead white 'It clears backlog, chases replies, and follows through while you focus.' Fragment Mono footer 'SOC-2 - CASA TIER II'. Blue CTA pill 'GET $100 IN CREDITS'. Blue is the only action color, navy canvas, no purple."
   },
   "726565139_1743209046850541_1283824954199837552_n": {
     "concept": "Other / mixed",
-    "blurb": "Assorted Cursor product and feature ads that don't cluster into a single dominant message.",
-    "brief": "n/a",
-    "demi_action": "Monitor on next scan for a new concept forming."
+    "blurb": "UGC filmstrip. Frame1: young woman with earbuds, overhead of an open laptop, caption 'doctor incoming...???'. Frame2: Cursor code editing 'analyze_cytokines_ancova.R', HIV/CXCL10 stats prompt. Frame3: monitor shows a clean presentation slide 'HIV cytokine analysis / May 2026' with a rubber-duck on the desk. Frame4: she gestures to camera, earbuds in.",
+    "brief": "Relatable overachiever: a non-engineer does intimidating expert analysis with AI, 'if she can, you can' aspiration plus wow-factor.",
+    "demi_action": "VIDEO, 4 beats. 1) Woman to camera, earbuds in: 'I'm not an analyst... deck due in an hour???' 2) Slack: '@Demi turn the #q2-metrics thread into a board slide.': 'asked Demi in Slack.' 3) Screen-record: Demi returns a titled summary slide, blue #246ce0 'Approve' pill, 'it did the synthesis.' 4) She smiles, presenting: 'board-ready, my name on it.' End-card navy #040120 Season Mix white 'A proactive coworker, not an AI hire to manage.' Blue Fragment Mono CTA 'GET $100 FREE CREDITS'."
   },
   "707436526_878978335226696_373531152367330726_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "UGC filmstrip, purple-lit room, woman eating a bread roll. Frame1: caption 'brought to you by Cursor', big cream text 'a BYTE-sized miniseries'. Frame2: 'and then light up', 'HOW IT WORKS / 1. Thermistor reading'. Frame3: 'right threshold', she speaks to camera. Frame4: large hand-drawn cream text 'where I actually wanna be!!'.",
+    "brief": "Episodic edu-tainment: a branded 'miniseries' hook plus casual snacking makes technical content feel fun, personal and bingeable.",
+    "demi_action": "VIDEO, 4 beats, casual selfie style. 1) Creator with coffee: cream Season Mix text 'a BYTE-sized coworker series', caption 'brought to you by Demi.' 2) 'HOW IT WORKS / 1. @mention Demi in Slack.' 3) Screen-record: Demi proposes an action, blue #246ce0 'Approve' pill, caption '2. you approve. it acts.' 4) She grins: big cream text 'my inbox, finally handled!!' End-card navy #040120 Season Mix white 'A proactive coworker, not an AI hire to manage.' Blue Fragment Mono CTA 'GET $100 FREE CREDITS'."
   },
   "730381986_1206037484941500_2610119677742560789_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "UGC filmstrip. Frame1: woman cross-legged on grass, phone in hand, 'that lets you take a photo,'. Frame2: same, 'of collecting postcards'. Frame3: person at a studio desk on a laptop, code editor above, burned-in 'cursor.com/agents'. Frame4: a 'postcard' app card showing a desk photo, caption 'hard at work... as reflected by the state of our desks', Save/New postcard buttons.",
+    "brief": "Build-in-public charm: a quirky personal app plus a clear URL CTA turns a delightful side project into product proof and a destination.",
+    "demi_action": "VIDEO, 4 beats. 1) Woman on grass, phone: 'I made a standup that writes itself.' 2) Slack: '@Demi post my daily update from yesterday's threads.': 'set it up in Slack.' 3) Screen-record: Demi drafts a tidy standup post, blue #246ce0 'Approve & post' button, burned-in 'demi.ai'. 4) Standup lands in #team, reactions roll in: 'done before coffee.' End-card navy #040120 Season Mix white 'A proactive coworker, not an AI hire to manage.' Blue Fragment Mono CTA 'GET $100 FREE CREDITS'."
   },
   "722490392_3956506911325049_3642770542101588742_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Static, warm cream/tan flat background (light twin of the faceted Linear ad). Cursor cube logo top-left. Black headline 'Assign Cursor to your Linear issues.' A card: 'CORE-4 Accessibility audit & updates', Activity feed with 'Andrea created this issue', then highlighted rows 'Cursor agent connected' and 'Examining issue CORE-4'.",
+    "brief": "Delegation-in-context: the product plugs into your existing workflow tool and autonomously picks up an assigned task, proving hands-off usefulness.",
+    "demi_action": "STATIC. Navy #040120 canvas, white text. Fragment Mono label 'DEMI'. Season Mix headline 'Assign it in Slack. Consider it done.' Card: Slack message 'CORE-4: chase the a11y sign-offs', Activity feed 'Andrea asked in #product', highlighted blue #246ce0 row 'Demi picked it up', below Fragment Mono 'FOLLOWING UP WITH 3 REVIEWERS'. Subhead white 'It acts on your knowledge work, and waits for your approval.' Blue CTA button 'START FREE - $100 CREDITS'. No purple."
   },
   "725127528_1333582534996514_4969269398549172316_n": {
     "concept": "Build with Cursor (product)",
-    "blurb": "Core product brand: 'Build with Cursor', 'the new way to build software', 'go from prompt to PR', 'update your UI right in Cursor'. Straightforward product/feat",
-    "brief": "Clean product static, core promise headline, Demi surface. The evergreen baseline ad.",
-    "demi_action": "Maintain one evergreen 'Get it done with Demi' product creative as the always-on baseline for cold prospecting."
+    "blurb": "UGC selfie video. Frame 1: woman waving at a webcam-drawing app, captions 'if you think they're hard to'. Frame 2: Cursor model picker (Opus 4.8 etc), 'so if you have a preference, you can choose'. Frame 3: 'Prompt 2' + agent prompt for drawing logic. Frame 4: laptop drawing green blob, 'That's it!'.",
+    "brief": "Show-your-work build reveal: watch a real person prompt step-by-step and get a working app, making the tool feel effortless and attainable.",
+    "demi_action": "VIDEO (Slack UGC). 1) Person at desk mentions Demi in Slack, caption 'if you think inbox zero is hard'. 2) Slack thread: '@Demi clear my DM backlog and flag what needs me' + Demi reply preview, caption 'you just ask'. 3) Demi posts a triaged list with Approve/Skip buttons, caption 'it drafts, you approve'. 4) Clean inbox screen, caption 'That's it.' End card on navy #040120, Season Mix white headline 'A proactive coworker, not an AI hire to manage.' Fragment Mono CTA in blue #246ce0: 'START FREE. $100 CREDITS.'"
   },
   "715376521_1605171228276095_5537133663074789912_n": {
     "concept": "'Tag Cursor in Slack'",
-    "blurb": "Direct Demi-territory: UGC videos of people tagging Cursor in Slack to investigate an issue and open a PR for review in-thread. Sells the in-Slack, tag-to-deleg",
-    "brief": "Screen-capture UGC: @Demi in a real Slack thread, work happens, result posts back in-thread. Sound-off captions.",
-    "demi_action": "Run a 'Tag Demi in Slack' UGC set across 3 job types (issue, doc, follow-up). Make it unmistakable that Demi lives in Slack natively."
+    "blurb": "Clean off-white product animation, 4 frames. Cursor logo top; big headline '@cursor fix this' (@cursor in blue). Below, a Slack #development thread: Andrea posts 'investigate why app login is failing and fix it', Cursor replies 'Launched an agent, I'll notify here when finished', shows repo/branch, then a fixed-bug summary with a green 'View PR' button.",
+    "brief": "Native-in-Slack demo: one @mention triggers autonomous work with a reviewable result, dramatizing zero-context-switch delegation.",
+    "demi_action": "STATIC. Navy #040120 canvas. Season Mix white headline '@demi handle this.' with @demi in blue #246ce0. Center: realistic Slack #ops thread mock: teammate writes 'turn this thread into a shared doc and chase whoever hasn't replied', Demi replies 'On it, I'll post the draft here', then a card 'Doc created, 3 follow-ups sent' with a blue 'Review' button. Fragment Mono uppercase label top-left: 'LIVES IN SLACK.' Subhead (Fragment Mono, muted): 'A PROACTIVE COWORKER, NOT AN AI HIRE TO MANAGE.' Blue CTA button: 'GET DEMI. $100 FREE CREDITS.'"
   },
   "721369057_984562911022456_2662848275434360510_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Vertical static on warm off-white. Cursor logo, huge black serif headline 'Work like a team of ten.' A prompt bar reads 'migrate auth from session-based to JWT with refresh tokens'. Below, 'Started 10 subagents' with three task rows (refactoring auth middleware, implement JWT + refresh tokens, migrate session handling) each showing a model name.",
+    "brief": "Force-multiplier fantasy: one instruction fans out into a whole parallel team, selling leverage and scale.",
+    "demi_action": "STATIC. Navy #040120 canvas, white text. Season Mix headline 'Work like a team of ten.' Fragment Mono prompt bar (blue caret): 'PLAN OUR LAUNCH: BRIEF, TIMELINE, OUTREACH.' Below, label 'STARTED 10 THREADS' then three Slack-style rows in Fragment Mono: 'Drafting launch brief - in #marketing', 'Building the timeline - in #ops', 'Chasing 6 sign-offs - via DM', each with a small blue 'Approve' pill. Bottom subhead: 'A PROACTIVE COWORKER, NOT AN AI HIRE TO MANAGE.' Blue #246ce0 CTA: 'TRY DEMI FREE. $100 CREDITS.'"
   },
   "721051731_978101841898028_3514936855692034047_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Same layout as the team-of-ten static but on a dark faceted grey 3D-geometric background, white serif headline 'Work like a team of ten.', same JWT-migration prompt and three greyed subagent task rows. Moodier, more premium/tech feel than the light version.",
+    "brief": "Identical force-multiplier message with a darker premium treatment to A/B the aesthetic; leverage-and-scale fantasy.",
+    "demi_action": "STATIC. Deep navy #040120 with a subtle faceted texture. Season Mix white headline 'Work like a team of ten.' Fragment Mono prompt bar: 'CLEAR THE BACKLOG BEFORE MONDAY.' Below, 'STARTED 10 THREADS' and three muted rows: 'Triaging inbox - #inbox', 'Turning Tuesday's call into notes - #ops', 'Following up on 4 owed replies - DM', each with a blue 'Approve' pill. Fragment Mono footer: 'A PROACTIVE COWORKER, NOT AN AI HIRE TO MANAGE.' Single blue #246ce0 CTA: 'START FREE. $100 CREDITS.' Only blue as action color, no purple."
   },
   "720712127_1326131038934707_2094945839973490030_n": {
     "concept": "'Review demos, not diffs'",
-    "blurb": "'Review your agent's work, faster', 'Review demos, not diffs.' Sells a faster review/verification loop on agent output.",
-    "brief": "Static/short clip contrasting a wall of work vs a clean Demi result you approve with one tap.",
-    "demi_action": "Build an 'approve in seconds' creative: Demi hands back a done thing, you thumbs-up. Speed-of-review as the hook."
+    "blurb": "Vertical static, warm off-white. Cursor logo, black serif headline 'Review demos, not diffs.' Prompt bar: 'add pagination to the table, verify that it works'. Below a 'Walkthrough' dropdown and an embedded video player showing 'Table pagination' with a rendered table and a 'Testing Pages' scrubber, i.e. a playable demo of the result.",
+    "brief": "Reframes the review burden: instead of scrutinizing raw output, you watch a proof-it-works demo, lowering trust friction.",
+    "demi_action": "STATIC. Navy #040120 canvas. Season Mix white headline 'Review the outcome, not the busywork.' Fragment Mono prompt bar: 'RECONCILE THE Q3 NUMBERS AND FLAG GAPS.' Below, 'WALKTHROUGH' label and a Slack-embedded playback card: Demi's message 'Here's what I changed and why', a short before/after summary, and a blue 'Approve & Send' button. Small caption: 'SEE THE WORK. APPROVE IN ONE TAP.' Fragment Mono footer: 'A PROACTIVE COWORKER, NOT AN AI HIRE TO MANAGE.' Blue #246ce0 CTA: 'GET DEMI. $100 FREE CREDITS.'"
   },
   "720269878_1522124412644424_3743570195225660539_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Male creator UGC, 4 frames. Frame 1: guy in bedroom, captions 'build the LOCK-IN POLICE with me / so I can stop doomscrolling', 'I'm addicted'. Frame 2: Cursor prompt wall of text, 'I typed out'. Frame 3: talking head pointing, 'been two'. Frame 4: laptop shows 'Lock-In Police / PHONE DETECTED' shame-alert app, 'and start'.",
+    "brief": "Relatable-problem-to-personal-tool story: builds a quirky app to fix his own bad habit, making the tool feel personal and fun.",
+    "demi_action": "VIDEO (Slack UGC). 1) Guy at desk, caption 'I keep dropping the ball on follow-ups.' 2) Screen: he DMs '@Demi watch my threads and nudge me before anything goes stale', caption 'so I asked Demi to be my accountability coworker.' 3) Slack notification from Demi: '3 replies owed. Want me to draft them?' with Draft/Snooze buttons, caption 'it catches what I forget.' 4) Guy relieved, clean thread list. End card navy #040120, Season Mix 'It follows through so you don't have to.' Fragment Mono blue #246ce0 CTA: 'TRY DEMI FREE. $100 CREDITS.'"
   },
   "730689617_1366809504804993_8561038851983319028_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Filipina creator UGC, 4 frames. Frame 1: worried face, 'So what does this'. Frame 2: phone on cursor.com typing 'Build me a minimal web app called Second Brain', mobile keyboard, 'for myself.' Frame 3: the app shows a content-ideas list (GRWM video, cozy airport vlog, YouTube series). Frame 4: smiling, 'This video is sponsored by Cursor', 'Now at least all'.",
+    "brief": "Skeptic-to-delight arc plus mobile ease: builds a personal organizer app from her phone, proving accessibility for non-coders.",
+    "demi_action": "VIDEO (Slack UGC). 1) Creator skeptical, caption 'So what does this even do for me?' 2) Phone Slack: she types '@Demi collect all my content ideas from our threads into one doc', caption 'I just asked in Slack.' 3) Demi replies with a tidy 'Content Ideas' doc, ideas grouped, caption 'it pulled them from everywhere.' 4) She smiles, caption 'Now they're all in one place.' End card navy #040120, Season Mix white 'Your scattered work, gathered, without asking twice.' Fragment Mono blue #246ce0 CTA: 'GET DEMI FREE. $100 CREDITS.'"
   },
   "717536321_2205003066985994_2494832206053936733_n": {
     "concept": "Build with Cursor (product)",
-    "blurb": "Core product brand: 'Build with Cursor', 'the new way to build software', 'go from prompt to PR', 'update your UI right in Cursor'. Straightforward product/feat",
-    "brief": "Clean product static, core promise headline, Demi surface. The evergreen baseline ad.",
-    "demi_action": "Maintain one evergreen 'Get it done with Demi' product creative as the always-on baseline for cold prospecting."
+    "blurb": "Off-white product animation, 4 frames. Cursor logo, black serif headline 'Build something entirely yours.' Frame 1: prompt 'Build me my own Mac OS in the browser'. Frames 2-4: a retro Mac OS desktop with iPod-style media player renders progressively, wallpaper shifting blue to teal, showing the built result animating in.",
+    "brief": "Creative-possibility flex: an ambitious playful prompt materializes live, selling imagination and 'anything you can describe'.",
+    "demi_action": "STATIC. Navy #040120 canvas. Season Mix white headline 'Build your own way of working.' Fragment Mono prompt bar (blue caret): 'RUN MY MONDAYS FOR ME.' Below, a rendered Slack 'Monday Routine' card by Demi: 'Weekend backlog triaged - inbox cleared - standup notes drafted - 3 follow-ups queued', each line with a small blue 'Approve' tick. Fragment Mono label top: 'LIVES IN SLACK. LEARNS HOW YOU WORK.' Footer: 'A PROACTIVE COWORKER, NOT AN AI HIRE TO MANAGE.' Blue #246ce0 CTA: 'START FREE. $100 CREDITS.'"
   },
   "719949437_868715559611384_6182094790748863615_n": {
     "concept": "Build with Cursor (product)",
-    "blurb": "Core product brand: 'Build with Cursor', 'the new way to build software', 'go from prompt to PR', 'update your UI right in Cursor'. Straightforward product/feat",
-    "brief": "Clean product static, core promise headline, Demi surface. The evergreen baseline ad.",
-    "demi_action": "Maintain one evergreen 'Get it done with Demi' product creative as the always-on baseline for cold prospecting."
+    "blurb": "Off-white product animation, 4 frames. Cursor logo, black serif headline 'Go from prompt to PR, fast.' Left panel: a 'Walkthrough' with an embedded CMS Demo video and file summary. Right panel across frames: code editor with colored diffs (red/green) building a content-management feature, ending in a clean approved diff.",
+    "brief": "Speed-and-completeness promise: request to finished, reviewable deliverable in one flow, emphasizing end-to-end throughput.",
+    "demi_action": "STATIC. Navy #040120 canvas. Season Mix white headline 'Go from ask to done, fast.' Split layout: left, a Slack message 'Here's the walkthrough' with a short Demi recap card; right, a 'Weekly Update' doc Demi drafted with tracked-changes-style highlights in blue #246ce0. Fragment Mono label: 'PROMPT IN SLACK. GET A FINISHED DRAFT.' Footer subhead: 'A PROACTIVE COWORKER, NOT AN AI HIRE TO MANAGE.' Blue CTA button: 'TRY DEMI FREE. $100 CREDITS.' Navy/white/blue only, no purple."
   },
   "670931012_1459215938995317_3045487230910176620_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
@@ -421,63 +421,63 @@
   },
   "724158445_942956572090762_4297884647863075815_n": {
     "concept": "Build with Cursor (product)",
-    "blurb": "Core product brand: 'Build with Cursor', 'the new way to build software', 'go from prompt to PR', 'update your UI right in Cursor'. Straightforward product/feat",
-    "brief": "Clean product static, core promise headline, Demi surface. The evergreen baseline ad.",
-    "demi_action": "Maintain one evergreen 'Get it done with Demi' product creative as the always-on baseline for cold prospecting."
+    "blurb": "Indian creator UGC, 4 frames of a laptop webcam gesture app. Frame 1: prismatic-effect selfie, 'you tried building MediaPipe App for the first time'. Frame 2: Cursor model picker, 'Select from a list of top coding models or let Cursor's agent decide ++ I prefer this'. Frame 3: hand doing peace sign, app labels 'Peace sign', 'It recognises the gestures!!!'. Frame 4: grainy vintage-effect selfie holding peace sign.",
+    "brief": "Wow-it-works demo + choice reassurance: pick a model or let the agent decide, reducing decision anxiety while showing a delightful result.",
+    "demi_action": "VIDEO (Slack UGC). 1) Creator overwhelmed, caption 'first time delegating my inbox.' 2) Slack: '@Demi triage this and decide what's urgent' with an inline 'You choose, or let Demi decide (I prefer this)' toggle, caption 'let it decide.' 3) Demi posts a sorted list, correctly flagging the one that matters, caption 'it actually knew what was urgent!!!' 4) Creator relieved, clean inbox. End card navy #040120, Season Mix white 'It reads the room, then acts, with your OK.' Fragment Mono blue #246ce0 CTA: 'TRY DEMI FREE. $100 CREDITS.'"
   },
   "718743983_4437523216565887_6313330250557941009_n": {
     "concept": "Other / mixed",
-    "blurb": "Assorted Cursor product and feature ads that don't cluster into a single dominant message.",
-    "brief": "n/a",
-    "demi_action": "Monitor on next scan for a new concept forming."
+    "blurb": "Vertical static on a dark faceted grey 3D background. Cursor logo, white serif headline 'Find every file in milliseconds.' A search/prompt bar reads 'Find image library component in [assets folder]' with a mic icon and an 'Auto' model dropdown below. Sleek, minimal, premium.",
+    "brief": "Instant-retrieval promise: natural-language search that finds anything fast, selling speed and end to manual hunting.",
+    "demi_action": "STATIC. Navy #040120 canvas, subtle faceted texture. Season Mix white headline 'Find anything, in seconds.' Fragment Mono search bar (blue caret + mic): 'FIND THE CONTRACT WE DISCUSSED IN #LEGAL LAST WEEK.' Below, a result row: Demi returns the file, thread link, and a one-line summary, blue #246ce0 'Open' pill. Fragment Mono label: 'ASK IN PLAIN ENGLISH. IN SLACK.' Footer subhead: 'A PROACTIVE COWORKER, NOT AN AI HIRE TO MANAGE.' Blue CTA: 'GET DEMI FREE. $100 CREDITS.' Only blue as action color."
   },
   "724336198_952987407772864_7325356878372042244_n": {
     "concept": "Origin \u00b7 git forge waitlist",
-    "blurb": "Teaser/waitlist campaign for a new product, 'Origin', Cursor's AI-native git forge: 'the AI-native git forge your team has been waiting for', 'finally, a forge ",
-    "brief": "Minimal teaser static: product name, one-line promise, 'Join the waitlist / be first.' Mystery + credibility.",
-    "demi_action": "For Demi's next big capability, run a waitlist teaser now to gauge demand and build a launch list. One static, 'be first' CTA."
+    "blurb": "Vertical near-black canvas. Top-left wordmark 'CURSOR ORIGIN' in thin sans. Center is a delicate light-gray spirograph/orbital line drawing with a dashed ellipse at its heart. Bottom headline in soft-white serif-ish sans: 'Introducing Origin. Cursor's git forge for the agentic era.' Pure product-launch teaser, no people.",
+    "brief": "Minimalist mystique: a named launch plus abstract orbital art signals a frontier, insider category shift, making you want on the waitlist to belong.",
+    "demi_action": "STATIC. Layout mirrors the teaser: deep-navy #040120 canvas, centered thin orbital line-art in muted white, one dashed ellipse core. Top-left Fragment Mono label 'DEMI / PROACTIVE OS'. Bottom Season Mix headline: 'Introducing Demi. The proactive coworker for your Slack.' Fragment Mono subhead (uppercase): 'NOT AN AI HIRE TO MANAGE.' Blue #246ce0 CTA pill bottom: 'Get $100 in credits'. Type: headline white Season Mix serif, labels uppercase Fragment Mono, single blue action color, no orange or pink. Keep 80% empty navy for the same restrained, category-defining hush."
   },
   "721004720_1443486037581637_8235911076875008261_n": {
     "concept": "Composer 2.5 model launch",
-    "blurb": "Heavy launch push for Cursor's own model: 'Composer 2.5 brings frontier-level coding intelligence at a fraction of the cost', 'specialized for coding tasks', 'i",
-    "brief": "Product static, dark UI, model name as hero, one stat (quality or cost). Repeatable template for a launch burst.",
-    "demi_action": "If Demi has a named capability worth a launch, build a Composer-style burst (one template, high frequency, 1-2 weeks). Otherwise skip; don't fake a model story."
+    "blurb": "Vertical off-white canvas. Top-left Cursor cube logo + 'CURSOR'. Headline in black sans: 'Meet Composer 2.5.' with gray subhead 'Frontier coding at lightning speed.' Below, a boxed abstract 'code' block: rows of short blue and gray dashes standing in for lines of code, no real text. Clean model-launch card.",
+    "brief": "Speed-of-model framing plus abstracted code visual: sells a capability upgrade as effortless velocity without showing complexity.",
+    "demi_action": "STATIC. Navy #040120 canvas. Top-left Demi logo + Fragment Mono 'DEMI'. Season Mix headline white: 'Meet Demi 2.5.' Fragment Mono subhead muted: 'YOUR BACKLOG, CLEARED AT LIGHTNING SPEED.' Below, a rounded card holding an abstracted Slack thread: stacked gray message bars with a few highlighted in blue #246ce0 marked 'done', mimicking the dash-block rhythm. Small blue check pills read 'replied', 'scheduled', 'drafted'. Bottom blue CTA button: 'Start free with $100 credits'. Type treatment: Season Mix serif headline, uppercase Fragment Mono labels, blue as the only action color. Same calm, confident product-card restraint."
   },
   "726358084_2143749779528129_1171744925061817799_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "4-frame UGC filmstrip. F1: young woman arms-out on a stone path by green cliffs, caption 'part'. F2: dark IG audio-search screen listing songs (For you/Trending), caption bottom. F3: light screen 'IG STORY MUSIC MATCHER' web tool with a photo, pink caption 'simple' / 'aesthetic'. F4: mountain-sunset clip, stacked words 'NEW FUN SONGS', 'would'. Creator building a song-matcher app.",
+    "brief": "Build-with-me UGC: relatable creator turns a personal annoyance (picking Story music) into a tiny custom tool, making 'you could build this too' feel effortless and aspirational.",
+    "demi_action": "VIDEO, 4 beats. 1) Selfie walk-and-talk, caption 'me: too many DMs to ever catch up'. 2) Screen: Slack, user types '@Demi who's still waiting on a reply from me?'; caption 'so I just asked my coworker'. 3) Screen: Demi posts a tidy list of 5 stale threads with draft replies attached, blue 'Approve all' button; caption 'it drafted every one'. 4) Creator smiles, inbox at zero; caption 'backlog gone before lunch'. End-card: navy #040120, Season Mix 'A proactive coworker, not an AI hire to manage.' blue #246ce0 CTA 'Try Demi. $100 free credits.' Fragment Mono handle '@DEMI' visible throughout."
   },
   "706596764_1361107359315319_5644102387650872426_n": {
     "concept": "Other / mixed",
-    "blurb": "Assorted Cursor product and feature ads that don't cluster into a single dominant message.",
-    "brief": "n/a",
-    "demi_action": "Monitor on next scan for a new concept forming."
+    "blurb": "Vertical UGC. A woman with gold rings holds up an iPhone close to camera; the screen shows a wedding-photo 'Gallery' app of framed polaroid-style images with an 'Add photos' button. She's at a desk with a keyboard/laptop. Bold white burned-in caption bottom: 'Built in 2 hours' with a screaming-face emoji.",
+    "brief": "Time-compression proof: 'built in 2 hours' + a finished polished app in-hand makes capability feel shockingly fast and personally achievable.",
+    "demi_action": "VIDEO, 4 beats. 1) Creator holds phone to camera showing Slack with a clean, formatted project brief doc; caption 'Turned a messy thread into this'. 2) Cut to the original chaotic 40-message Slack thread; caption 'from THIS'. 3) Screen: user typed '@Demi make this a brief and share it', Demi replies with the doc link + blue 'Approve to post' button; caption 'one @mention'. 4) Creator grinning, leans back; big white caption 'Done in 2 minutes' with wide-eyes emoji. End-card: navy #040120, Season Mix 'Your coworker turns threads into done.' Fragment Mono 'WITH YOUR APPROVAL', blue #246ce0 CTA 'Get $100 free credits'."
   },
   "711729673_976443851664387_7675263548616151158_n": {
     "concept": "Multi-model \u00b7 'no lock-in'",
-    "blurb": "'Plan with one model, implement with another', 'every frontier model in one place', 'test three models, ship the best', 'no lock-in'. Sells optionality and neut",
-    "brief": "Static showing Demi spanning multiple tools/surfaces. Headline on freedom/no-lock-in.",
-    "demi_action": "Run a 'no lock-in' static: Demi works across the tools you already pay for. Position against single-app assistants."
+    "blurb": "Vertical off-white canvas. Top-left Cursor cube logo + 'CURSOR'. Large black sans headline: 'Every frontier model in one place.' Below, a realistic chat-input mockup: placeholder 'Plan, @ for context, / for commands', an infinity icon, a 'Composer 2.5' model dropdown, and a blue send arrow. Product-UI focused, no people.",
+    "brief": "No-lock-in reassurance shown as literal UI: one input, every model, framing breadth and freedom as the buying reason.",
+    "demi_action": "STATIC. Navy #040120 canvas. Top-left Demi logo + Fragment Mono 'DEMI'. Season Mix headline white: 'Every job you'd hand off, in one Slack.' Below, a realistic Slack message-composer mockup: placeholder 'Type @Demi, or let it act for you', a small model/context chip, and a blue #246ce0 send arrow. Under it, four Fragment Mono command chips: '/CLEAR-INBOX', '/CHASE-REPLIES', '/THREAD-TO-DOC', '/SCHEDULE'. Bottom blue CTA button: 'Add Demi to Slack. $100 credits.' Type: Season Mix serif headline, uppercase Fragment Mono labels, single blue action color on white/navy UI. Same 'it's already where you work' reassurance."
   },
   "723067170_1338555361542540_8738059468479348190_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Vertical UGC. A hand holds an iPhone in a cafe; the camera view frames an iced coffee on a tiled table with an AR detection box labeled 'ICED COFFEE'. Burned-in yellow all-caps 'LOGGING EVERY CUP OF COFFEE', white italic 'Building Coffee App', 'feat. CURSOR' with cube logo, and '#CursorPartner' top.",
+    "brief": "Sponsored build-in-public: a creator solves a fun personal habit (tracking coffee) live, making the tool feel playful, real, and creator-endorsed.",
+    "demi_action": "VIDEO, 4 beats. 1) Creator in cafe, phone open to Slack; caption 'LOGGING EVERY FOLLOW-UP I FORGET'. 2) Screen: user types '@Demi remind whoever still owes me the deck'; caption 'I just tell my coworker'. 3) Screen: Demi lists 3 people, drafts nudges, shows blue 'Send all' button; caption 'it chases them for me'. 4) Later, replies flood the thread; creator sips coffee smiling; caption 'follow-through, handled'. End-card: navy #040120, small '#DemiPartner', Season Mix 'Demi chases the people who owe you.' Fragment Mono 'A PROACTIVE COWORKER', blue #246ce0 CTA 'Try Demi free, $100 credits'."
   },
   "718390041_875845091591300_5676394790933772357_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "NOTE: duplicate ad_id in batch; media shows the hand-tracking laptop UGC (green/pink 'Hand Tracking Apps', 'build w me', 'beginner friendly', subtitle 'everyone on the internet loves watching'). Same asset as the 1406254174647084 entry.",
+    "brief": "Beginner-friendly build-with-me plus a visually novel live demo lowers intimidation and invites imitation.",
+    "demi_action": "VIDEO, 4 beats. 1) Creator at laptop, Slack open; caption 'automating my Monday, do it w me', 'beginner friendly'. 2) Screen: '@Demi what needs me before standup?'; caption 'just ask in Slack'. 3) Demi posts a ranked checklist, blue 'Approve' toggles per item; caption 'it lines everything up'. 4) She approves, leans back; subtitle 'and it does them for real'. End-card: navy #040120, Season Mix 'Set it up in one message.' Fragment Mono 'WITH YOUR APPROVAL', blue #246ce0 CTA 'Start with $100 free credits'."
   },
   "684282483_1415895713624253_2478777488589226605_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Vertical UGC in a bright salon-like room. A young woman in glasses and white blouse holds a makeup brush like a mic, pointing at camera. Top serif burned-in text 'THIS IS YOUR SIGN' (partly behind her) with small line above: 'This video is sponsored by Cursor.' Direct-address influencer hook.",
+    "brief": "'This is your sign' direct-address plus disclosed sponsorship: parasocial nudge that frames trying the product as fate, lowering hesitation.",
+    "demi_action": "VIDEO, 4 beats. 1) Creator points at camera, makeup brush as mic; top serif 'THIS IS YOUR SIGN', small 'sponsored by Demi'. 2) She talks; caption 'to stop managing another AI tool'. 3) Screen: Slack, she @mentions Demi, it proactively surfaces 'You've got 6 unanswered DMs, want me to draft?' with blue 'Yes' button; caption 'it just knows what's pending'. 4) Back to creator, relieved; caption 'a coworker, not a chore'. End-card: navy #040120, Season Mix 'A proactive coworker, not an AI hire to manage.' Fragment Mono 'SOC-2 . CASA TIER II', blue #246ce0 CTA 'This is your sign. $100 free credits.'"
   },
   "724648006_2221379111942606_5613860668304348087_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
@@ -487,75 +487,75 @@
   },
   "725172875_1584141736747903_2491424111205799274_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Vertical UGC at a wood desk. A young man in glasses holds up an iPhone showing a dark fitness/'training app' with a big number '538.4' and toggle rows; monitor and laptop behind him. White burned-in caption over the phone: 'training app'. Casual maker-shows-his-build vibe.",
+    "brief": "Show-the-working-product proof: a real personal app on his own phone makes the capability tangible and credible, not hypothetical.",
+    "demi_action": "VIDEO, 4 beats. 1) Creator holds phone to camera showing Slack with Demi's morning digest; caption 'my coworker's daily brief'. 2) Close on screen: Demi lists what it handled overnight (3 replies drafted, 2 meetings booked) with blue 'Review' link; caption 'it worked while I slept'. 3) He taps 'Approve all'; caption 'I just approve'. 4) He nods to camera, sets phone down; caption 'that's the whole job'. End-card: navy #040120, Season Mix 'It gets things done, with your approval.' Fragment Mono 'PROACTIVE, IN SLACK', blue #246ce0 CTA 'Try Demi. $100 credits.'"
   },
   "724832217_981587051149699_3840697037019300403_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Vertical UGC. A woman holds a silver MacBook to her chest, looking up thoughtfully. Scattered black label stickers float around 'Figma plugin', 'animation', 'infographic', 'Chrome extension', 'workflows', 'video'. Center serif/green headline: 'Unexpected things you can build with Cursor' beside the cube logo.",
+    "brief": "Range demonstration: a cloud of surprising use-cases expands perceived versatility, reframing the tool as far more capable than expected.",
+    "demi_action": "STATIC. Navy #040120 canvas, creator photo lower half looking up. Floating Fragment Mono label chips (uppercase, white on dark): 'INBOX ZERO', 'MEETING NOTES', 'CHASE REPLIES', 'THREAD \u2192 DOC', 'SCHEDULING', 'RESEARCH'. Center Season Mix headline, key word in blue #246ce0: 'Unexpected things your Slack coworker just handles' beside the Demi logo. Bottom Fragment Mono subline: 'YOU @MENTION IT. OR IT ACTS FIRST.' Blue #246ce0 CTA button: 'Meet Demi. $100 free credits.' Type: Season Mix serif headline, uppercase Fragment Mono chips, blue as sole accent, no purple. Same 'wait, it does all that?' range reveal."
   },
   "731380548_1563575735146532_6897350462424885091_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Two-part vertical UGC. Upper: a young man in glasses with a makeup brush at his chin; yellow/white burned-in words 'IF YOU WANT TO BUILD cool PROJECTS'. Lower: an open MacBook Pro showing a colorful 'SPY Moving Average Crossover Dashboard' with heatmap grid and equity-curve charts. Maker-showing-a-real-analytics-build.",
+    "brief": "Aspirational 'cool projects' hook + a legit-looking data dashboard as proof: pairs desire with credible capability to spur try-it-yourself intent.",
+    "demi_action": "VIDEO, 4 beats. 1) Creator to camera, brush at chin; yellow/white caption 'IF YOU WANT WORK TO RUN cool ITSELF'. 2) Cut to laptop: Slack with Demi's proactive dashboard message summarizing the week's follow-ups, blockers, who owes what; caption 'it built me a status board'. 3) Screen: he types '@Demi chase the two that are overdue', Demi drafts nudges + blue 'Send' button; caption 'and acts on it'. 4) Back to creator nodding; caption 'a coworker that follows through'. End-card: navy #040120, Season Mix 'Proactive work, with your approval.' Fragment Mono 'LIVES IN SLACK', blue #246ce0 CTA 'Try Demi free, $100 credits.'"
   },
   "724335589_1772305114189483_5172635696276518475_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Vertical UGC. Frame1: hand holds phone running a 'ask the ball' magic-8-ball app, caption 'what do you mean I can build this on a random thursday? {magic ball that replaced my therapist}'. Frame2: Cursor Composer screen, 'used Composer 2 cause it's fast and perfect for complex tasks'. Frame3: desktop app UI, 'added all the answers + blur reveal animation'. Frame4: creator holds phone, 'comment \"magic\" and I'll send you the link'.",
+    "brief": "Casual 'I made this random fun thing on a whim' flex plus a comment-to-unlock hook that drives engagement and gates the payoff.",
+    "demi_action": "VIDEO (Slack UGC): 1) Creator on couch, phone open to Slack: 'what do you mean my whole inbox got cleared on a random thursday'. 2) Slack thread, Demi reply, caption 'just @mentioned Demi and said sort this'. 3) Screen: Demi grouped 40 messages into 3 drafts awaiting approval, caption 'it drafts, I approve, done'. 4) Creator to camera: 'comment DEMI and I'll send the invite'. End-card on navy: 'A proactive coworker, not an AI hire to manage.' Blue CTA button 'Try Demi. $100 free credits.' Season Mix headline, Fragment Mono label 'IN SLACK'."
   },
   "719900477_1041305482179530_2951434111267325809_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Vertical static UGC. Young man in glasses and black tee at a wooden desk, holding a tablet displaying a dense academic finance research paper. Big yellow serif burned-in text 'research paper' with white 'from scratch' underneath. Casual bedroom-office setting, creator mid-explanation.",
+    "brief": "Ambitious 'I built the whole intimidating thing from scratch' claim, using a scary-looking dense document to signal Demi can handle heavy, expert-level work.",
+    "demi_action": "STATIC (navy canvas): Left, a creator at desk pointing at laptop showing a long Slack thread condensed into a clean one-pager. Right/overlaid, Season Mix headline in white: 'The whole brief. From one messy thread.' Subhead Fragment Mono, white: 'DEMI TURNS A SLACK THREAD INTO A FINISHED DOC. YOU APPROVE.' Blue #246ce0 CTA pill: 'Try Demi free.' Small orange #fd8502 tag: 'SOC-2 \u00b7 CASA II'. Fragment Mono label top-left 'IN SLACK'. Keep one blue as the only action color."
   },
   "725318498_1617404756029207_2227582684183260995_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Vertical static UGC. Woman sits cross-legged on wood floor with a MacBook. Overlaid top is a mock app UI 'Janus's links - your random links, distilled' with category filter chips (design, ai tools, articles, career, dev). Big white serif headline over her: 'I built a Slack app to fix my link graveyard' with 'Slack' highlighted green.",
+    "brief": "Relatable pain ('link graveyard') plus 'I built a Slack app' credibility flex; the tidy UI mockup shows the fix, making it feel personal and attainable.",
+    "demi_action": "STATIC (navy canvas): Center, a clean Slack DM card where Demi has filed saved links into tidy labeled groups. Season Mix white headline: 'Fix your link graveyard.' Highlight the word 'graveyard' in blue #246ce0. Subhead Fragment Mono uppercase, white: 'DROP LINKS IN SLACK. DEMI SORTS, TAGS, AND RESURFACES THEM.' Blue CTA pill: 'Try Demi. $100 free credits.' Fragment Mono label 'IN SLACK \u00b7 PROACTIVE'. No purple; blue is the only action color."
   },
   "709863335_1310638534018574_1829546821540618128_n": {
     "concept": "Multi-model \u00b7 'no lock-in'",
-    "blurb": "'Plan with one model, implement with another', 'every frontier model in one place', 'test three models, ship the best', 'no lock-in'. Sells optionality and neut",
-    "brief": "Static showing Demi spanning multiple tools/surfaces. Headline on freedom/no-lock-in.",
-    "demi_action": "Run a 'no lock-in' static: Demi works across the tools you already pay for. Position against single-app assistants."
+    "blurb": "Clean off-white product screen video. Cursor logo top-left, bold serif headline 'Test three models, ship the best.' Arc: F1 empty prompt 'add role-based...'; F2 three model result cards appear (Composer 2.5, GPT-5.3 Codex, Opus 4.6) each with diff stats; F3 user selects Opus 4.6, others grey; F4 cards fan out as chosen result stays.",
+    "brief": "Side-by-side comparison shopping: run one task through multiple options, keep the best. No lock-in, you stay in control of the pick.",
+    "demi_action": "VIDEO (product, navy canvas): 1) Slack composer, Fragment Mono caption: 'ONE ASK: DRAFT THE CLIENT UPDATE'. 2) Demi posts three draft versions side by side in-thread (short / warm / formal), caption 'THREE DRAFTS, ONE THREAD'. 3) Cursor hovers, user reacts with blue check emoji on the warm one, caption 'YOU PICK. DEMI SENDS'. 4) Chosen draft slides out as a sent message. End-card Season Mix white: 'You approve every move.' Blue #246ce0 CTA: 'Try Demi free.' Fragment Mono label 'IN SLACK'."
   },
   "708655331_1978586932756759_1992258243834290962_n": {
     "concept": "Multi-model \u00b7 'no lock-in'",
-    "blurb": "'Plan with one model, implement with another', 'every frontier model in one place', 'test three models, ship the best', 'no lock-in'. Sells optionality and neut",
-    "brief": "Static showing Demi spanning multiple tools/surfaces. Headline on freedom/no-lock-in.",
-    "demi_action": "Run a 'no lock-in' static: Demi works across the tools you already pay for. Position against single-app assistants."
+    "blurb": "Same off-white Cursor product screen video as the RBAC ad, different headline: serif 'Choose the best model every time.' Arc: F1 prompt 'add role-based...'; F2 three cards Composer 2.5, GPT-5.3 Codex, Opus 4.6 with green/red diff numbers; F3 cursor picks Opus 4.6; F4 cards fan out, selection persists.",
+    "brief": "'You always get the best result' framing via multi-option comparison, reassuring the user they never settle and stay in control of the choice.",
+    "demi_action": "VIDEO (product, navy canvas): 1) Slack, user @mentions Demi: 'chase the 3 people who owe replies'. Fragment Mono caption 'ONE ASK'. 2) Demi drafts three nudge tones per person, caption 'IT PROPOSES, DOESN'T PRESUME'. 3) User taps the friendly tone, caption 'PICK THE ONE THAT SOUNDS LIKE YOU'. 4) Three follow-ups send, replies land. End-card Season Mix white: 'Best call, every time. You approve.' Blue #246ce0 CTA: 'Try Demi. $100 free credits.' Fragment Mono label 'IN SLACK \u00b7 PROACTIVE'."
   },
   "719524146_1489735588819324_3709586823786226607_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Off-white product video. Serif headline 'The sidebar that never sleeps.' Cursor left sidebar lists multiple in-progress agent tasks (Live stock ticker, Portfolio tracker, Drag-and-drop, Database, Inventory overview). Frames show several parallel agent panels running builds/walkthroughs simultaneously across the four frames.",
+    "brief": "Parallelism as power: many background agents working at once while you're away, conveying tireless throughput and 'work happens without you.'",
+    "demi_action": "VIDEO (product, navy canvas): 1) Slack sidebar with a Demi activity panel, several tasks stacked (Inbox cleared, Doc from #launch thread, Follow-ups sent). Fragment Mono caption 'WHILE YOU WERE IN MEETINGS'. 2) Panel ticks tasks to 'awaiting approval', caption 'IT WORKED THE BACKLOG'. 3) You tap approve on three, caption 'YOU STILL SAY YES'. 4) All clear. End-card Season Mix white: 'The coworker that never sleeps.' Blue #246ce0 CTA: 'Try Demi free.' Fragment Mono label 'IN SLACK'."
   },
   "719491590_1312969480371796_1979830981471317172_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Vertical UGC video, dark aesthetic. F1: scattered Polaroid travel photos on black, caption 'but never seem to have'. F2: phone showing a photo-organizer app over a woman at a vending machine, 'and lines it'. F3: Cursor Composer 2 bar over food-on-plate photo, 'and ran out the door'. F4: phone app with photo strip, 'than comparable models'. A personal photo-memory app built in Cursor.",
+    "brief": "Emotional lifestyle storytelling: solving a personal, sentimental mess (scattered memories) makes the tool feel human and desirable, not technical.",
+    "demi_action": "VIDEO (Slack UGC, warm handheld): 1) Person scrolls endless Slack DMs, caption white sans 'so many loose ends'. 2) They @mention Demi: 'pull my open threads into one list', caption 'and never chase them'. 3) Slack shows Demi's tidy summary with owed-reply reminders, caption 'now it lines them up'. 4) Person closes laptop, relieved. End-card navy, Season Mix white: 'Your loose ends, followed through.' Blue #246ce0 CTA: 'Try Demi. $100 free credits.' Fragment Mono label 'IN SLACK \u00b7 PROACTIVE'."
   },
   "716210643_1890367448292737_6312927825827087192_n": {
     "concept": "Creator UGC \u00b7 indie-builder whitelisting",
-    "blurb": "Cursor's dominant strategy by volume (~39% of active ads): dozens of whitelisted indie-creator videos shot from the maker's own handle (Uthinh Pham's hot-cheeto",
-    "brief": "Vertical, creator-shot, sound-off captioned. The maker narrates a real personal/work project and Demi's role in it from their own account. Native energy over polish; #-tagged.",
-    "demi_action": "Launch a Demi creator program: 10-15 operator/builder handles, a light brief (not a locked script), run as Partnership Ads. Use demi-brand voice for the prompt. This is the most copyable tactic from both OpenAI and Cursor; prioritize it."
+    "blurb": "Off-white Cursor product video. Bold serif 'Agents that show their work.' Arc: F1 Home prompt 'Build a drag-and-drop...'; F2 task queued; F3 result panel opens with a 'Drag-and-Drop Demo' walkthrough video plus a 'What I built' summary and files-changed list; F4 back to a fresh prompt.",
+    "brief": "Transparency and trust: the agent proves output with a visible demo and a receipts-style summary, so you review results, not raw code.",
+    "demi_action": "VIDEO (product, navy canvas): 1) Slack, user asks Demi 'turn #q3-planning into a doc'. Fragment Mono caption 'ONE ASK'. 2) Demi replies with a link plus a short 'here's what I did' recap card, caption 'IT SHOWS ITS WORK'. 3) Recap lists sources pulled, decisions flagged, and 'needs your approval' items, caption 'RECEIPTS, NOT A BLACK BOX'. 4) User hits approve. End-card Season Mix white: 'Work you can actually check.' Blue #246ce0 CTA: 'Try Demi free.' Fragment Mono label 'IN SLACK'."
   },
   "717265090_983700644443800_6857187474929211130_n": {
     "concept": "'Review demos, not diffs'",
-    "blurb": "'Review your agent's work, faster', 'Review demos, not diffs.' Sells a faster review/verification loop on agent output.",
-    "brief": "Static/short clip contrasting a wall of work vs a clean Demi result you approve with one tap.",
-    "demi_action": "Build an 'approve in seconds' creative: Demi hands back a done thing, you thumbs-up. Speed-of-review as the hook."
+    "blurb": "Vertical UGC video. F1: laptop with a Fast Company article on-screen, caption 'to read'. F2: hands hold phone showing a text digest app, caption 'turning'. F3: laptop shows a curated feed of article cards/summaries, caption 'sent me'. F4: creator on chair flashes peace sign, caption 'I want'. A read-later/digest app that surfaces what you want to read.",
+    "brief": "Aspirational lifestyle 'this app quietly delivers exactly what I want' storytelling, with a warm human payoff (creator smiling) framing the tool as a helpful concierge.",
+    "demi_action": "VIDEO (Slack UGC): 1) Creator overwhelmed by tabs/articles, caption white 'too much to read'. 2) Phone: they tell Demi in Slack 'summarize what I saved this week', caption 'so Demi's turning it'. 3) Slack DM shows a tidy digest of summaries waiting, caption 'into a Monday briefing it sent me'. 4) Creator smiles, peace sign, caption 'exactly what I wanted'. End-card navy, Season Mix white: 'A proactive coworker, not an AI hire to manage.' Blue #246ce0 CTA: 'Try Demi. $100 free credits.' Fragment Mono label 'IN SLACK'."
   },
   "732680689_1575097787283384_5857852685950517625_n": {
     "concept": "Build with Cursor (product)",
@@ -565,104 +565,104 @@
   },
   "718687859_1984178472202239_3445218454524806665_n": {
     "concept": "Cursor in Linear",
-    "blurb": "'Assign Cursor to your Linear issues. Tag Cursor to investigate, fix, and create a PR.' Integration-led: meet developers inside the PM tool they already use.",
-    "brief": "Static of the integration surface: assign-to-Demi inside the partner tool. One per integration.",
-    "demi_action": "Build an integration creative per top Demi connector ('Assign it to Demi from Notion/Gmail/Slack'). Target each tool's user base."
+    "blurb": "Off-white Cursor product video. Serif 'Assign Cursor to your Linear issues.' Arc: F1 Linear issue CORE-4 'Accessibility audit', assignee dropdown; F2 assigned, 'Cursor agent connected', activity log; F3 Cursor summary panel 'audit & updates', files modified; F4 'Done' checkmark on the issue.",
+    "brief": "Native integration proof: hand a ticket to the agent inside a tool you already use and it closes the loop end-to-end, reducing perceived effort.",
+    "demi_action": "VIDEO (product, navy canvas): 1) Slack, a message flagged with 'follow up: send the vendor contract'. Fragment Mono caption 'IN THE THREAD YOU'RE ALREADY IN'. 2) User @mentions Demi to take it, caption 'HAND IT OVER'. 3) Demi posts progress: drafted email, pulled the file, 'awaiting your approval', caption 'IT DOES THE LEGWORK'. 4) User approves, thread marked done. End-card Season Mix white: 'Assign it in Slack. Approve the result.' Blue #246ce0 CTA: 'Try Demi free.' Fragment Mono label 'IN SLACK'."
   },
   "726575185_3387825748045634_2706130413682738527_n": {
     "concept": "Origin \u00b7 git forge waitlist",
-    "blurb": "Teaser/waitlist campaign for a new product, 'Origin', Cursor's AI-native git forge: 'the AI-native git forge your team has been waiting for', 'finally, a forge ",
-    "brief": "Minimal teaser static: product name, one-line promise, 'Join the waitlist / be first.' Mystery + credibility.",
-    "demi_action": "For Demi's next big capability, run a waitlist teaser now to gauge demand and build a launch list. One static, 'be first' CTA."
+    "blurb": "Vertical static. Dark atmospheric photo of a sunset horizon with warm orange/teal haze and thin white orbital line-art ellipses forming a lens/eye shape. Top-left small caps 'CURSOR ORIGIN'. Large white sans headline: 'Finally, a git forge built for agentic coding.'",
+    "brief": "Premium 'a new category, finally purpose-built' announcement: sparse cinematic visual plus a bold 'finally' claim signals a serious, foundational product launch.",
+    "demi_action": "STATIC (navy #040120 canvas): Cinematic thin blue #246ce0 orbital line-art forming a subtle Slack-message shape, faint orange #fd8502 horizon glow low. Top-left Fragment Mono small caps: 'DEMI'. Center Season Mix white headline: 'Finally, a coworker built for how you actually work.' Subhead Fragment Mono uppercase, white: 'PROACTIVE. IN SLACK. ACTS WITH YOUR APPROVAL.' Blue #246ce0 CTA pill: 'Try Demi. $100 free credits.' Bottom Fragment Mono tag: 'SOC-2 \u00b7 CASA TIER II'. Blue is the only action color; no purple."
   },
   "711618210_1362046699120793_6952568813216239317_n": {
     "concept": "Parallel agents / 'team of agents'",
-    "blurb": "'Build faster with a team of agents', 'Cursor agents run in parallel', 'delegate your backlog', 'run multiple agents to move through your backlog'. Sells throug",
-    "brief": "Short demo/animation of a backlog draining as Demi works items in parallel. Headline on delegation.",
-    "demi_action": "Build a 'delegate your backlog' demo: a Slack to-do list emptying as Demi handles each. CTA 'Hand it to Demi'."
+    "blurb": "Light-cream canvas, black Cursor wordmark, huge headline 'Work like a team of ten.' Across 4 frames a prompt box fills in: 'Migrate auth' becomes 'Migrate auth from session-based to JWT with refresh tokens', then 'Started 10 subagents' spawns checklisted subtasks, ending 'Completed 10 Subagents' with Open PR / Reviewed changes / Merged branch all green.",
+    "brief": "Force-multiplier proof: one typed sentence visibly fans out into ten parallel workers finishing a whole job, selling leverage through watching scale happen.",
+    "demi_action": "1. Navy canvas, Slack composer, someone types '@Demi clear my inbox backlog before standup' (Fragment Mono caption: ONE ASK.). 2. Demi replies in-thread 'On it. Splitting into 8 tracks.' (caption: TEN HANDS.). 3. Split view: 8 mini Slack threads, each a task drafting replies, chasing owners, booking time, blue check ticking. 4. Threads collapse to 'Backlog cleared. 8 drafts waiting your approval.' with blue Approve all button (caption: YOUR CALL.). End-card: Season Mix 'Work like a team of ten.' + blue CTA 'Get Demi. $100 free credits.'"
   },
   "725191683_1223349353153571_1139963531981861618_n": {
     "concept": "Origin \u00b7 git forge waitlist",
-    "blurb": "Teaser/waitlist campaign for a new product, 'Origin', Cursor's AI-native git forge: 'the AI-native git forge your team has been waiting for', 'finally, a forge ",
-    "brief": "Minimal teaser static: product name, one-line promise, 'Join the waitlist / be first.' Mystery + credibility.",
-    "demi_action": "For Demi's next big capability, run a waitlist teaser now to gauge demand and build a launch list. One static, 'be first' CTA."
+    "blurb": "Vertical launch key-art. Blue-sky-to-orange-dune gradient, thin white orbital lens motif (two intersecting ellipses with dashed center) floating over a horizon. Top-left small wordmark 'CURSOR ORIGIN'. Bottom headline: 'Introducing Origin.' in white, 'Cursor's git forge for the agentic era.' in grey.",
+    "brief": "Category-defining announcement: 'Introducing X for the [era]' frames a new product as the inevitable infrastructure of a shift, borrowing gravity from cinematic launch aesthetics.",
+    "demi_action": "STATIC. Navy #040120 full-bleed with a soft blue #246ce0 aurora sweeping bottom-left, faint Demi mark centered as hero graphic. Top-left Fragment Mono label 'DEMI'. Headline in Season Mix: 'Introducing Demi.' (white) then 'A proactive coworker for the AI-work era.' (muted grey). No subhead. Bottom blue #246ce0 pill CTA 'Meet Demi in Slack.' Keep it airy, one accent color, uppercase mono only for the wordmark and a tiny 'SOC-2 / CASA TIER II' trust line under the CTA."
   },
   "716574357_1316345437252994_4200303145631231009_n": {
     "concept": "Parallel agents / 'team of agents'",
-    "blurb": "'Build faster with a team of agents', 'Cursor agents run in parallel', 'delegate your backlog', 'run multiple agents to move through your backlog'. Sells throug",
-    "brief": "Short demo/animation of a backlog draining as Demi works items in parallel. Headline on delegation.",
-    "demi_action": "Build a 'delegate your backlog' demo: a Slack to-do list emptying as Demi handles each. CTA 'Hand it to Demi'."
+    "blurb": "Same cream canvas and Cursor wordmark, headline 'Build at the speed of your ideas.' Four frames: prompt box types 'Build image up|' then full 'Build image upload system with tagging, sharing, search, and auth', 'Started 7 subagents' with faded subtasks building, ending 'Completed 7 Subagents' plus Open PR / Review changes / Merge branch.",
+    "brief": "Idea-to-shipped speed: a half-typed thought instantly becomes a finished, PR-ready feature, collapsing the gap between wanting and having it done.",
+    "demi_action": "1. Navy, Slack DM to Demi, half-typed '@Demi turn this thread into a launch bri|' (caption: JUST THE IDEA.). 2. Demi: 'Reading 40 messages. Building.' progress dots (caption: NO BRIEF NEEDED.). 3. A tidy doc preview unfurls in-thread: headline, decisions, owners, timeline pulled from the chat. 4. Demi: 'Draft ready. Shared to #launch. Want me to notify the team?' blue Approve button (caption: YOUR APPROVAL, ALWAYS.). End-card: Season Mix 'Build at the speed of your ideas.' + blue CTA 'Try Demi free. $100 credits.'"
   },
   "727058856_2064522307750055_2853555447474033684_n": {
     "concept": "Origin \u00b7 git forge waitlist",
-    "blurb": "Teaser/waitlist campaign for a new product, 'Origin', Cursor's AI-native git forge: 'the AI-native git forge your team has been waiting for', 'finally, a forge ",
-    "brief": "Minimal teaser static: product name, one-line promise, 'Join the waitlist / be first.' Mystery + credibility.",
-    "demi_action": "For Demi's next big capability, run a waitlist teaser now to gauge demand and build a launch list. One static, 'be first' CTA."
+    "blurb": "Black canvas, top-left 'CURSOR ORIGIN'. Large white headline 'A reliable, scalable, agent-first git forge.' Below, a rounded landscape card: blue sky over orange dunes with the white intersecting-ellipse orbital lens motif overlaid. Minimal, premium product-launch poster.",
+    "brief": "Spec-as-slogan: three trust adjectives (reliable, scalable, agent-first) position the product as serious infrastructure, reassuring buyers it's built for real scale.",
+    "demi_action": "STATIC. Navy #040120, top-left Fragment Mono 'DEMI'. Season Mix headline white: 'A trustworthy, proactive, human-approved coworker.' Below, a rounded card showing a real Slack thread: Demi proposing an action with a blue #246ce0 'Approve' and grey 'Not now' button, and a green check on a completed task. Under the card, small Fragment Mono trust row: 'SOC-2 \u00b7 CASA TIER II \u00b7 YOU APPROVE EVERYTHING'. Bottom blue CTA pill 'Add Demi to Slack.' One accent blue only."
   },
   "735222793_1700034157891395_6652972665306671270_n": {
     "concept": "Parallel agents / 'team of agents'",
-    "blurb": "'Build faster with a team of agents', 'Cursor agents run in parallel', 'delegate your backlog', 'run multiple agents to move through your backlog'. Sells throug",
-    "brief": "Short demo/animation of a backlog draining as Demi works items in parallel. Headline on delegation.",
-    "demi_action": "Build a 'delegate your backlog' demo: a Slack to-do list emptying as Demi handles each. CTA 'Hand it to Demi'."
+    "blurb": "Dark UI, headline 'Save time on triage with Cursor Automations.' Four frames inside a Slack '#bug-reports' channel: Michael reports 'Failed to connect to database on profile'; Cursor bot replies 'Launched an agent. I'll notify here when it's finished' with Repo/Branch/Model; then posts the fix with file references; final frame shows a green 'View PR' button.",
+    "brief": "In-context autonomy: the tool lives where work already happens (Slack), takes a raw complaint and returns a finished fix, proving hands-off follow-through.",
+    "demi_action": "1. Slack '#customer-feedback', teammate: 'Client's still waiting on the Q3 numbers, this is 3rd ping.' (caption: IT LANDS IN SLACK.). 2. Demi auto-replies 'On it. Pulling the numbers and drafting the reply.' (caption: NOBODY ASSIGNED IT.). 3. Demi posts a ready reply + attached figures, tagged owner (caption: DONE WHERE YOU WORK.). 4. Blue #246ce0 'Send it' button next to 'Edit first' (caption: YOU APPROVE, DEMI SENDS.). End-card navy: Season Mix 'Save time on triage. Demi lives in Slack.' + blue CTA 'Get Demi free.'"
   },
   "723686550_1360985449266752_5284865180479665497_n": {
     "concept": "Origin \u00b7 git forge waitlist",
-    "blurb": "Teaser/waitlist campaign for a new product, 'Origin', Cursor's AI-native git forge: 'the AI-native git forge your team has been waiting for', 'finally, a forge ",
-    "brief": "Minimal teaser static: product name, one-line promise, 'Join the waitlist / be first.' Mystery + credibility.",
-    "demi_action": "For Demi's next big capability, run a waitlist teaser now to gauge demand and build a launch list. One static, 'be first' CTA."
+    "blurb": "Off-white minimal poster. Top-left 'CURSOR ORIGIN'. Thin grey intersecting-ellipse orbital lens motif floats in the upper half; bottom headline in near-black: 'Finally, a git forge built for agentic coding.'",
+    "brief": "Relief framing: 'Finally, a X built for Y' implies everyone's been stuck with tools not made for this new way of working, and here's the fix.",
+    "demi_action": "STATIC. Navy #040120 canvas, top-left Fragment Mono 'DEMI'. Thin blue #246ce0 line-art motif (a Slack thread arc / connected-people glyph) in the upper third. Bottom Season Mix headline white: 'Finally, a coworker built for how you actually work.' Small Fragment Mono kicker above it: 'NOT AN AI HIRE TO MANAGE.' Bottom-left blue CTA pill 'Meet Demi in Slack.' Restrained, mostly negative space, single blue accent."
   },
   "724527375_985468690933704_8380868864398208285_n": {
     "concept": "Origin \u00b7 git forge waitlist",
-    "blurb": "Teaser/waitlist campaign for a new product, 'Origin', Cursor's AI-native git forge: 'the AI-native git forge your team has been waiting for', 'finally, a forge ",
-    "brief": "Minimal teaser static: product name, one-line promise, 'Join the waitlist / be first.' Mystery + credibility.",
-    "demi_action": "For Demi's next big capability, run a waitlist teaser now to gauge demand and build a launch list. One static, 'be first' CTA."
+    "blurb": "Full-bleed blue-sky-over-orange-dune gradient, top-left 'CURSOR ORIGIN'. White headline top: 'A reliable, scalable, agent-first git forge.' The white intersecting-ellipse orbital lens motif sits centered-low over the horizon.",
+    "brief": "Spec-as-slogan over aspirational landscape: pairs credibility adjectives with sweeping horizon imagery to make infrastructure feel visionary, not boring.",
+    "demi_action": "STATIC. Full-bleed deep-navy #040120 with a single blue #246ce0 aurora sweeping the lower third (the only color). Top-left Fragment Mono 'DEMI'. Top Season Mix headline white: 'A reliable, proactive, human-approved coworker.' Centered-low, a faint white line glyph of a Slack thread as the horizon motif. Bottom small Fragment Mono line 'SOC-2 \u00b7 CASA TIER II'. Bottom-right blue CTA pill 'Add Demi to Slack.'"
   },
   "721667333_1669944034238166_5200176697711427436_n": {
     "concept": "Origin \u00b7 git forge waitlist",
-    "blurb": "Teaser/waitlist campaign for a new product, 'Origin', Cursor's AI-native git forge: 'the AI-native git forge your team has been waiting for', 'finally, a forge ",
-    "brief": "Minimal teaser static: product name, one-line promise, 'Join the waitlist / be first.' Mystery + credibility.",
-    "demi_action": "For Demi's next big capability, run a waitlist teaser now to gauge demand and build a launch list. One static, 'be first' CTA."
+    "blurb": "Off-white minimal poster, top-left 'CURSOR ORIGIN'. Thin grey intersecting-ellipse orbital lens motif in the upper half. Bottom headline near-black: 'Finally, a git forge built for agentic coding.' (Light twin of the earlier black variant.)",
+    "brief": "Relief framing again: 'Finally, a X built for Y' validates a felt gap and claims the product as the long-awaited answer for this new era.",
+    "demi_action": "STATIC. Light navy-tinted off-white is off-brand; instead invert to navy #040120 for consistency. Top-left Fragment Mono 'DEMI'. Thin blue #246ce0 connected-dots motif upper half. Bottom Season Mix white headline: 'Finally, an AI that works while you sleep.' Kicker in Fragment Mono above: 'PROACTIVE, NOT PROMPTED.' Bottom blue CTA pill 'Try Demi. $100 free credits.' Airy, single accent, generous negative space."
   },
   "726358383_1912232396149917_2562285565206598108_n": {
     "concept": "Origin \u00b7 git forge waitlist",
-    "blurb": "Teaser/waitlist campaign for a new product, 'Origin', Cursor's AI-native git forge: 'the AI-native git forge your team has been waiting for', 'finally, a forge ",
-    "brief": "Minimal teaser static: product name, one-line promise, 'Join the waitlist / be first.' Mystery + credibility.",
-    "demi_action": "For Demi's next big capability, run a waitlist teaser now to gauge demand and build a launch list. One static, 'be first' CTA."
+    "blurb": "Vertical, soft blue-to-periwinkle gradient with an orange band across the middle. Top-left small 'ORIGIN' wordmark. Headline white: 'Cursor's AI-native git forge.' The white intersecting-ellipse orbital lens motif floats over the lower gradient.",
+    "brief": "Ownership + 'AI-native' positioning: the parent brand stamps a bold new category label to signal this is built from scratch for AI, not retrofitted.",
+    "demi_action": "STATIC. Navy #040120 with a soft blue #246ce0 gradient wash lower half, one thin orange #fd8502 hairline as the only warm accent. Top-left Fragment Mono 'DEMI'. Season Mix white headline: 'The Slack-native AI coworker.' Below, faint white line motif of overlapping chat bubbles. Bottom blue CTA pill 'Meet Demi in Slack.' Tiny Fragment Mono line 'LEARNS HOW YOU WORK.' under headline. Single dominant blue accent."
   },
   "725361322_1342132867894268_6482940674177066473_n": {
     "concept": "Origin \u00b7 git forge waitlist",
-    "blurb": "Teaser/waitlist campaign for a new product, 'Origin', Cursor's AI-native git forge: 'the AI-native git forge your team has been waiting for', 'finally, a forge ",
-    "brief": "Minimal teaser static: product name, one-line promise, 'Join the waitlist / be first.' Mystery + credibility.",
-    "demi_action": "For Demi's next big capability, run a waitlist teaser now to gauge demand and build a launch list. One static, 'be first' CTA."
+    "blurb": "Very minimal off-white poster. Top-left 'CURSOR ORIGIN'. Faint thin-line intersecting-ellipse orbital motif spans the upper-middle. Bottom headline near-black, short: 'The AI-native git forge.' Maximum whitespace, almost blank.",
+    "brief": "Confident minimalism: a four-word claim on near-empty canvas signals category leadership; the restraint itself reads as authority.",
+    "demi_action": "STATIC. Navy #040120, near-empty. Top-left Fragment Mono 'DEMI'. A single faint blue #246ce0 thin-line Slack-thread glyph drifts through the upper-middle. Centered-low Season Mix white headline, four words: 'The Slack-native coworker.' Nothing else but a small blue CTA pill bottom-center 'Add Demi to Slack.' Let the negative navy do the talking; one blue accent only."
   },
   "724408428_1716800099564211_7389150706874344904_n": {
     "concept": "Origin \u00b7 git forge waitlist",
-    "blurb": "Teaser/waitlist campaign for a new product, 'Origin', Cursor's AI-native git forge: 'the AI-native git forge your team has been waiting for', 'finally, a forge ",
-    "brief": "Minimal teaser static: product name, one-line promise, 'Join the waitlist / be first.' Mystery + credibility.",
-    "demi_action": "For Demi's next big capability, run a waitlist teaser now to gauge demand and build a launch list. One static, 'be first' CTA."
+    "blurb": "Off-white poster, top-left 'ORIGIN'. Large near-black headline: 'Cursor's AI-native git forge.' Below, a rounded landscape card: blue-and-orange gradient horizon with the white intersecting-ellipse orbital lens motif overlaid inside the card.",
+    "brief": "Headline claim plus a single beauty-shot card: states the category, then shows one aspirational product visual as proof it exists and looks premium.",
+    "demi_action": "STATIC. Navy #040120, top-left Fragment Mono 'DEMI'. Season Mix white headline: 'The Slack-native AI coworker.' Below, a rounded card showing a real Slack thread: '@Demi' handling a request, a blue #246ce0 Approve button, a green completed check. Under the card, Fragment Mono line 'PROACTIVE. WITH YOUR APPROVAL.' Bottom blue CTA pill 'Get Demi free. $100 credits.' Card is the only busy element; rest is clean navy."
   },
   "726576391_27710558645234718_5374736863169766714_n": {
     "concept": "Origin \u00b7 git forge waitlist",
-    "blurb": "Teaser/waitlist campaign for a new product, 'Origin', Cursor's AI-native git forge: 'the AI-native git forge your team has been waiting for', 'finally, a forge ",
-    "brief": "Minimal teaser static: product name, one-line promise, 'Join the waitlist / be first.' Mystery + credibility.",
-    "demi_action": "For Demi's next big capability, run a waitlist teaser now to gauge demand and build a launch list. One static, 'be first' CTA."
+    "blurb": "Black canvas, top-left 'CURSOR ORIGIN'. Thin white intersecting-ellipse orbital lens motif sits in the upper half. Bottom white headline: 'A reliable, scalable, agent-first git forge.' Dark twin of the spec-slogan poster.",
+    "brief": "Spec-as-slogan on black: trust adjectives on a serious dark canvas position the product as dependable, grown-up infrastructure for scale.",
+    "demi_action": "STATIC. Deep-navy #040120 (its natural home). Top-left Fragment Mono 'DEMI'. Thin blue #246ce0 line motif of a connected Slack thread in the upper half. Bottom Season Mix white headline: 'A reliable, proactive, human-approved coworker.' Small Fragment Mono trust row beneath: 'SOC-2 \u00b7 CASA TIER II \u00b7 YOU APPROVE EVERYTHING.' Bottom-right blue CTA pill 'Add Demi to Slack.' Single blue accent, confident and spare."
   },
   "734705803_1680467843173462_1052869536398291967_n": {
     "concept": "Cursor iOS / build from anywhere",
-    "blurb": "New surface launch: 'Build from anywhere with Cursor iOS', 'build, iterate, and ship on the go'. Expands the product to mobile and advertises the freedom angle.",
-    "brief": "Lifestyle clip: away from desk, Demi still handling things, result waiting when you're back.",
-    "demi_action": "If mobile/async exists, run a 'Demi works while you're out' creative. Otherwise note as a gap vs Cursor."
+    "blurb": "Warm off-white canvas, black Cursor logo top-left, serif headline 'Stay in the loop'. A floating iPhone lock screen (Jun 16, 9:41) shows an agent notification: 'Finished. Update quick action pills interaction and styling' with a green +80/-230, 3 Files diff and a 'Review' button, plus a '5 Active' task list below.",
+    "brief": "Ambient-awareness FOMO: the lock screen shows work finishing and awaiting your sign-off while you're away, so the product feels like a teammate reporting in.",
+    "demi_action": "STATIC. Navy #040120 canvas, white floating iPhone lock screen (9:41). Demi Slack notification card: 'DEMI cleared 14 backlog DMs. Drafted 3 replies. Approve?' with a blue #246ce0 'Review in Slack' button and a 'Follow-ups: 5 waiting' list beneath. Headline (Season Mix, white): 'Stay in the loop.' Subhead (Fragment Mono, uppercase, muted): 'DEMI WORKED WHILE YOU WERE OUT. NOTHING SHIPS WITHOUT YOUR OK.' CTA button (blue): 'Start free \u00b7 $100 credits'. Fragment Mono label top-left: 'DEMI'."
   },
   "733975194_1272073768125791_1319676062273791051_n": {
     "concept": "Cursor iOS / build from anywhere",
-    "blurb": "New surface launch: 'Build from anywhere with Cursor iOS', 'build, iterate, and ship on the go'. Expands the product to mobile and advertises the freedom angle.",
-    "brief": "Lifestyle clip: away from desk, Demi still handling things, result waiting when you're back.",
-    "demi_action": "If mobile/async exists, run a 'Demi works while you're out' creative. Otherwise note as a gap vs Cursor."
+    "blurb": "UGC video. Frame 1: TikTok comment stack begging a creator to build a 'Tulip' app. Frame 2: Ghibli-style desktop, Cursor icon selected, caption 'So in Cursor,'. Frame 3: a live 'Tulip Visualizer' web app rendering a grid of flowers, caption 'based on a reference.' Frame 4: young man to camera, caption 'if you want to build'.",
+    "brief": "Audience-request-to-real-product payoff: turns a flood of fan comments into a working app fast, proving speed and delighting the crowd who asked.",
+    "demi_action": "VIDEO, 4 beats. 1) Screen recording of a busy Slack channel, teammates piling asks; caption 'Everyone wants this doc updated.' 2) Cut to @mention: 'DEMI turn this thread into a one-pager'; caption 'So I asked Demi,'. 3) Demi posts a finished, formatted doc link in-thread with an 'Approve to share' button; caption 'based on the whole thread.' 4) Founder to camera in navy-lit room; caption 'if you actually want it done.' End card (navy, Season Mix white): 'A proactive coworker, not an AI hire to manage.' CTA (blue #246ce0): 'Add Demi to Slack \u00b7 $100 free'."
   },
   "736045599_4601918503364188_1551170546826962933_n": {
     "concept": "Cursor iOS / build from anywhere",
-    "blurb": "New surface launch: 'Build from anywhere with Cursor iOS', 'build, iterate, and ship on the go'. Expands the product to mobile and advertises the freedom angle.",
-    "brief": "Lifestyle clip: away from desk, Demi still handling things, result waiting when you're back.",
-    "demi_action": "If mobile/async exists, run a 'Demi works while you're out' creative. Otherwise note as a gap vs Cursor."
+    "blurb": "UGC street video, @filstov.design watermark. Frame 1: iPhone shows a built 'Ride or Regret' Europa Park app (ride Voltron, 30-min wait, rating, 'Log ride' button), caption 'ticket price'. Frames 2-4: real theme-park footage, a man holding the phone, a woman walking; captions 'I got this', 'the app gives us', 'the link' as they use the just-built app on-site.",
+    "brief": "Build-it-on-the-spot for a real moment: a custom app solves an in-person problem live, proving usefulness in the wild, not a demo.",
+    "demi_action": "VIDEO, 5 beats. 1) Phone at an offsite, Slack open; caption 'We needed a signup sheet, fast.' 2) @mention: 'DEMI build us a shared RSVP + reminder for tonight'; caption 'I asked Demi in Slack.' 3) Demi posts a live link and DMs each attendee; caption 'It chased everyone who owed a reply.' 4) People tapping the link on their phones; caption 'The app gives us the list.' 5) Founder smiling; caption 'Done before the coffee cooled.' End card (navy, Season Mix white): 'Gets things done. With your approval.' CTA (blue #246ce0): 'Add Demi to Slack \u00b7 $100 free'."
   }
 }

@@ -11,3 +11,4 @@ __pycache__/
 *.pyc
 studio/.venv/
 studio/
+**/analysis_inventory.json
